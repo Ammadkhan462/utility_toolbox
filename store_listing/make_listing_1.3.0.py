@@ -61,7 +61,7 @@ NEW = {
     "fr-FR": """✨ NOUVEAU DANS 1.3
 • Lecteur PDF – PDF de WhatsApp ou Téléchargements, recherche, mode nuit, lecture audio
 • Photo d'identité – formats par pays, fond blanc, planche à imprimer
-• Compression au poids exact – 20, 50 ou 100 Ko pour formulaires
+• Compression au poids exact – 20, 50 ou 100 Ko
 • Scanner de carte d'identité, Traduction par caméra, Loupe, Sonomètre, Solde et codes SIM
 • Widget d'accueil et tuiles Lampe torche et Scan""",
     "hi-IN": """✨ 1.3 में नया
