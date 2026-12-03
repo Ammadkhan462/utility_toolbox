@@ -6,6 +6,12 @@ import 'package:utility_toolbox/core/routing/seed_input.dart';
 import 'package:utility_toolbox/core/services/storage_service.dart';
 import 'package:utility_toolbox/core/tools/tool_input.dart';
 import 'package:utility_toolbox/core/utils/result.dart';
+import 'package:utility_toolbox/features/pdf_reader/pdf_reader_screen.dart';
+import 'package:utility_toolbox/features/pdf_reader/image_viewer_screen.dart';
+import 'package:utility_toolbox/features/passport_photo/passport_photo_screen.dart';
+import 'package:utility_toolbox/features/compress_to_size/compress_to_size_screen.dart';
+import 'package:utility_toolbox/features/camera_translate/camera_translate_screen.dart';
+import 'package:utility_toolbox/features/id_card_scan/id_card_scan_screen.dart';
 import 'package:utility_toolbox/features/pdf_edit/sign_pdf_screen.dart';
 import 'package:utility_toolbox/features/pdf_edit/organize_pdf_screen.dart';
 import 'package:utility_toolbox/features/pdf_edit/watermark_pdf_screen.dart';
@@ -103,6 +109,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       ),
       _route(AppRoutes.ocr, (i) => OcrScreen(initialImagePath: i?.firstPath)),
       _route(AppRoutes.wifiQr, (_) => const WifiQrScreen()),
+      _route(AppRoutes.idCardScan, (_) => const IdCardScanScreen()),
 
       // ── PDF ────────────────────────────────────────────────────────────
       GoRoute(
@@ -178,6 +185,8 @@ final appRouterProvider = Provider<GoRouter>((ref) {
           ),
         ],
       ),
+      _route(AppRoutes.pdfReader, (i) => PdfReaderScreen(initialPath: i?.firstPath)),
+      _route(AppRoutes.imageViewer, (i) => ImageViewerScreen(paths: i?.paths ?? const [])),
       _route(AppRoutes.wordToPdf, (i) => WordToPdfScreen.withInput(i?.firstPath)),
 
       // ── Photo & image ──────────────────────────────────────────────────
@@ -219,9 +228,12 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         ),
       ),
       _route(AppRoutes.bgRemover, (i) => BgRemoverScreen(initialPath: i?.firstPath)),
+      _route(AppRoutes.passportPhoto, (i) => PassportPhotoScreen(initialPath: i?.firstPath)),
+      _route(AppRoutes.compressToSize, (i) => CompressToSizeScreen(initialPath: i?.firstPath)),
 
       // ── Text & translate ───────────────────────────────────────────────
       _route(AppRoutes.translation, (i) => TranslationScreen(initialText: i?.text)),
+      _route(AppRoutes.cameraTranslate, (i) => CameraTranslateScreen(initialPath: i?.firstPath)),
       _route(AppRoutes.textUtilities, (i) => TextUtilitiesScreen(initialText: i?.text)),
       _route(AppRoutes.smartClipboard, (_) => const SmartClipboardScreen()),
       _route(AppRoutes.directChat, (i) => DirectChatScreen(initialText: i?.text)),

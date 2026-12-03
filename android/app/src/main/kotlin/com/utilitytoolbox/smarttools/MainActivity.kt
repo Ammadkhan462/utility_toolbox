@@ -142,6 +142,20 @@ class MainActivity : FlutterActivity() {
                     val mimeType = call.argument<String>("mimeType") ?: "*/*"
                     result.success(shareFile(location, mimeType))
                 }
+                // A content:// file from My Files → a readable cache path
+                // (PDF Reader, recent files on the home screen).
+                "copyToCache" -> {
+                    val location = call.argument<String>("location")!!
+                    io.execute {
+                        val path = try {
+                            @Suppress("UNCHECKED_CAST")
+                            (filesResult(listOf(Uri.parse(location)), null)["paths"] as? List<String>)?.firstOrNull()
+                        } catch (e: Exception) {
+                            null
+                        }
+                        mainHandler.post { result.success(path) }
+                    }
+                }
                 // Flashlight tool. CameraManager.setTorchMode needs no
                 // CAMERA permission and works while no app holds the camera.
                 "hasTorch" -> result.success(torchCameraId() != null)
@@ -221,7 +235,9 @@ class MainActivity : FlutterActivity() {
                     if (data.scheme == "utilitytoolbox") {
                         mapOf("kind" to "deeplink", "toolId" to data.pathSegments.firstOrNull())
                     } else {
-                        filesResult(listOf(data), intent.type)
+                        // "Open with": Dart opens the reader/viewer directly
+                        // instead of asking which tool to use.
+                        filesResult(listOf(data), intent.type) + ("source" to "view")
                     }
                 }
                 Intent.ACTION_SEND -> {

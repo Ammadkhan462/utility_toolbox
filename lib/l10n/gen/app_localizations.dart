@@ -7089,6 +7089,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'PDF ready'**
   String get wordPdfReady;
+
+  /// No description provided for @toolCameraTranslateTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera Translate'**
+  String get toolCameraTranslateTitle;
+
+  /// No description provided for @toolCameraTranslateDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Translate text in a photo, right on the picture'**
+  String get toolCameraTranslateDesc;
+
+  /// No description provided for @toolCameraTranslateKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate'**
+  String get toolCameraTranslateKeywords;
+
+  /// No description provided for @toolCompressToSizeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Compress to Exact Size'**
+  String get toolCompressToSizeTitle;
+
+  /// No description provided for @toolCompressToSizeDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a photo or PDF under 20, 50 or 100 KB'**
+  String get toolCompressToSizeDesc;
+
+  /// No description provided for @toolCompressToSizeKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'compress to kb, resize kb, reduce size, 20kb, 50kb, 100kb, 200kb, photo size, pdf size, form upload'**
+  String get toolCompressToSizeKeywords;
+
+  /// No description provided for @toolIdCardScanTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'ID Card Scanner'**
+  String get toolIdCardScanTitle;
+
+  /// No description provided for @toolIdCardScanDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Both sides of a card on one page'**
+  String get toolIdCardScanDesc;
+
+  /// No description provided for @toolIdCardScanKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'id card scanner, cnic scan, aadhaar scan, both sides, card copy, license scan, front and back'**
+  String get toolIdCardScanKeywords;
+
+  /// No description provided for @toolPassportPhotoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport & ID Photo'**
+  String get toolPassportPhotoTitle;
+
+  /// No description provided for @toolPassportPhotoDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Exact-size photos with a white background'**
+  String get toolPassportPhotoDesc;
+
+  /// No description provided for @toolPassportPhotoKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'passport photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet'**
+  String get toolPassportPhotoKeywords;
+
+  /// No description provided for @toolPdfReaderTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF Reader'**
+  String get toolPdfReaderTitle;
+
+  /// No description provided for @toolPdfReaderDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Open, read and search any PDF'**
+  String get toolPdfReaderDesc;
+
+  /// No description provided for @toolPdfReaderKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook'**
+  String get toolPdfReaderKeywords;
 }
 
 class _AppLocalizationsDelegate

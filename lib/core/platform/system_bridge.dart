@@ -60,6 +60,22 @@ class SystemBridge {
   Future<bool> shareFile(String location, String mimeType) =>
       _invokeBool('shareFile', {'location': location, 'mimeType': mimeType});
 
+  /// Returns a readable local path for [location]: app file paths come back
+  /// unchanged; `content://` URIs (files saved to Downloads/Pictures) are
+  /// copied into the app cache first. Null if the file is gone or unreadable.
+  Future<String?> localCopy(String location) async {
+    if (!location.startsWith('content://')) {
+      return File(location).existsSync() ? location : null;
+    }
+    if (!_supported) return null;
+    try {
+      return await _channel.invokeMethod<String>('copyToCache', {'location': location});
+    } on PlatformException catch (e) {
+      debugPrint('copyToCache failed: $e');
+      return null;
+    }
+  }
+
   /// Whether the phone has a flash LED the app can switch on.
   Future<bool> hasTorch() => _invokeBool('hasTorch', const {});
 

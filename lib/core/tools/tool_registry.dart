@@ -109,6 +109,17 @@ class ToolRegistry {
       keywords: (l) => l.toolDocScannerKeywords,
     ),
     ToolDefinition(
+      id: 'id_card_scan',
+      route: AppRoutes.idCardScan,
+      icon: Icons.badge_rounded,
+      category: ToolCategory.scan,
+      colors: _blue,
+      title: (l) => l.toolIdCardScanTitle,
+      description: (l) => l.toolIdCardScanDesc,
+      keywords: (l) => l.toolIdCardScanKeywords,
+      isNew: true,
+    ),
+    ToolDefinition(
       id: 'qr_scanner',
       route: AppRoutes.qrScanner,
       icon: Icons.qr_code_scanner_rounded,
@@ -153,6 +164,18 @@ class ToolRegistry {
     ),
 
     // ── PDF ───────────────────────────────────────────────────────────────
+    ToolDefinition(
+      id: 'pdf_reader',
+      route: AppRoutes.pdfReader,
+      icon: Icons.chrome_reader_mode_rounded,
+      category: ToolCategory.pdf,
+      colors: _red,
+      title: (l) => l.toolPdfReaderTitle,
+      description: (l) => l.toolPdfReaderDesc,
+      keywords: (l) => l.toolPdfReaderKeywords,
+      accepts: const {InputKind.pdf},
+      isNew: true,
+    ),
     ToolDefinition(
       id: 'image_to_pdf',
       route: AppRoutes.pdfImageToPdf,
@@ -253,7 +276,6 @@ class ToolRegistry {
       description: (l) => l.toolSignPdfDesc,
       keywords: (l) => l.toolSignPdfKeywords,
       accepts: const {InputKind.pdf},
-      isNew: true,
     ),
     ToolDefinition(
       id: 'organize_pdf',
@@ -265,7 +287,6 @@ class ToolRegistry {
       description: (l) => l.toolOrganizePdfDesc,
       keywords: (l) => l.toolOrganizePdfKeywords,
       accepts: const {InputKind.pdf},
-      isNew: true,
     ),
     ToolDefinition(
       id: 'watermark_pdf',
@@ -277,7 +298,6 @@ class ToolRegistry {
       description: (l) => l.toolWatermarkPdfDesc,
       keywords: (l) => l.toolWatermarkPdfKeywords,
       accepts: const {InputKind.pdf},
-      isNew: true,
     ),
     ToolDefinition(
       id: 'pdf_to_text',
@@ -289,10 +309,33 @@ class ToolRegistry {
       description: (l) => l.toolPdfToTextDesc,
       keywords: (l) => l.toolPdfToTextKeywords,
       accepts: const {InputKind.pdf},
-      isNew: true,
     ),
 
     // ── Photo & image ─────────────────────────────────────────────────────
+    ToolDefinition(
+      id: 'passport_photo',
+      route: AppRoutes.passportPhoto,
+      icon: Icons.portrait_rounded,
+      category: ToolCategory.image,
+      colors: _indigo,
+      title: (l) => l.toolPassportPhotoTitle,
+      description: (l) => l.toolPassportPhotoDesc,
+      keywords: (l) => l.toolPassportPhotoKeywords,
+      accepts: const {InputKind.image},
+      isNew: true,
+    ),
+    ToolDefinition(
+      id: 'compress_to_size',
+      route: AppRoutes.compressToSize,
+      icon: Icons.compress_rounded,
+      category: ToolCategory.image,
+      colors: _green,
+      title: (l) => l.toolCompressToSizeTitle,
+      description: (l) => l.toolCompressToSizeDesc,
+      keywords: (l) => l.toolCompressToSizeKeywords,
+      accepts: const {InputKind.image, InputKind.pdf},
+      isNew: true,
+    ),
     ToolDefinition(
       id: 'image_compressor',
       route: AppRoutes.imageCompressor,
@@ -348,7 +391,6 @@ class ToolRegistry {
       description: (l) => l.toolBgRemoverDesc,
       keywords: (l) => l.toolBgRemoverKeywords,
       accepts: const {InputKind.image},
-      isNew: true,
     ),
 
     // ── Text & translate ──────────────────────────────────────────────────
@@ -362,6 +404,18 @@ class ToolRegistry {
       description: (l) => l.toolTranslationDesc,
       keywords: (l) => l.toolTranslationKeywords,
       accepts: const {InputKind.text},
+    ),
+    ToolDefinition(
+      id: 'camera_translate',
+      route: AppRoutes.cameraTranslate,
+      icon: Icons.g_translate_rounded,
+      category: ToolCategory.text,
+      colors: _cyan,
+      title: (l) => l.toolCameraTranslateTitle,
+      description: (l) => l.toolCameraTranslateDesc,
+      keywords: (l) => l.toolCameraTranslateKeywords,
+      accepts: const {InputKind.image},
+      isNew: true,
     ),
     ToolDefinition(
       id: 'text_utilities',
@@ -394,7 +448,6 @@ class ToolRegistry {
       description: (l) => l.toolDirectChatDesc,
       keywords: (l) => l.toolDirectChatKeywords,
       accepts: const {InputKind.text},
-      isNew: true,
     ),
 
     // ── Calculate & convert ───────────────────────────────────────────────
@@ -467,7 +520,6 @@ class ToolRegistry {
       title: (l) => l.toolCurrencyTitle,
       description: (l) => l.toolCurrencyDesc,
       keywords: (l) => l.toolCurrencyKeywords,
-      isNew: true,
     ),
     ToolDefinition(
       id: 'percentage_calculator',
@@ -478,7 +530,6 @@ class ToolRegistry {
       title: (l) => l.toolPercentageTitle,
       description: (l) => l.toolPercentageDesc,
       keywords: (l) => l.toolPercentageKeywords,
-      isNew: true,
     ),
     ToolDefinition(
       id: 'bmi_calculator',
@@ -489,7 +540,6 @@ class ToolRegistry {
       title: (l) => l.toolBmiTitle,
       description: (l) => l.toolBmiDesc,
       keywords: (l) => l.toolBmiKeywords,
-      isNew: true,
     ),
 
     // ── Internet ──────────────────────────────────────────────────────────
@@ -544,7 +594,6 @@ class ToolRegistry {
       title: (l) => l.toolFlashlightTitle,
       description: (l) => l.toolFlashlightDesc,
       keywords: (l) => l.toolFlashlightKeywords,
-      isNew: true,
     ),
     ToolDefinition(
       id: 'bubble_level',
@@ -555,7 +604,6 @@ class ToolRegistry {
       title: (l) => l.toolBubbleLevelTitle,
       description: (l) => l.toolBubbleLevelDesc,
       keywords: (l) => l.toolBubbleLevelKeywords,
-      isNew: true,
     ),
     ToolDefinition(
       id: 'stopwatch_timer',
@@ -566,7 +614,6 @@ class ToolRegistry {
       title: (l) => l.toolStopwatchTitle,
       description: (l) => l.toolStopwatchDesc,
       keywords: (l) => l.toolStopwatchKeywords,
-      isNew: true,
     ),
 
     // ── Security ──────────────────────────────────────────────────────────

@@ -4323,4 +4323,57 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get wordPdfReady => 'PDF pronto';
+
+  @override
+  String get toolCameraTranslateTitle => 'Camera Translate';
+
+  @override
+  String get toolCameraTranslateDesc =>
+      'Translate text in a photo, right on the picture';
+
+  @override
+  String get toolCameraTranslateKeywords =>
+      'camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate';
+
+  @override
+  String get toolCompressToSizeTitle => 'Compress to Exact Size';
+
+  @override
+  String get toolCompressToSizeDesc =>
+      'Get a photo or PDF under 20, 50 or 100 KB';
+
+  @override
+  String get toolCompressToSizeKeywords =>
+      'compress to kb, resize kb, reduce size, 20kb, 50kb, 100kb, 200kb, photo size, pdf size, form upload';
+
+  @override
+  String get toolIdCardScanTitle => 'ID Card Scanner';
+
+  @override
+  String get toolIdCardScanDesc => 'Both sides of a card on one page';
+
+  @override
+  String get toolIdCardScanKeywords =>
+      'id card scanner, cnic scan, aadhaar scan, both sides, card copy, license scan, front and back';
+
+  @override
+  String get toolPassportPhotoTitle => 'Passport & ID Photo';
+
+  @override
+  String get toolPassportPhotoDesc =>
+      'Exact-size photos with a white background';
+
+  @override
+  String get toolPassportPhotoKeywords =>
+      'passport photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet';
+
+  @override
+  String get toolPdfReaderTitle => 'PDF Reader';
+
+  @override
+  String get toolPdfReaderDesc => 'Open, read and search any PDF';
+
+  @override
+  String get toolPdfReaderKeywords =>
+      'pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook';
 }

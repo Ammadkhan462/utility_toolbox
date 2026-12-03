@@ -3688,5 +3688,20 @@
   "wordPdfStep2Desc": "Text is extracted and laid out as A4 PDF pages.",
   "wordPdfStep3Title": "Share or save",
   "wordPdfStep3Desc": "Share the PDF to any app, email, or cloud storage.",
-  "wordPdfReady": "PDF ready"
+  "wordPdfReady": "PDF ready",
+  "toolCameraTranslateTitle": "Camera Translate",
+  "toolCameraTranslateDesc": "Translate text in a photo, right on the picture",
+  "toolCameraTranslateKeywords": "camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate",
+  "toolCompressToSizeTitle": "Compress to Exact Size",
+  "toolCompressToSizeDesc": "Get a photo or PDF under 20, 50 or 100 KB",
+  "toolCompressToSizeKeywords": "compress to kb, resize kb, reduce size, 20kb, 50kb, 100kb, 200kb, photo size, pdf size, form upload",
+  "toolIdCardScanTitle": "ID Card Scanner",
+  "toolIdCardScanDesc": "Both sides of a card on one page",
+  "toolIdCardScanKeywords": "id card scanner, cnic scan, aadhaar scan, both sides, card copy, license scan, front and back",
+  "toolPassportPhotoTitle": "Passport & ID Photo",
+  "toolPassportPhotoDesc": "Exact-size photos with a white background",
+  "toolPassportPhotoKeywords": "passport photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet",
+  "toolPdfReaderTitle": "PDF Reader",
+  "toolPdfReaderDesc": "Open, read and search any PDF",
+  "toolPdfReaderKeywords": "pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook"
 }
