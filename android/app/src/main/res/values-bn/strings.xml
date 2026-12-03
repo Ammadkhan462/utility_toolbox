@@ -17,4 +17,15 @@
 
     <!-- Quick Settings tile. -->
     <string name="tile_scan_qr">QR স্ক্যান</string>
+
+    <!-- Quick actions widget, Flashlight + Scan tiles, PDF Reader shortcut (1.3.0). -->
+    <string name="qa_widget_label">দ্রুত কাজ</string>
+    <string name="qa_widget_description">এক ট্যাপে ডকুমেন্ট ও QR কোড স্ক্যান, অনুবাদ বা ফ্ল্যাশলাইট চালু করুন।</string>
+    <string name="qa_flashlight">ফ্ল্যাশলাইট</string>
+    <string name="qa_state_on">চালু</string>
+    <string name="qa_state_off">বন্ধ</string>
+    <string name="qa_torch_unavailable">ফ্ল্যাশ ব্যস্ত। ফ্ল্যাশলাইট খোলা হচ্ছে…</string>
+    <string name="tile_scan_doc">ডক স্ক্যান</string>
+    <string name="shortcut_pdf_reader_short">PDF রিডার</string>
+    <string name="shortcut_pdf_reader_long">PDF খুলুন</string>
 </resources>

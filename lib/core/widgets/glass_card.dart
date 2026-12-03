@@ -49,7 +49,9 @@ class GlassCard extends StatelessWidget {
     final lightFill = AppColors.lightSurface.withValues(
       alpha: fillOpacity ?? 0.85,
     );
-    final darkFill = AppColors.darkGlassFill.withValues(
+    // Deep navy, not white: withValues() replaces the colour's own alpha, so
+    // the 13%-white darkGlassFill became 60% white and washed cards out.
+    final darkFill = AppColors.darkSurface.withValues(
       alpha: fillOpacity ?? 0.6,
     );
 

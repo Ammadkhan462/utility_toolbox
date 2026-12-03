@@ -4291,55 +4291,1824 @@ class AppLocalizationsTr extends AppLocalizations {
   String get wordPdfReady => 'PDF hazır';
 
   @override
-  String get toolCameraTranslateTitle => 'Camera Translate';
+  String get toolCameraTranslateTitle => 'Kamera Çeviri';
 
   @override
   String get toolCameraTranslateDesc =>
-      'Translate text in a photo, right on the picture';
+      'Tabelaları, menüleri ve etiketleri doğrudan fotoğraf üzerinde çevirin';
 
   @override
   String get toolCameraTranslateKeywords =>
-      'camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate';
+      'kamera çeviri, fotoğraf çeviri, resim çevirici, resim çevir, tabela çevir, menü çevir, OCR çeviri, tara ve çevir';
 
   @override
-  String get toolCompressToSizeTitle => 'Compress to Exact Size';
+  String get toolCompressToSizeTitle => 'Tam Boyuta Sıkıştır';
 
   @override
   String get toolCompressToSizeDesc =>
-      'Get a photo or PDF under 20, 50 or 100 KB';
+      'Fotoğraf, imza veya PDF\'yi her form için 20, 50 ya da 100 KB altına indirin';
 
   @override
   String get toolCompressToSizeKeywords =>
-      'compress to kb, resize kb, reduce size, 20kb, 50kb, 100kb, 200kb, photo size, pdf size, form upload';
+      'kb\'a sıkıştır, boyut küçült, fotoğraf küçült, 20kb, 50kb, 100kb, fotoğraf boyutu, imza, pdf küçült, form yükleme, sınav fotoğrafı, compress to kb';
 
   @override
-  String get toolIdCardScanTitle => 'ID Card Scanner';
+  String get toolIdCardScanTitle => 'Kimlik Kartı Tarayıcı';
 
   @override
-  String get toolIdCardScanDesc => 'Both sides of a card on one page';
+  String get toolIdCardScanDesc => 'Kimlik kartının iki yüzü tek sayfada';
 
   @override
   String get toolIdCardScanKeywords =>
-      'id card scanner, cnic scan, aadhaar scan, both sides, card copy, license scan, front and back';
+      'kimlik tarayıcı, kimlik kartı, tc kimlik, ön ve arka, iki yüz, kimlik fotokopisi, fotokopi, ehliyet, öğrenci kartı, id card scanner, cnic, aadhaar';
 
   @override
-  String get toolPassportPhotoTitle => 'Passport & ID Photo';
+  String get toolPassportPhotoTitle => 'Vesikalık ve Pasaport Fotoğrafı';
 
   @override
   String get toolPassportPhotoDesc =>
-      'Exact-size photos with a white background';
+      'Beyaz arka planlı, tam ölçülü fotoğraflar';
 
   @override
   String get toolPassportPhotoKeywords =>
-      'passport photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet';
+      'vesikalık, vesikalık fotoğraf, biyometrik fotoğraf, pasaport fotoğrafı, vize fotoğrafı, beyaz arka plan, passport photo, id photo, visa photo, 2x2, 35x45, 50x60, print sheet';
 
   @override
-  String get toolPdfReaderTitle => 'PDF Reader';
+  String get toolPdfReaderTitle => 'PDF Okuyucu';
 
   @override
-  String get toolPdfReaderDesc => 'Open, read and search any PDF';
+  String get toolPdfReaderDesc => 'Her PDF\'yi açın, okuyun ve içinde arayın';
 
   @override
   String get toolPdfReaderKeywords =>
-      'pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook';
+      'pdf okuyucu, pdf görüntüleyici, pdf aç, pdf oku, belge görüntüleyici, e-kitap, fotoğraf görüntüleyici, pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook, pdf opener, photo viewer';
+
+  @override
+  String get homeRecentFiles => 'Son dosyalar';
+
+  @override
+  String get homeRecentFilesSeeAll => 'Tümünü gör';
+
+  @override
+  String get homeTimeJustNow => 'Az önce';
+
+  @override
+  String homeTimeMinutesAgo(int count) {
+    return '$count dk önce';
+  }
+
+  @override
+  String homeTimeHoursAgo(int count) {
+    return '$count sa önce';
+  }
+
+  @override
+  String get homeTimeYesterday => 'Dün';
+
+  @override
+  String homeTimeDaysAgo(int count) {
+    return '$count gün önce';
+  }
+
+  @override
+  String get toolMagnifierTitle => 'Büyüteç';
+
+  @override
+  String get toolMagnifierDesc => 'Küçük yazıları ışık ve dondurma ile büyütün';
+
+  @override
+  String get toolMagnifierKeywords =>
+      'büyüteç, büyütme, yakınlaştır, zoom, küçük yazı, okuma, ilaç etiketi, fener, magnifier';
+
+  @override
+  String get toolSimCodesTitle => 'Bakiye ve SIM Kodları';
+
+  @override
+  String get toolSimCodesDesc =>
+      'Bakiye, internet ve numaranız için tek dokunuşla kodlar';
+
+  @override
+  String get toolSimCodesKeywords =>
+      'bakiye sorgula, ussd, sim kodları, numaramı öğren, kalan internet, müşteri hizmetleri, avans, balance check, sim codes, check number, data balance, jazz, zong, telenor, ufone, jio, airtel, vi, bsnl, grameenphone, robi, banglalink, teletalk, telkomsel, indosat, xl, axis, tri, smartfren';
+
+  @override
+  String get toolSoundMeterTitle => 'Ses Ölçer';
+
+  @override
+  String get toolSoundMeterDesc =>
+      'Ortamın ne kadar gürültülü olduğunu desibel olarak ölçün';
+
+  @override
+  String get toolSoundMeterKeywords =>
+      'ses ölçer, desibel, db, gürültü, ses seviyesi, gürültü ölçer, sound meter';
+
+  @override
+  String get docScanFilePrefix => 'Tarama';
+
+  @override
+  String get docScanReorderHint =>
+      'Sırayı değiştirmek için basılı tutup sürükleyin. Döndürmek, yeniden çekmek veya silmek için bir sayfaya dokunun.';
+
+  @override
+  String get docScanAddPages => 'Sayfa ekle';
+
+  @override
+  String get docScanNewScan => 'Yeni tarama';
+
+  @override
+  String get docScanRotateLeft => 'Sola döndür';
+
+  @override
+  String get docScanRotateRight => 'Sağa döndür';
+
+  @override
+  String get docScanRetake => 'Yeniden çek';
+
+  @override
+  String get docScanDeletePage => 'Sayfayı sil';
+
+  @override
+  String get docScanPageDeleted => 'Sayfa silindi';
+
+  @override
+  String get docScanMoveEarlier => 'Öne taşı';
+
+  @override
+  String get docScanMoveLater => 'Arkaya taşı';
+
+  @override
+  String get docScanOutputTitle => 'Çıktı';
+
+  @override
+  String get docScanFormatLabel => 'Kaydetme biçimi';
+
+  @override
+  String get docScanFormatPdf => 'PDF';
+
+  @override
+  String get docScanFormatJpg => 'JPG resimler';
+
+  @override
+  String get docScanPageSizeLabel => 'Sayfa boyutu';
+
+  @override
+  String get docScanSizeA4 => 'A4';
+
+  @override
+  String get docScanSizeLetter => 'Letter';
+
+  @override
+  String get docScanSizeFit => 'Resme göre';
+
+  @override
+  String get docScanQualityLabel => 'Kalite';
+
+  @override
+  String get docScanQualitySmall => 'Küçük dosya';
+
+  @override
+  String get docScanQualityStandard => 'Standart';
+
+  @override
+  String get docScanQualityHigh => 'Yüksek';
+
+  @override
+  String get docScanQualitySmallHint =>
+      'En küçük dosya — WhatsApp veya e-postayla hızlı gönderin';
+
+  @override
+  String get docScanQualityStandardHint => 'Net yazı, dengeli dosya boyutu';
+
+  @override
+  String get docScanQualityHighHint =>
+      'Baskı için tüm ayrıntılar — daha büyük dosya';
+
+  @override
+  String get docScanSearchable => 'Aranabilir metin';
+
+  @override
+  String get docScanSearchableHint =>
+      'Herhangi bir PDF okuyucuda kelime arayıp kopyalayın. İşlem telefonunuzda yapılır.';
+
+  @override
+  String get docScanFileName => 'Dosya adı';
+
+  @override
+  String get docScanSaveImages => 'Resimleri kaydet';
+
+  @override
+  String get docScanNextSteps => 'Bu taramayla daha fazlası';
+
+  @override
+  String get docScanActionExtract => 'Metni çıkar';
+
+  @override
+  String get docScanActionSign => 'İmzala';
+
+  @override
+  String get docScanActionCompress => 'Boyuta sıkıştır';
+
+  @override
+  String docScanBusyPreparing(int done, int total) {
+    return 'Sayfalar hazırlanıyor… $done/$total';
+  }
+
+  @override
+  String docScanBusyReading(int done, int total) {
+    return 'Metin okunuyor… $done/$total';
+  }
+
+  @override
+  String get docScanBusyBuilding => 'PDF\'niz oluşturuluyor…';
+
+  @override
+  String get docScanBusySaving => 'Kaydediliyor…';
+
+  @override
+  String get docScanNoTextLayer =>
+      'Aranabilir metin olmadan kaydedildi — metin okuma bu telefonda henüz hazır değil.';
+
+  @override
+  String get docScanDiscardTitle => 'Bu tarama silinsin mi?';
+
+  @override
+  String get docScanDiscardBody => 'Taranan sayfalar henüz kaydedilmedi.';
+
+  @override
+  String get docScanDiscard => 'Sil';
+
+  @override
+  String get docScanKeepEditing => 'Düzenlemeye devam et';
+
+  @override
+  String get docScanBadgeEdges => 'Otomatik kenarlar';
+
+  @override
+  String get docScanBadgeSearchable => 'Aranabilir PDF';
+
+  @override
+  String get docScanBadgeOffline => 'Telefonunuzda kalır';
+
+  @override
+  String get docScanExportFailed =>
+      'Dosya oluşturulamadı. Lütfen tekrar deneyin.';
+
+  @override
+  String docScanPageOf(int number, int total) {
+    return 'Sayfa $number/$total';
+  }
+
+  @override
+  String get idCardIntroTitle => 'İki yüz, tek sayfa';
+
+  @override
+  String get idCardIntro =>
+      'Her türlü kartın ön ve arka yüzünü tarayın — kimlik kartı, ehliyet veya öğrenci kartı — ve yazdırmaya ya da paylaşmaya hazır temiz bir sayfa alın.';
+
+  @override
+  String get idCardFront => 'Ön yüz';
+
+  @override
+  String get idCardBack => 'Arka yüz';
+
+  @override
+  String get idCardScanFront => 'Ön yüzü tara';
+
+  @override
+  String get idCardScanBack => 'Arka yüzü tara';
+
+  @override
+  String idCardStepOf(int step) {
+    return 'Adım $step/2';
+  }
+
+  @override
+  String get idCardTipsTitle => 'Temiz tarama için ipuçları';
+
+  @override
+  String get idCardTipFlat => 'Kartı düz ve koyu renkli bir yüzeye koyun';
+
+  @override
+  String get idCardTipLight =>
+      'Parlak ve eşit ışık kullanın, yansımadan kaçının';
+
+  @override
+  String get idCardTipEdges =>
+      'Telefonu kartın tam üstünde düz tutun — kenarlar sizin için kırpılır';
+
+  @override
+  String get idCardRotate => 'Döndür';
+
+  @override
+  String get idCardRetake => 'Yeniden çek';
+
+  @override
+  String get idCardRemove => 'Kaldır';
+
+  @override
+  String get idCardSwap => 'Yüzleri değiştir';
+
+  @override
+  String get idCardFromGallery => 'Bunun yerine fotoğraf seç';
+
+  @override
+  String get idCardBackOptional =>
+      'Arka yüz yok mu? Yalnızca ön yüzü kaydedebilirsiniz.';
+
+  @override
+  String get idCardLayoutTitle => 'Sayfa düzeni';
+
+  @override
+  String get idCardPaper => 'Kâğıt';
+
+  @override
+  String get idCardSize => 'Kart boyutu';
+
+  @override
+  String get idCardActual => 'Gerçek boyut';
+
+  @override
+  String get idCardFitWidth => 'Genişliğe sığdır';
+
+  @override
+  String get idCardActualHint =>
+      'Kartın gerçek boyutunda yazdırılır (85,6 × 54 mm). %100 ölçekte yazdırın.';
+
+  @override
+  String get idCardFitHint =>
+      'Kartlar sayfa genişliğini doldurur — okumak daha kolay.';
+
+  @override
+  String get idCardLabels => 'Ön ve Arka etiketlerini göster';
+
+  @override
+  String get idCardFilePrefix => 'Kimlik Kartı';
+
+  @override
+  String get idCardSaveJpg => 'JPG kaydet';
+
+  @override
+  String get idCardPrint => 'Yazdır';
+
+  @override
+  String get idCardShareTitle => 'Paylaşma biçimi';
+
+  @override
+  String get idCardSharePdf => 'PDF belgesi';
+
+  @override
+  String get idCardShareJpg => 'Tek resim (JPG)';
+
+  @override
+  String get idCardPreview => 'Sayfa önizlemesi';
+
+  @override
+  String get idCardPrintFailed => 'Bu telefonda yazdırma kullanılamıyor.';
+
+  @override
+  String get idCardFrontLabel => 'Ön';
+
+  @override
+  String get idCardBackLabel => 'Arka';
+
+  @override
+  String get idCardImageSaved => 'Resim galeriye kaydedildi';
+
+  @override
+  String get idCardEmptySlot => 'Henüz taranmadı';
+
+  @override
+  String get readerOpenPdf => 'PDF Aç';
+
+  @override
+  String get readerHeroTitle => 'Her PDF\'yi okuyun';
+
+  @override
+  String get readerHeroBody =>
+      'Hızlı ve gizli. İnternetsiz çalışır, kaldığınız sayfayı hatırlar.';
+
+  @override
+  String get readerBadgeSearch => 'Arama';
+
+  @override
+  String get readerBadgeNight => 'Gece modu';
+
+  @override
+  String get readerBadgeListen => 'Sesli okuma';
+
+  @override
+  String get readerBadgeOffline => 'Çevrimdışı';
+
+  @override
+  String get readerContinueReading => 'Okumaya devam et';
+
+  @override
+  String get readerContinue => 'Devam et';
+
+  @override
+  String get readerRecent => 'Son açılanlar';
+
+  @override
+  String get readerEmptyTitle => 'Henüz PDF yok';
+
+  @override
+  String get readerEmptyBody =>
+      'Açtığınız PDF\'ler burada görünür, böylece kaldığınız yerden devam edebilirsiniz.';
+
+  @override
+  String get readerTipTitle => 'PDF\'leri doğrudan WhatsApp\'tan açın';
+
+  @override
+  String get readerTipBody =>
+      'WhatsApp, İndirilenler veya e-postada bir PDF\'ye dokunun, Toolbox\'ı seçin ve “Her zaman”a dokunun.';
+
+  @override
+  String readerPageOf(int page, int total) {
+    return 'Sayfa $page / $total';
+  }
+
+  @override
+  String readerPages(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sayfa',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerAgoJustNow => 'Az önce';
+
+  @override
+  String readerAgoMinutes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dk önce',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String readerAgoHours(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count saat önce',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerAgoYesterday => 'Dün';
+
+  @override
+  String readerAgoDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count gün önce',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerRemove => 'Listeden kaldır';
+
+  @override
+  String get readerRemoved => 'Listeden kaldırıldı';
+
+  @override
+  String get readerLoading => 'PDF açılıyor…';
+
+  @override
+  String get readerErrorInvalid =>
+      'Bu dosya açılamıyor. Bozuk olabilir veya gerçek bir PDF değildir.';
+
+  @override
+  String get readerErrorMissing =>
+      'Bu dosya artık yok. Taşınmış veya silinmiş olabilir.';
+
+  @override
+  String get readerOpenAnother => 'Başka PDF aç';
+
+  @override
+  String get readerPasswordTitle => 'Bu PDF kilitli';
+
+  @override
+  String get readerPasswordBody =>
+      'Okumak için şifresini girin. Şifre telefonunuzda kalır.';
+
+  @override
+  String get readerPasswordLabel => 'Şifre';
+
+  @override
+  String get readerPasswordWrong => 'Şifre yanlış. Lütfen tekrar deneyin.';
+
+  @override
+  String get readerUnlock => 'Aç';
+
+  @override
+  String get readerShowPassword => 'Şifreyi göster';
+
+  @override
+  String get readerHidePassword => 'Şifreyi gizle';
+
+  @override
+  String get readerSearchHint => 'Belgede ara';
+
+  @override
+  String get readerSearchNoMatches => 'Sonuç yok';
+
+  @override
+  String readerSearchCount(int current, int total) {
+    return '$current / $total';
+  }
+
+  @override
+  String get readerSearching => 'Aranıyor…';
+
+  @override
+  String get readerSearchNoText =>
+      'Bu PDF\'de aranabilir metin yok. Taranmış bir belge olabilir.';
+
+  @override
+  String get readerSearchNext => 'Sonraki sonuç';
+
+  @override
+  String get readerSearchPrevious => 'Önceki sonuç';
+
+  @override
+  String get readerSearchClose => 'Aramayı kapat';
+
+  @override
+  String get readerAppearance => 'Sayfa rengi';
+
+  @override
+  String get readerThemeDay => 'Gündüz';
+
+  @override
+  String get readerThemeSepia => 'Sepya';
+
+  @override
+  String get readerThemeNight => 'Gece';
+
+  @override
+  String get readerGoToPage => 'Sayfaya git';
+
+  @override
+  String get readerPageNumber => 'Sayfa numarası';
+
+  @override
+  String get readerGo => 'Git';
+
+  @override
+  String get readerTools => 'Araçlar';
+
+  @override
+  String get readerToolsTitle => 'Bu PDF ile daha fazlasını yapın';
+
+  @override
+  String get readerListen => 'Dinle';
+
+  @override
+  String readerReadingAloud(int page) {
+    return '$page. sayfa sesli okunuyor';
+  }
+
+  @override
+  String get readerNoTextToRead =>
+      'Burada sesli okunacak metin yok. Taranmış bir görsel olabilir.';
+
+  @override
+  String get readerPrint => 'Yazdır';
+
+  @override
+  String get readerPrintFailed => 'Şu anda yazdırılamıyor.';
+
+  @override
+  String get readerScrollHandle => 'Sayfalarda gezinmek için sürükleyin';
+
+  @override
+  String get imageViewerTitle => 'Fotoğraf';
+
+  @override
+  String imageViewerOf(int index, int total) {
+    return '$index / $total';
+  }
+
+  @override
+  String get imageViewerDetails => 'Ayrıntılar';
+
+  @override
+  String get imageViewerName => 'Ad';
+
+  @override
+  String get imageViewerSize => 'Boyut';
+
+  @override
+  String get imageViewerDimensions => 'Çözünürlük';
+
+  @override
+  String get imageViewerOpenFailed => 'Bu görsel açılamadı.';
+
+  @override
+  String get imageViewerDoMore => 'Bu fotoğrafla daha fazlasını yapın';
+
+  @override
+  String get imageViewerEmpty => 'Gösterilecek görsel yok';
+
+  @override
+  String get cameraTranslateHeroTitle => 'Her fotoğrafı çevirin';
+
+  @override
+  String get cameraTranslateHeroBody =>
+      'Bir tabelanın, menünün ya da formun fotoğrafını çekin ve kendi dilinizde okuyun — doğrudan resmin üzerinde.';
+
+  @override
+  String get cameraTranslateTakePhoto => 'Fotoğraf çek';
+
+  @override
+  String get cameraTranslateChoosePhoto => 'Fotoğraf seç';
+
+  @override
+  String get cameraTranslateFrom => 'Kaynak';
+
+  @override
+  String get cameraTranslateTo => 'Hedef';
+
+  @override
+  String get cameraTranslateAutoDetect => 'Dili algıla';
+
+  @override
+  String get cameraTranslateAutoSubtitle =>
+      'Fotoğrafın dilini sizin için bulur';
+
+  @override
+  String cameraTranslateDetected(String language) {
+    return 'Algılanan: $language';
+  }
+
+  @override
+  String get cameraTranslateSwap => 'Dilleri değiştir';
+
+  @override
+  String get cameraTranslateTipsTitle => 'En iyi sonuç için ipuçları';
+
+  @override
+  String get cameraTranslateTipSteady =>
+      'Telefonu sabit tutun ve ekranı metinle doldurun.';
+
+  @override
+  String get cameraTranslateTipLight =>
+      'İyi ışık kullanın, parlamadan ve gölgeden kaçının.';
+
+  @override
+  String get cameraTranslateTipTap =>
+      'Çeviriden sonra kopyalamak veya dinlemek için herhangi bir metne dokunun.';
+
+  @override
+  String get cameraTranslateScriptsNote =>
+      'İngilizce ve Latin alfabesiyle yazılan diğer dilleri, Hintçe, Marathi, Çince, Japonca ve Korece’yi okur. Urduca, Arapça, Bengalce veya Rusça gibi diğer yazılar henüz fotoğraftan okunamıyor.';
+
+  @override
+  String get cameraTranslatePreparing => 'Fotoğraf açılıyor…';
+
+  @override
+  String get cameraTranslateReading => 'Metin aranıyor…';
+
+  @override
+  String get cameraTranslateTranslating => 'Çevriliyor…';
+
+  @override
+  String cameraTranslateProgress(int done, int total) {
+    return '$done/$total';
+  }
+
+  @override
+  String cameraTranslateDownloading(String language) {
+    return '$language indiriliyor…';
+  }
+
+  @override
+  String get cameraTranslateDownloadNote =>
+      'Yaklaşık 30 MB, yalnızca ilk seferde. Sonrasında internetsiz çalışır.';
+
+  @override
+  String cameraTranslateDownloadStep(int current, int total) {
+    return 'Dil $current/$total';
+  }
+
+  @override
+  String get cameraTranslateFinishing => 'Neredeyse bitti…';
+
+  @override
+  String get cameraTranslateNoTextTitle => 'Metin bulunamadı';
+
+  @override
+  String get cameraTranslateNoTextBody =>
+      'Metne daha yakından, iyi ışıkta ve telefonu sabit tutarak tekrar deneyin.';
+
+  @override
+  String get cameraTranslateNoTextHint =>
+      'Urduca, Arapça, Bengalce veya Rusça yazılar henüz fotoğraftan okunamıyor.';
+
+  @override
+  String get cameraTranslateOpenFailed =>
+      'Bu fotoğraf açılamadı. Başka bir tane deneyin.';
+
+  @override
+  String get cameraTranslateDownloadFailed =>
+      'Dil indirilemedi. İnternete bağlanıp tekrar deneyin — bu yalnızca bir kez gerekir.';
+
+  @override
+  String get cameraTranslateReaderNotReady =>
+      'Google Play hizmetleri bu dil için metin okuyucuyu hâlâ hazırlıyor. İnternet bağlantınızı kontrol edip bir dakika sonra tekrar deneyin.';
+
+  @override
+  String get cameraTranslateReadTimeout =>
+      'Metni okumak çok uzun sürdü. Lütfen tekrar deneyin.';
+
+  @override
+  String get cameraTranslateFailed =>
+      'Çeviri sırasında bir sorun oluştu. Lütfen tekrar deneyin.';
+
+  @override
+  String get cameraTranslateTryAgain => 'Tekrar dene';
+
+  @override
+  String get cameraTranslateNewPhoto => 'Yeni fotoğraf';
+
+  @override
+  String get cameraTranslateOriginal => 'Orijinal';
+
+  @override
+  String get cameraTranslateTranslated => 'Çeviri';
+
+  @override
+  String get cameraTranslateTranslation => 'Çeviri';
+
+  @override
+  String get cameraTranslateHint =>
+      'Ayrıntılar için bir metne dokunun · Orijinali görmek için basılı tutun';
+
+  @override
+  String get cameraTranslatePhotoLabel =>
+      'Çevrilmiş metin içeren fotoğraf. Yakınlaştırmak için iki parmakla açın veya iki kez dokunun.';
+
+  @override
+  String get cameraTranslateCopyAll => 'Tümünü kopyala';
+
+  @override
+  String get cameraTranslateTranslatorShort => 'Çevirmen';
+
+  @override
+  String get cameraTranslateOpenTranslator => 'Çevirmende aç';
+
+  @override
+  String get cameraTranslateSaveToGallery => 'Galeriye kaydet';
+
+  @override
+  String get cameraTranslateListen => 'Dinle';
+
+  @override
+  String cameraTranslateAlreadyIn(String language) {
+    return 'Bu metin zaten $language.';
+  }
+
+  @override
+  String cameraTranslateAllSame(String language) {
+    return 'Bu metin zaten $language. “Hedef” bölümünden başka bir dil seçin.';
+  }
+
+  @override
+  String get cameraTranslateSearch => 'Dil ara';
+
+  @override
+  String get cameraTranslateNoMatch => 'Dil bulunamadı';
+
+  @override
+  String get ppStepSize => 'Boyut';
+
+  @override
+  String get ppStepAlign => 'Hizala';
+
+  @override
+  String get ppStepBackground => 'Arka plan';
+
+  @override
+  String get ppStepSave => 'Kaydet';
+
+  @override
+  String ppStepOf(int current, int total) {
+    return 'Adım $current / $total';
+  }
+
+  @override
+  String get ppChooseSizeTitle => 'Fotoğraf boyutunu seçin';
+
+  @override
+  String get ppChooseSizeBody =>
+      'Ülkenizi ve belgenizi seçin. Daha sonra değiştirebilirsiniz.';
+
+  @override
+  String get ppSearchHint => 'Ülke veya boyut arayın, ör. 35x45';
+
+  @override
+  String get ppLastUsed => 'Son kullanılan';
+
+  @override
+  String get ppCountries => 'Ülkeler';
+
+  @override
+  String get ppCommonSizes => 'Yaygın boyutlar';
+
+  @override
+  String get ppCommonSize => 'Yaygın boyut';
+
+  @override
+  String get ppCustomSize => 'Özel boyut';
+
+  @override
+  String get ppCustomSizeDesc =>
+      'Kendi genişlik ve yüksekliğiniz (mm veya piksel)';
+
+  @override
+  String get ppNoResults => 'Aramanızla eşleşen boyut yok.';
+
+  @override
+  String get ppOfficialNote =>
+      'Kurallar değişebilir. Fotoğrafınızı teslim etmeden önce güncel resmî şartları kontrol edin.';
+
+  @override
+  String get ppPhotoAdded => 'Fotoğraf eklendi. Şimdi boyutu seçin.';
+
+  @override
+  String get ppChangePhoto => 'Değiştir';
+
+  @override
+  String get ppCustomTitle => 'Özel boyut';
+
+  @override
+  String get ppUnitMm => 'Milimetre';
+
+  @override
+  String get ppUnitPx => 'Piksel';
+
+  @override
+  String get ppWidth => 'Genişlik';
+
+  @override
+  String get ppHeight => 'Yükseklik';
+
+  @override
+  String ppCustomRange(String min, String max) {
+    return '$min ile $max arasında bir değer girin';
+  }
+
+  @override
+  String get ppUseSize => 'Bu boyutu kullan';
+
+  @override
+  String get ppCountryPakistan => 'Pakistan';
+
+  @override
+  String get ppCountryIndia => 'Hindistan';
+
+  @override
+  String get ppCountryIndonesia => 'Endonezya';
+
+  @override
+  String get ppCountryUk => 'Birleşik Krallık';
+
+  @override
+  String get ppCountrySchengen => 'Schengen / AB';
+
+  @override
+  String get ppCountryUsa => 'ABD';
+
+  @override
+  String get ppCountryCanada => 'Kanada';
+
+  @override
+  String get ppCountryAustralia => 'Avustralya';
+
+  @override
+  String get ppCountryChina => 'Çin';
+
+  @override
+  String get ppDocPassport => 'Pasaport';
+
+  @override
+  String get ppDocVisa => 'Vize';
+
+  @override
+  String get ppDocPassportVisa => 'Pasaport ve vize';
+
+  @override
+  String get ppDocPassportForms => 'Pasaport ve kimlik formları';
+
+  @override
+  String get ppDocVisaId => 'Vize ve kimlik kartı';
+
+  @override
+  String get ppDocForms => 'Formlar ve başvurular';
+
+  @override
+  String get ppAddPhotoTitle => 'Fotoğrafınızı ekleyin';
+
+  @override
+  String get ppAddPhotoBody =>
+      'Net ve yeni bir fotoğraf kullanın. Sonraki adımda hizalayacaksınız.';
+
+  @override
+  String get ppTipWall => 'Düz, açık renkli bir duvarın önünde durun';
+
+  @override
+  String get ppTipLight => 'Yüzde gölge olmayan, yumuşak ve eşit ışık kullanın';
+
+  @override
+  String get ppTipLook => 'Kameraya düz bakın, yüz ifadeniz doğal olsun';
+
+  @override
+  String get ppOnDevice => 'Telefonunuzda kalır';
+
+  @override
+  String get ppPrintReady => 'Baskıya hazır 300 DPI';
+
+  @override
+  String get ppPreparing => 'Fotoğraf açılıyor…';
+
+  @override
+  String get ppOpenFailed =>
+      'Bu fotoğraf açılamadı. Başka bir fotoğraf deneyin.';
+
+  @override
+  String get ppAlignHint =>
+      'Başın üstü üst çizgide, çene alttaki iki çizginin arasında olacak şekilde sürükleyin ve yakınlaştırın.';
+
+  @override
+  String get ppGuideTop => 'Başın üstü';
+
+  @override
+  String get ppGuideChin => 'Çene';
+
+  @override
+  String get ppEditorLabel =>
+      'Fotoğraf konumu. Taşımak için sürükleyin, yakınlaştırmak için iki parmağınızı açın.';
+
+  @override
+  String get ppNotCovered =>
+      'Fotoğrafın bir kısmı boş. Yakınlaştırın veya fotoğrafı kaydırın.';
+
+  @override
+  String get ppStraighten => 'Düzelt';
+
+  @override
+  String get ppAutoFit => 'Otomatik hizala';
+
+  @override
+  String get ppAutoFitting => 'Yüz aranıyor…';
+
+  @override
+  String get ppNext => 'İleri';
+
+  @override
+  String get ppBgOriginal => 'Orijinal';
+
+  @override
+  String get ppBgWhite => 'Beyaz';
+
+  @override
+  String get ppBgLightGrey => 'Açık gri';
+
+  @override
+  String get ppBgLightBlue => 'Açık mavi';
+
+  @override
+  String get ppBgBlue => 'Mavi';
+
+  @override
+  String get ppBgRed => 'Kırmızı';
+
+  @override
+  String get ppBgHint =>
+      'Çoğu pasaport ve vize düz beyaz veya açık renkli arka plan ister.';
+
+  @override
+  String get ppBgFinding => 'Fotoğraftaki kişi bulunuyor…';
+
+  @override
+  String get ppBgDownloading =>
+      'Arka plan aracı hazırlanıyor. Bu yalnızca bir kez olur ve internet gerekir…';
+
+  @override
+  String get ppBgNotReady =>
+      'Arka plan aracı henüz hazır değil. İnternet bağlantınızı kontrol edip bir dakika sonra tekrar deneyin.';
+
+  @override
+  String get ppBgNoPerson =>
+      'Bu fotoğrafta kişi bulunamadı, bu yüzden arka plan değiştirilemiyor.';
+
+  @override
+  String get ppBgFailed =>
+      'Arka plan değiştirilemedi. Orijinali kullanabilirsiniz.';
+
+  @override
+  String get ppYourPhoto => 'Fotoğrafınız';
+
+  @override
+  String get ppHoldToCompare => 'Orijinali görmek için basılı tutun';
+
+  @override
+  String get ppBrightness => 'Parlaklık';
+
+  @override
+  String get ppContrast => 'Kontrast';
+
+  @override
+  String get ppRendering => 'Fotoğrafınız hazırlanıyor…';
+
+  @override
+  String get ppRenderFailed =>
+      'Fotoğraf hazırlanırken bir sorun oluştu. Lütfen tekrar deneyin.';
+
+  @override
+  String ppPixels(int width, int height) {
+    return '$width × $height piksel';
+  }
+
+  @override
+  String ppDpi(int dpi) {
+    return '$dpi DPI';
+  }
+
+  @override
+  String get ppSavePhoto => 'Fotoğrafı kaydet';
+
+  @override
+  String get ppMakeSmaller => 'Küçült';
+
+  @override
+  String get ppMakeSmallerHint =>
+      'Küçük dosya isteyen siteler için, örneğin 50 KB altı.';
+
+  @override
+  String get ppPrintSheet => 'Baskı sayfası';
+
+  @override
+  String get ppPrintSheetBody =>
+      'Herhangi bir fotoğrafçıda tek sayfaya çok sayıda kopya bastırın.';
+
+  @override
+  String get ppPaper4x6 => '10×15 cm (4×6 inç)';
+
+  @override
+  String get ppPaperA4 => 'A4';
+
+  @override
+  String ppCopiesFit(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count fotoğraf sığıyor',
+      one: '1 fotoğraf sığıyor',
+      zero: 'Bu kâğıda fotoğraf sığmıyor',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ppCopies => 'Kopya';
+
+  @override
+  String get ppFewerCopies => 'Daha az kopya';
+
+  @override
+  String get ppMoreCopies => 'Daha fazla kopya';
+
+  @override
+  String get ppSavePdf => 'PDF kaydet';
+
+  @override
+  String get ppSaveImage => 'Görsel kaydet';
+
+  @override
+  String get ppPrintTip =>
+      'Gerçek boyutta (%100) yazdırın. \"Sayfaya sığdır\" seçeneğini kapatın.';
+
+  @override
+  String get ppSharedInstead =>
+      'Kaydedilemedi, bu yüzden paylaşım menüsü açıldı.';
+
+  @override
+  String get ppNewPhoto => 'Yeni fotoğraf';
+
+  @override
+  String get ctsPickTitle => 'Yüklenecek kadar küçültün';
+
+  @override
+  String get ctsPickBody =>
+      'Fotoğraf, imza veya PDF\'yi formun istediği boyuta tam olarak küçültün: 20 KB, 50 KB ya da 1 MB gibi. SSC, IBPS, UPSC, PPSC, Teletalk ve CPNS için hazır boyutlar.';
+
+  @override
+  String get ctsPickPhotos => 'Fotoğraf seç';
+
+  @override
+  String get ctsPickPdf => 'PDF veya dosya seç';
+
+  @override
+  String get ctsBadgeOffline => 'İnternetsiz çalışır';
+
+  @override
+  String get ctsPrivacyNote => 'Dosyalarınız telefonunuzdan hiç çıkmaz.';
+
+  @override
+  String get ctsOpening => 'Açılıyor…';
+
+  @override
+  String ctsOpeningN(int current, int total) {
+    return 'Fotoğraf $current/$total açılıyor…';
+  }
+
+  @override
+  String get ctsChange => 'Değiştir';
+
+  @override
+  String ctsPdfInfo(String size, int pages) {
+    String _temp0 = intl.Intl.pluralLogic(
+      pages,
+      locale: localeName,
+      other: '$pages sayfa',
+    );
+    return '$size · $_temp0';
+  }
+
+  @override
+  String ctsPhotosCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count fotoğraf',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String ctsPhotosTotal(String size) {
+    return 'Toplam $size';
+  }
+
+  @override
+  String ctsBatchLimit(int count) {
+    return 'Yalnızca ilk $count fotoğraf eklendi.';
+  }
+
+  @override
+  String ctsSomeSkipped(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dosya açılamadı',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsTargetTitle => 'Hedef boyut';
+
+  @override
+  String get ctsTargetHint => 'Formunuzun izin verdiği en büyük boyutu seçin.';
+
+  @override
+  String get ctsCustom => 'Özel';
+
+  @override
+  String get ctsCustomLabel => 'Boyut';
+
+  @override
+  String get ctsCustomTooSmall => 'En az 2 KB seçin.';
+
+  @override
+  String get ctsAlreadySmaller => 'Dosyanız zaten bundan küçük.';
+
+  @override
+  String get ctsChooseTarget => 'Hedef boyut seçin';
+
+  @override
+  String ctsCompressTo(String size) {
+    return '$size boyutuna sıkıştır';
+  }
+
+  @override
+  String get ctsExactTitle => 'Piksel olarak tam boyut';
+
+  @override
+  String get ctsExactHint => 'Yalnızca form isterse, ör. 200 × 230';
+
+  @override
+  String get ctsWidth => 'Genişlik (px)';
+
+  @override
+  String get ctsHeight => 'Yükseklik (px)';
+
+  @override
+  String get ctsKeepAspect => 'Oranları koru';
+
+  @override
+  String get ctsFitCrop => 'Kırparak doldur';
+
+  @override
+  String get ctsFitPad => 'Beyaz kenar ekle';
+
+  @override
+  String get ctsPresetPhoto => 'Fotoğraf';
+
+  @override
+  String get ctsPresetSignature => 'İmza';
+
+  @override
+  String get ctsPresetPassport => 'Pasaport';
+
+  @override
+  String get ctsPresetSquare => 'Kare';
+
+  @override
+  String get ctsPresetThumb => 'Parmak izi';
+
+  @override
+  String get ctsDimsInvalid =>
+      '16 ile 8000 arasında genişlik ve yükseklik girin.';
+
+  @override
+  String get ctsTransparentNote =>
+      'JPG olarak kaydedilir. Saydam alanlar beyaz olur.';
+
+  @override
+  String get ctsPdfNote =>
+      'Önce PDF\'yi metnini değiştirmeden küçültmeyi deneriz.';
+
+  @override
+  String get ctsPresetsButton => 'Form ön ayarları';
+
+  @override
+  String get ctsPresetsHint =>
+      'SSC, IBPS, UPSC, PPSC, Teletalk, CPNS ve dahası';
+
+  @override
+  String get ctsPresetsTitle => 'Form ön ayarları';
+
+  @override
+  String get ctsPresetsSearch => 'Sınav veya form ara';
+
+  @override
+  String get ctsPresetsNotice =>
+      'Son duyuruyu kontrol edin — kurallar her dönemde değişir.';
+
+  @override
+  String get ctsPresetsEmpty => 'Aramanızla eşleşen ön ayar yok.';
+
+  @override
+  String get ctsClearPreset => 'Ön ayarı kaldır';
+
+  @override
+  String get ctsCountryPakistan => 'Pakistan';
+
+  @override
+  String get ctsCountryIndia => 'Hindistan';
+
+  @override
+  String get ctsCountryBangladesh => 'Bangladeş';
+
+  @override
+  String get ctsCountryIndonesia => 'Endonezya';
+
+  @override
+  String get ctsCountryGeneral => 'Her form';
+
+  @override
+  String get ctsTypePhoto => 'Fotoğraf';
+
+  @override
+  String get ctsTypeSignature => 'İmza';
+
+  @override
+  String get ctsTypeThumb => 'Sol başparmak izi';
+
+  @override
+  String get ctsTypePhotoSelfie => 'Fotoğraf ve selfie';
+
+  @override
+  String get ctsCleanSignature => 'İmzayı temizle';
+
+  @override
+  String get ctsCleanSignatureHint =>
+      'Kâğıdı bembeyaz, mürekkebi daha koyu yapar.';
+
+  @override
+  String get ctsWorkingPhoto => 'Sıkıştırılıyor…';
+
+  @override
+  String ctsWorkingPhotoN(int current, int total) {
+    return 'Fotoğraf $current/$total sıkıştırılıyor…';
+  }
+
+  @override
+  String get ctsPdfOptimizing => 'Metin değiştirilmeden küçültülüyor…';
+
+  @override
+  String ctsPdfRendering(int current, int total) {
+    return 'Sayfa $current/$total okunuyor…';
+  }
+
+  @override
+  String get ctsPdfSearching => 'En iyi kalite aranıyor…';
+
+  @override
+  String ctsPdfBuilding(int current, int total) {
+    return 'Sayfa $current/$total oluşturuluyor…';
+  }
+
+  @override
+  String get ctsRasterTitle => 'Sayfalar görüntüye dönüştürülsün mü?';
+
+  @override
+  String ctsRasterBody(String size) {
+    return 'Bu PDF ancak sayfaları resim olarak kaydedilirse $size altına iner. Sayfalar aynı görünür ama metni seçemez, kopyalayamaz veya arayamazsınız.';
+  }
+
+  @override
+  String get ctsRasterContinue => 'Devam et';
+
+  @override
+  String ctsUnderBadge(String size) {
+    return '$size altında';
+  }
+
+  @override
+  String ctsWithinRange(String range) {
+    return '$range aralığında';
+  }
+
+  @override
+  String ctsAlreadyUnder(String size) {
+    return 'Zaten $size altında';
+  }
+
+  @override
+  String get ctsAlreadyUnderBody =>
+      'Değişiklik gerekmez. Olduğu gibi yükleyebilirsiniz.';
+
+  @override
+  String ctsNotReached(String size) {
+    return '$size hedefine ulaşılamadı';
+  }
+
+  @override
+  String ctsNotReachedBody(String size) {
+    return 'Yapabildiğimiz en küçük boyut $size. Daha büyük bir hedef veya daha az piksel deneyin.';
+  }
+
+  @override
+  String ctsBelowMin(String size) {
+    return '$size değerinden küçük';
+  }
+
+  @override
+  String get ctsBelowMinBody =>
+      'Bazı formlar bu kadar küçük dosyaları kabul etmez. Daha net ve ayrıntılı bir fotoğraf deneyin.';
+
+  @override
+  String ctsBatchSummary(int ok, int total, String size) {
+    return '$total dosyadan $ok tanesi $size aralığında';
+  }
+
+  @override
+  String ctsSmaller(int percent) {
+    return '%$percent daha küçük';
+  }
+
+  @override
+  String get ctsBefore => 'Önce';
+
+  @override
+  String get ctsAfter => 'Sonra';
+
+  @override
+  String get ctsZoomHint =>
+      'Kaliteyi kontrol etmek için iki parmakla yakınlaştırın';
+
+  @override
+  String ctsPdfPages(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sayfa',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsTextKept => 'Metin hâlâ seçilebilir';
+
+  @override
+  String get ctsTextImages => 'Sayfalar artık görüntü (metin seçilemez)';
+
+  @override
+  String get ctsSavePhoto => 'Galeriye kaydet';
+
+  @override
+  String ctsSaveAll(int count) {
+    return 'Tümünü kaydet ($count)';
+  }
+
+  @override
+  String get ctsSavePdf => 'İndirilenlere kaydet';
+
+  @override
+  String get ctsShareAll => 'Tümünü paylaş';
+
+  @override
+  String ctsSavedCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count fotoğraf galeriye kaydedildi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsChangeTarget => 'Boyutu değiştir';
+
+  @override
+  String get ctsNewFile => 'Yeni dosya';
+
+  @override
+  String ctsPhotoN(int number) {
+    return 'Fotoğraf $number';
+  }
+
+  @override
+  String get ctsErrorOpen =>
+      'Bu dosya açılamadı. Bozuk olabilir ya da fotoğraf (JPG, PNG, HEIC, WebP) veya PDF değildir.';
+
+  @override
+  String get ctsErrorLocked =>
+      'Bu PDF parolayla korunuyor. Önce kilidini açın, sonra tekrar deneyin.';
+
+  @override
+  String get ctsErrorEmpty => 'Bu PDF\'de sayfa yok.';
+
+  @override
+  String get ctsErrorFailed =>
+      'Sıkıştırırken bir sorun oluştu. Lütfen tekrar deneyin.';
+
+  @override
+  String get ctsChooseAnother => 'Başka dosya seç';
+
+  @override
+  String get simCodesSetupIntro =>
+      'Ülkenizi ve operatörünüzü seçin. Kodlar tek dokunuşla telefonun tuş takımında açılır.';
+
+  @override
+  String get simCodesCountry => 'Ülkeniz';
+
+  @override
+  String get simCodesNetwork => 'Operatörünüz';
+
+  @override
+  String get simCodesNetworkHint =>
+      'Bir tane seçin; çift SIM kullanıyorsanız iki tane.';
+
+  @override
+  String simCodesSimSlot(int n) {
+    return 'SIM $n';
+  }
+
+  @override
+  String get simCodesChangeNetwork => 'Operatörü değiştir';
+
+  @override
+  String get simCodesNoNetwork => 'Operatör seçilmedi';
+
+  @override
+  String get simCodesCountryPK => 'Pakistan';
+
+  @override
+  String get simCodesCountryIN => 'Hindistan';
+
+  @override
+  String get simCodesCountryBD => 'Bangladeş';
+
+  @override
+  String get simCodesCountryID => 'Endonezya';
+
+  @override
+  String get simCodesBalance => 'Bakiye';
+
+  @override
+  String get simCodesBalanceDesc => 'Kalan bakiyenizi öğrenin';
+
+  @override
+  String get simCodesData => 'İnternet';
+
+  @override
+  String get simCodesDataDesc => 'Kalan internetinizi öğrenin';
+
+  @override
+  String get simCodesMyNumber => 'Numaram';
+
+  @override
+  String get simCodesMyNumberDesc => 'Kendi telefon numaranızı görün';
+
+  @override
+  String get simCodesPackages => 'Paketler';
+
+  @override
+  String get simCodesPackagesDesc =>
+      'Etkin paket ve abonelikleri görün, istemediklerinizi durdurun';
+
+  @override
+  String get simCodesCare => 'Müşteri hizmetleri';
+
+  @override
+  String get simCodesCareDesc => 'Operatörünüzün yardım hattını arayın';
+
+  @override
+  String get simCodesAdvance => 'Avans bakiye';
+
+  @override
+  String get simCodesAdvanceDesc =>
+      'Bakiyeniz bitince borç alın. Genellikle hizmet ücreti alınır.';
+
+  @override
+  String get simCodesDnd => 'Reklam aramalarını engelle';
+
+  @override
+  String get simCodesDndDesc =>
+      'Rahatsız etmeyin: pazarlama arama ve SMS\'lerini durdurun';
+
+  @override
+  String get simCodesDial => 'Ara';
+
+  @override
+  String get simCodesText => 'SMS';
+
+  @override
+  String get simCodesCopyCode => 'Kodu kopyala';
+
+  @override
+  String get simCodesOpensMenu => 'Bir menü açar';
+
+  @override
+  String simCodesSmsTo(String text, String number) {
+    return '$number numarasına “$text” gönderin';
+  }
+
+  @override
+  String simCodesSmsEmpty(String number) {
+    return '$number numarasına boş SMS gönderin';
+  }
+
+  @override
+  String get simCodesSearchHint => 'Tüm operatörlerde ve kodlarda ara';
+
+  @override
+  String get simCodesNoResults => 'Kod bulunamadı';
+
+  @override
+  String get simCodesMyCodes => 'Kodlarım';
+
+  @override
+  String get simCodesMyCodesHint =>
+      'Sık kullandığınız kodları kaydedin; örneğin her ay aldığınız bir paket.';
+
+  @override
+  String get simCodesAddCode => 'Kendi kodumu ekle';
+
+  @override
+  String get simCodesName => 'Ad';
+
+  @override
+  String get simCodesNameEmpty => 'Bir ad girin';
+
+  @override
+  String get simCodesCode => 'Kod';
+
+  @override
+  String get simCodesCodeInvalid => 'Yalnızca rakam, * ve # kullanın';
+
+  @override
+  String get simCodesDeleted => 'Kod silindi';
+
+  @override
+  String get simCodesNote =>
+      'Kodları operatörünüz belirler ve değişebilir. Son kontrol: Aralık 2026.';
+
+  @override
+  String get simCodesPrivacy =>
+      'Telefonun tuş takımı kod yazılı olarak açılır. Bu uygulama hiçbir şey göndermez.';
+
+  @override
+  String get simCodesOpenFailed => 'Telefon uygulaması açılamadı';
+
+  @override
+  String get magnifierAllowTitle => 'Kameraya izin verin';
+
+  @override
+  String get magnifierAllowBody =>
+      'Büyüteç, ilaç etiketleri veya faturalar gibi küçük yazıları okuyabilmeniz için kamera görüntüsünü büyütür. Hiçbir şey kaydedilmez.';
+
+  @override
+  String get magnifierAllowButton => 'Kameraya izin ver';
+
+  @override
+  String get magnifierDeniedBody =>
+      'Bu uygulama için kamera erişimi kapalı. Ayarlar\'ı açın, İzinler\'e dokunun ve kameraya izin verin.';
+
+  @override
+  String get magnifierCameraError =>
+      'Kamera başlatılamadı. Kamerayı kullanan diğer uygulamaları kapatıp tekrar deneyin.';
+
+  @override
+  String get magnifierZoomIn => 'Yakınlaştır';
+
+  @override
+  String get magnifierZoomOut => 'Uzaklaştır';
+
+  @override
+  String magnifierZoomLevel(int percent) {
+    return 'Yakınlaştırma %$percent';
+  }
+
+  @override
+  String magnifierPictureZoom(String factor) {
+    return '$factor× büyütüldü';
+  }
+
+  @override
+  String get magnifierLight => 'Işık';
+
+  @override
+  String get magnifierNoLight => 'Bu kamerada ışık yok';
+
+  @override
+  String get magnifierFreeze => 'Dondur';
+
+  @override
+  String get magnifierUnfreeze => 'Canlı';
+
+  @override
+  String get magnifierColors => 'Renkler';
+
+  @override
+  String get magnifierFrozenHint =>
+      'Görüntü donduruldu. Büyütmek için iki parmağınızı açın, kaydırmak için sürükleyin.';
+
+  @override
+  String get magnifierLiveHint =>
+      'Yakınlaştırmak için iki parmağınızı açın veya kaydırıcıyı kullanın. Odaklamak için dokunun.';
+
+  @override
+  String get magnifierFilterNormal => 'Normal';
+
+  @override
+  String get magnifierFilterHighContrast => 'Yüksek kontrast';
+
+  @override
+  String get magnifierFilterInverted => 'Ters';
+
+  @override
+  String get magnifierFilterYellow => 'Sarı üzerine siyah';
+
+  @override
+  String get soundMeterAllowTitle => 'Mikrofona izin verin';
+
+  @override
+  String get soundMeterAllowBody =>
+      'Ses Ölçer, çevrenizdeki sesin ne kadar yüksek olduğunu ölçmek için mikrofonu dinler. Hiçbir şey kaydedilmez ve hiçbir şey telefonunuzdan dışarı çıkmaz.';
+
+  @override
+  String get soundMeterAllowButton => 'Mikrofona izin ver';
+
+  @override
+  String get soundMeterDeniedBody =>
+      'Bu uygulama için mikrofon erişimi kapalı. Ayarlar\'ı açın, İzinler\'e dokunun ve mikrofona izin verin.';
+
+  @override
+  String get soundMeterMicBusy =>
+      'Mikrofonu başka bir uygulama (örneğin bir arama) kullanıyor. Onu kapatıp tekrar deneyin.';
+
+  @override
+  String get soundMeterMicUnavailable => 'Bu telefonda mikrofon başlatılamadı.';
+
+  @override
+  String get soundMeterMicSilent =>
+      'Ölçere ses gelmiyor. Mikrofonu başka bir uygulama kullanıyor olabilir.';
+
+  @override
+  String get soundMeterListening => 'Dinliyor';
+
+  @override
+  String get soundMeterPaused => 'Duraklatıldı';
+
+  @override
+  String get soundMeterUnit => 'dB';
+
+  @override
+  String soundMeterDbValue(int value) {
+    return '$value dB';
+  }
+
+  @override
+  String soundMeterLevelLabel(int level, String band) {
+    return 'Ses seviyesi $level desibel, $band';
+  }
+
+  @override
+  String get soundMeterBandFaint => 'Çok sessiz';
+
+  @override
+  String get soundMeterBandQuiet => 'Sessiz';
+
+  @override
+  String get soundMeterBandModerate => 'Orta';
+
+  @override
+  String get soundMeterBandLoud => 'Yüksek';
+
+  @override
+  String get soundMeterBandVeryLoud => 'Çok yüksek';
+
+  @override
+  String get soundMeterBandHarmful => 'İşitmeye zararlı';
+
+  @override
+  String get soundMeterMin => 'En düşük';
+
+  @override
+  String get soundMeterAvg => 'Ortalama';
+
+  @override
+  String get soundMeterMax => 'En yüksek';
+
+  @override
+  String get soundMeterPause => 'Duraklat';
+
+  @override
+  String get soundMeterResume => 'Devam et';
+
+  @override
+  String get soundMeterGraphTitle => 'Son 30 saniye';
+
+  @override
+  String get soundMeterScaleTitle => 'Günlük seslerle karşılaştırın';
+
+  @override
+  String get soundMeterRefWhisper => 'Fısıltı';
+
+  @override
+  String get soundMeterRefConversation => 'Sohbet';
+
+  @override
+  String get soundMeterRefTraffic => 'Yoğun trafik';
+
+  @override
+  String get soundMeterRefConcert => 'Rock konseri';
+
+  @override
+  String soundMeterAboutDb(int db) {
+    return '~$db dB';
+  }
+
+  @override
+  String get soundMeterYouAreHere => 'Şu ana en yakın';
+
+  @override
+  String get soundMeterHearingTip =>
+      '85 dB üzerindeki seslere saatlerce maruz kalmak işitmeye zarar verebilir.';
+
+  @override
+  String get soundMeterCalibrate => 'Kalibre et';
+
+  @override
+  String get soundMeterCalibrateTitle => 'Ölçeri kalibre edin';
+
+  @override
+  String get soundMeterCalibrateBody =>
+      'Gerçek bir ses seviyesi ölçeriniz mi var? Telefonun yanına koyun ve ikisi aynı sayıyı gösterene kadar kaydırıcıyı hareket ettirin.';
+
+  @override
+  String soundMeterCalibrateOffset(String offset) {
+    return 'Düzeltme: $offset dB';
+  }
+
+  @override
+  String get soundMeterCalibrateDefault => 'Varsayılanı kullan';
+
+  @override
+  String get soundMeterDisclaimer =>
+      'Telefon mikrofonları kalibre edilmiş laboratuvar ölçerleri değildir. Değerler tahminidir ve telefondan telefona birkaç dB farklı olabilir.';
 }

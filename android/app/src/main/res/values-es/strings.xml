@@ -17,4 +17,15 @@
 
     <!-- Quick Settings tile. -->
     <string name="tile_scan_qr">Leer QR</string>
+
+    <!-- Quick actions widget, Flashlight + Scan tiles, PDF Reader shortcut (1.3.0). -->
+    <string name="qa_widget_label">Accesos rápidos</string>
+    <string name="qa_widget_description">Escanea documentos y códigos QR, traduce o enciende la linterna con un toque.</string>
+    <string name="qa_flashlight">Linterna</string>
+    <string name="qa_state_on">Encendida</string>
+    <string name="qa_state_off">Apagada</string>
+    <string name="qa_torch_unavailable">El flash está ocupado. Abriendo Linterna…</string>
+    <string name="tile_scan_doc">Escanear doc</string>
+    <string name="shortcut_pdf_reader_short">Lector PDF</string>
+    <string name="shortcut_pdf_reader_long">Abrir un PDF</string>
 </resources>

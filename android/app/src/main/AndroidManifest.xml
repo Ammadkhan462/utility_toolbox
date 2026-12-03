@@ -178,6 +178,59 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/world_clock_widget_info" />
         </receiver>
+
+        <!-- Quick Settings tile: Flashlight on/off without opening the app. -->
+        <service
+            android:name=".TorchTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qa_flashlight_off"
+            android:label="@string/qa_flashlight"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="false" />
+            <!-- Announced as an on/off switch by TalkBack (Android 13+). -->
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
+
+        <!-- Quick Settings tile: one tap to the document scanner. -->
+        <service
+            android:name=".ScanTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qa_scan_doc"
+            android:label="@string/tile_scan_doc"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="false" />
+        </service>
+
+        <!-- "Quick actions" home-screen widget. -->
+        <receiver
+            android:name=".QuickActionsWidgetProvider"
+            android:exported="true"
+            android:label="@string/qa_widget_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/quick_actions_widget_info" />
+        </receiver>
+
+        <!-- Flashlight button on the Quick actions widget (explicit
+             PendingIntent only). -->
+        <receiver
+            android:name=".TorchToggleReceiver"
+            android:exported="false" />
     </application>
 
     <!-- Package visibility (Android 11+): apps we hand files/links to. -->
@@ -201,6 +254,19 @@
         <intent>
             <action android:name="android.intent.action.SEND" />
             <data android:mimeType="*/*" />
+        </intent>
+        <!-- Balance & SIM Codes: open the dialer / messages app pre-filled. -->
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+            <data android:scheme="tel" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="smsto" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="sms" />
         </intent>
     </queries>
 </manifest>

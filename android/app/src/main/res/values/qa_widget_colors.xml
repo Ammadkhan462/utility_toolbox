@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Quick actions widget (light). Dark variants in values-night. -->
+<resources>
+    <color name="qa_widget_surface_start">#FFFFFFFF</color>
+    <color name="qa_widget_surface_end">#FFF1EFFF</color>
+    <color name="qa_widget_stroke">#1A3B2FCC</color>
+    <color name="qa_widget_text">#FF1C1B33</color>
+    <color name="qa_widget_text_secondary">#FF5B5A7A</color>
+    <!-- Brand indigo gradient for the button chips. -->
+    <color name="qa_chip_start">#FF6E5BFF</color>
+    <color name="qa_chip_end">#FF3B2FCC</color>
+    <!-- Flashlight "on" chip. -->
+    <color name="qa_chip_on_start">#FFFFD54F</color>
+    <color name="qa_chip_on_end">#FFFFA726</color>
+</resources>

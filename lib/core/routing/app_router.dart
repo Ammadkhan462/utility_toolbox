@@ -12,6 +12,9 @@ import 'package:utility_toolbox/features/passport_photo/passport_photo_screen.da
 import 'package:utility_toolbox/features/compress_to_size/compress_to_size_screen.dart';
 import 'package:utility_toolbox/features/camera_translate/camera_translate_screen.dart';
 import 'package:utility_toolbox/features/id_card_scan/id_card_scan_screen.dart';
+import 'package:utility_toolbox/features/magnifier/magnifier_screen.dart';
+import 'package:utility_toolbox/features/sound_meter/sound_meter_screen.dart';
+import 'package:utility_toolbox/features/sim_codes/sim_codes_screen.dart';
 import 'package:utility_toolbox/features/pdf_edit/sign_pdf_screen.dart';
 import 'package:utility_toolbox/features/pdf_edit/organize_pdf_screen.dart';
 import 'package:utility_toolbox/features/pdf_edit/watermark_pdf_screen.dart';
@@ -252,6 +255,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       // ── Internet ───────────────────────────────────────────────────────
       _route(AppRoutes.wifiSpeedTest, (_) => const WifiSpeedTestScreen()),
       _route(AppRoutes.ipPing, (_) => const IpPingScreen()),
+      _route(AppRoutes.simCodes, (_) => const SimCodesScreen()),
 
       // ── Device & location ──────────────────────────────────────────────
       _route(AppRoutes.compass, (_) => const CompassScreen()),
@@ -259,6 +263,8 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       _route(AppRoutes.flashlight, (_) => const FlashlightScreen()),
       _route(AppRoutes.bubbleLevel, (_) => const BubbleLevelScreen()),
       _route(AppRoutes.stopwatchTimer, (_) => const StopwatchScreen()),
+      _route(AppRoutes.magnifier, (_) => const MagnifierScreen()),
+      _route(AppRoutes.soundMeter, (_) => const SoundMeterScreen()),
 
       // ── Security ───────────────────────────────────────────────────────
       _route(AppRoutes.passwordGenerator, (_) => const PasswordGeneratorScreen()),

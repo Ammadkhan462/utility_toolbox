@@ -60,6 +60,7 @@ class MainActivity : FlutterActivity() {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         val messenger = flutterEngine.dartExecutor.binaryMessenger
+        SoundMeterChannel.register(messenger, this)
 
         MethodChannel(messenger, downloadsChannelName).setMethodCallHandler { call, result ->
             when (call.method) {

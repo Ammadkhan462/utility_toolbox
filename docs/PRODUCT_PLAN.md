@@ -56,14 +56,23 @@ Tools in **bold** are new in 1.2.0.
 
 ## 4. Roadmap after 1.2.0
 
-**1.3: Daily habit (4–6 weeks)**
-- A home-screen widget with four quick actions (Scan, QR, Translate, Torch). Widgets are the strongest daily-return driver in this category.
-- A "Continue where you left off" card and a recent-files strip on the Tools tab.
-- Scanner upgrades: auto-crop presets (ID card, receipt, A4), OCR on scan, and searchable PDF output.
-- PDF compression with a target-size picker ("under 200 KB"), because government and job portals require it.
-- Passport and visa photo presets that chain Remove Background, then Resize to a country preset, then Print sheet.
+**1.3.0 (11): Daily habit — built, 8 new tools (45 to 53)**
+- **Default opener:** PDF Reader (library of recent PDFs, search, Day/Sepia/Night, read aloud, password PDFs) and an image viewer, both registered for "Open with" so files from WhatsApp and Downloads land in the app.
+- **OS surfaces:** Quick actions home-screen widget (Scan, QR, Translate, Torch), Flashlight and Scan Quick Settings tiles, refreshed launcher shortcuts.
+- **Home:** recent-files strip on the Tools tab.
+- **Exact-spec files:** Passport & ID Photo (country presets, white background, 4×6 and A4 print sheets at 300 DPI); Compress to Exact Size for photos and PDFs, with exam and government form presets (IBPS, SSC, UPSC, PPSC, Teletalk, CPNS).
+- **Scanner:** searchable PDF output (invisible OCR text layer), page review; ID Card Scanner (both sides at actual size on A4/Letter).
+- **Camera Translate:** translated text drawn over the photo.
+- **Hardware tools a chatbot can't replace** (see `RESEARCH_TOOLS_BEYOND_AI.md`): Magnifier, Sound Meter (dB), Balance & SIM Codes (dials USSD codes for 19 operators via the dialer, no call permission).
 
-**1.4: Smart tools**
+**1.4: Daily-use hardware tools** (ranked in `RESEARCH_TOOLS_BEYOND_AI.md`)
+- Prayer times, Qibla and Tasbih counter with alerts (setAlarmClock, city or coarse location).
+- Step counter.
+- Text-selection actions next to Translate (Convert, Make QR, Calculate).
+- Compress video to a target size (16 MB WhatsApp, 25 MB email) with Media3 Transformer.
+- GPS land area and distance with local units (marla/kanal, bigha).
+
+**Later: Smart tools**
 - An in-app AI assistant for documents: summarise a PDF, explain a photo of a bill, draft a reply. It runs on-device where possible, with a clearly labelled opt-in cloud option.
 - Batch mode everywhere: many photos to many PDFs, compress 20 photos.
 - Unit converter extras: fuel economy, cooking, and shoe and clothing sizes.
@@ -93,6 +102,7 @@ Rule: any new dependency that adds more than 500 KB per device needs a usage cas
 
 1. `flutter analyze` is clean, and the unit and widget tests are green.
 2. The on-device smoke test passes on an emulator. Each new tool is also checked by hand on a real low-end phone.
+   The **release** build (R8-shrunk, as uploaded) is installed and opened on a real phone before upload. Debug builds aren't shrunk, which is how the 1.1.0/1.2.0 launch crash got through.
 3. Release with a staged rollout: 20%, then 50% after 48 h if Android vitals stay under the thresholds, then 100%.
 4. Store listing, screenshots and privacy policy are updated whenever a tool adds a network call or a permission.
 

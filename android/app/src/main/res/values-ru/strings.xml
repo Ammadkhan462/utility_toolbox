@@ -17,4 +17,15 @@
 
     <!-- Quick Settings tile. -->
     <string name="tile_scan_qr">QR-сканер</string>
+
+    <!-- Quick actions widget, Flashlight + Scan tiles, PDF Reader shortcut (1.3.0). -->
+    <string name="qa_widget_label">Быстрые действия</string>
+    <string name="qa_widget_description">Сканируйте документы и QR-коды, переводите или включайте фонарик одним касанием.</string>
+    <string name="qa_flashlight">Фонарик</string>
+    <string name="qa_state_on">Вкл.</string>
+    <string name="qa_state_off">Выкл.</string>
+    <string name="qa_torch_unavailable">Вспышка занята. Открываем фонарик…</string>
+    <string name="tile_scan_doc">Скан док.</string>
+    <string name="shortcut_pdf_reader_short">PDF-ридер</string>
+    <string name="shortcut_pdf_reader_long">Открыть PDF</string>
 </resources>

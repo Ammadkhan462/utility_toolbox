@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Resources referenced only by name from Dart; keep them through R8 resource shrinking. -->
 <resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@drawable/ic_notification" />
+    tools:keep="@drawable/ic_notification,@drawable/ic_qa_*,@drawable/qa_chip_bg*,@drawable/qa_widget_bg,@drawable/widget_quick_actions_preview,@layout/widget_quick_actions,@xml/quick_actions_widget_info" />

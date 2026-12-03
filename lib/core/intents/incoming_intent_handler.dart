@@ -2,8 +2,10 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:utility_toolbox/core/intents/incoming_intent.dart';
 import 'package:utility_toolbox/core/platform/system_bridge.dart';
+import 'package:utility_toolbox/core/routing/app_routes.dart';
 import 'package:utility_toolbox/core/tools/tool_input.dart';
 import 'package:utility_toolbox/core/tools/tool_providers.dart';
 import 'package:utility_toolbox/core/tools/tool_registry.dart';
@@ -15,6 +17,8 @@ import 'package:utility_toolbox/l10n/gen/app_localizations.dart';
 ///
 ///  * deep link → open that tool;
 ///  * text from the selection menu → Translate, directly;
+///  * "Open with" a PDF → the PDF Reader; "Open with" photos → the image
+///    viewer (both directly, no questions asked);
 ///  * anything else → straight to the tool if only one fits, otherwise a
 ///    "What do you want to do?" sheet listing every tool that accepts it.
 class IncomingIntentHandler extends ConsumerStatefulWidget {
@@ -66,6 +70,27 @@ class _IncomingIntentHandlerState extends ConsumerState<IncomingIntentHandler> {
           kind: InputKind.text,
           input: ToolInput(text: text, kind: InputKind.text),
           subtitle: l.incomingText,
+        );
+      case FilesIntent(kind: InputKind.pdf, :final paths, fromView: true):
+        final reader = ToolRegistry.byId('pdf_reader');
+        if (reader != null) {
+          openTool(
+            context,
+            ref,
+            reader,
+            input: ToolInput(paths: [paths.first], kind: InputKind.pdf),
+          );
+        } else {
+          _chooseTool(
+            kind: InputKind.pdf,
+            input: ToolInput(paths: paths, kind: InputKind.pdf),
+            subtitle: l.incomingPdfs(paths.length),
+          );
+        }
+      case FilesIntent(kind: InputKind.image, :final paths, fromView: true):
+        context.push(
+          AppRoutes.imageViewer,
+          extra: ToolInput(paths: paths, kind: InputKind.image),
         );
       case FilesIntent(:final kind, :final paths):
         _chooseTool(

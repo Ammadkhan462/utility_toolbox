@@ -17,4 +17,15 @@
 
     <!-- Quick Settings tile. -->
     <string name="tile_scan_qr">Scan QR</string>
+
+    <!-- Quick actions widget, Flashlight + Scan tiles, PDF Reader shortcut (1.3.0). -->
+    <string name="qa_widget_label">Aksi cepat</string>
+    <string name="qa_widget_description">Pindai dokumen dan kode QR, terjemahkan, atau nyalakan senter dengan sekali ketuk.</string>
+    <string name="qa_flashlight">Senter</string>
+    <string name="qa_state_on">Nyala</string>
+    <string name="qa_state_off">Mati</string>
+    <string name="qa_torch_unavailable">Lampu kilat sedang dipakai. Membuka Senter…</string>
+    <string name="tile_scan_doc">Scan dok</string>
+    <string name="shortcut_pdf_reader_short">Pembaca PDF</string>
+    <string name="shortcut_pdf_reader_long">Buka PDF</string>
 </resources>

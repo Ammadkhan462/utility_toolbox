@@ -4281,55 +4281,1825 @@ class AppLocalizationsId extends AppLocalizations {
   String get wordPdfReady => 'PDF siap';
 
   @override
-  String get toolCameraTranslateTitle => 'Camera Translate';
+  String get toolCameraTranslateTitle => 'Terjemah Kamera';
 
   @override
   String get toolCameraTranslateDesc =>
-      'Translate text in a photo, right on the picture';
+      'Terjemahkan papan, menu, dan label langsung di foto';
 
   @override
   String get toolCameraTranslateKeywords =>
-      'camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate';
+      'terjemah kamera, terjemahkan foto, penerjemah gambar, terjemah gambar, terjemahkan papan, terjemahkan menu, terjemah OCR, scan dan terjemahkan';
 
   @override
-  String get toolCompressToSizeTitle => 'Compress to Exact Size';
+  String get toolCompressToSizeTitle => 'Kompres ke Ukuran Pas';
 
   @override
   String get toolCompressToSizeDesc =>
-      'Get a photo or PDF under 20, 50 or 100 KB';
+      'Buat foto, tanda tangan, atau PDF di bawah 20, 50, atau 100 KB untuk formulir apa pun';
 
   @override
   String get toolCompressToSizeKeywords =>
-      'compress to kb, resize kb, reduce size, 20kb, 50kb, 100kb, 200kb, photo size, pdf size, form upload';
+      'kompres ke kb, perkecil ukuran foto, kecilkan foto, 20kb, 50kb, 100kb, 200kb, pas foto cpns, swafoto, tanda tangan, kecilkan pdf, unggah formulir, sscasn, compress to kb';
 
   @override
-  String get toolIdCardScanTitle => 'ID Card Scanner';
+  String get toolIdCardScanTitle => 'Scan KTP & Kartu ID';
 
   @override
-  String get toolIdCardScanDesc => 'Both sides of a card on one page';
+  String get toolIdCardScanDesc =>
+      'Dua sisi kartu identitas dalam satu halaman';
 
   @override
   String get toolIdCardScanKeywords =>
-      'id card scanner, cnic scan, aadhaar scan, both sides, card copy, license scan, front and back';
+      'scan ktp, fotokopi ktp, kartu identitas, depan belakang, dua sisi, sim, kartu pelajar, kartu mahasiswa, salinan kartu, id card scanner, cnic, aadhaar';
 
   @override
-  String get toolPassportPhotoTitle => 'Passport & ID Photo';
+  String get toolPassportPhotoTitle => 'Pas Foto & Foto ID';
 
   @override
-  String get toolPassportPhotoDesc =>
-      'Exact-size photos with a white background';
+  String get toolPassportPhotoDesc => 'Foto ukuran pas dengan latar putih';
 
   @override
   String get toolPassportPhotoKeywords =>
-      'passport photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet';
+      'pas foto, foto paspor, foto ktp, foto visa, foto 3x4, foto 4x6, latar merah, latar biru, latar putih, passport photo, id photo, visa photo, 2x2, 35x45, print sheet';
 
   @override
-  String get toolPdfReaderTitle => 'PDF Reader';
+  String get toolPdfReaderTitle => 'Pembaca PDF';
 
   @override
-  String get toolPdfReaderDesc => 'Open, read and search any PDF';
+  String get toolPdfReaderDesc => 'Buka, baca, dan cari di PDF apa pun';
 
   @override
   String get toolPdfReaderKeywords =>
-      'pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook';
+      'pembaca pdf, penampil pdf, buka pdf, baca pdf, penampil dokumen, ebook, penampil foto, pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook, pdf opener, photo viewer';
+
+  @override
+  String get homeRecentFiles => 'File terbaru';
+
+  @override
+  String get homeRecentFilesSeeAll => 'Lihat semua';
+
+  @override
+  String get homeTimeJustNow => 'Baru saja';
+
+  @override
+  String homeTimeMinutesAgo(int count) {
+    return '$count mnt lalu';
+  }
+
+  @override
+  String homeTimeHoursAgo(int count) {
+    return '$count jam lalu';
+  }
+
+  @override
+  String get homeTimeYesterday => 'Kemarin';
+
+  @override
+  String homeTimeDaysAgo(int count) {
+    return '$count hari lalu';
+  }
+
+  @override
+  String get toolMagnifierTitle => 'Kaca Pembesar';
+
+  @override
+  String get toolMagnifierDesc =>
+      'Perbesar tulisan kecil, dengan lampu dan bekukan gambar';
+
+  @override
+  String get toolMagnifierKeywords =>
+      'kaca pembesar, perbesar, zoom, tulisan kecil, baca, label obat, senter, magnifier, loupe';
+
+  @override
+  String get toolSimCodesTitle => 'Cek Pulsa & Kode SIM';
+
+  @override
+  String get toolSimCodesDesc =>
+      'Kode sekali ketuk untuk pulsa, kuota, dan nomor Anda';
+
+  @override
+  String get toolSimCodesKeywords =>
+      'cek pulsa, cek kuota, cek nomor, kode ussd, kode umb, kode sim, layanan pelanggan, pulsa darurat, pinjam pulsa, stop langganan, telkomsel, indosat, im3, xl, axis, tri, smartfren, balance check, ussd, sim codes, check number, data balance, jazz, zong, telenor, ufone, jio, airtel, vi, bsnl, grameenphone, robi, banglalink, teletalk';
+
+  @override
+  String get toolSoundMeterTitle => 'Pengukur Suara';
+
+  @override
+  String get toolSoundMeterDesc => 'Ukur seberapa bising dalam desibel';
+
+  @override
+  String get toolSoundMeterKeywords =>
+      'pengukur suara, desibel, db, bising, kebisingan, volume, sound meter, noise meter';
+
+  @override
+  String get docScanFilePrefix => 'Scan';
+
+  @override
+  String get docScanReorderHint =>
+      'Tekan lama dan seret untuk mengubah urutan. Ketuk halaman untuk memutar, memotret ulang, atau menghapusnya.';
+
+  @override
+  String get docScanAddPages => 'Tambah halaman';
+
+  @override
+  String get docScanNewScan => 'Scan baru';
+
+  @override
+  String get docScanRotateLeft => 'Putar ke kiri';
+
+  @override
+  String get docScanRotateRight => 'Putar ke kanan';
+
+  @override
+  String get docScanRetake => 'Ulangi';
+
+  @override
+  String get docScanDeletePage => 'Hapus halaman';
+
+  @override
+  String get docScanPageDeleted => 'Halaman dihapus';
+
+  @override
+  String get docScanMoveEarlier => 'Pindah ke depan';
+
+  @override
+  String get docScanMoveLater => 'Pindah ke belakang';
+
+  @override
+  String get docScanOutputTitle => 'Hasil';
+
+  @override
+  String get docScanFormatLabel => 'Simpan sebagai';
+
+  @override
+  String get docScanFormatPdf => 'PDF';
+
+  @override
+  String get docScanFormatJpg => 'Gambar JPG';
+
+  @override
+  String get docScanPageSizeLabel => 'Ukuran halaman';
+
+  @override
+  String get docScanSizeA4 => 'A4';
+
+  @override
+  String get docScanSizeLetter => 'Letter';
+
+  @override
+  String get docScanSizeFit => 'Sesuai gambar';
+
+  @override
+  String get docScanQualityLabel => 'Kualitas';
+
+  @override
+  String get docScanQualitySmall => 'File kecil';
+
+  @override
+  String get docScanQualityStandard => 'Standar';
+
+  @override
+  String get docScanQualityHigh => 'Tinggi';
+
+  @override
+  String get docScanQualitySmallHint =>
+      'File terkecil — cepat dikirim lewat WhatsApp atau email';
+
+  @override
+  String get docScanQualityStandardHint =>
+      'Teks tajam dengan ukuran file seimbang';
+
+  @override
+  String get docScanQualityHighHint =>
+      'Detail penuh untuk dicetak — file lebih besar';
+
+  @override
+  String get docScanSearchable => 'Teks bisa dicari';
+
+  @override
+  String get docScanSearchableHint =>
+      'Cari dan salin kata di aplikasi PDF mana pun. Diproses di ponsel Anda.';
+
+  @override
+  String get docScanFileName => 'Nama file';
+
+  @override
+  String get docScanSaveImages => 'Simpan gambar';
+
+  @override
+  String get docScanNextSteps => 'Lakukan lebih banyak dengan hasil scan ini';
+
+  @override
+  String get docScanActionExtract => 'Ambil teks';
+
+  @override
+  String get docScanActionSign => 'Tanda tangan';
+
+  @override
+  String get docScanActionCompress => 'Kompres ke ukuran';
+
+  @override
+  String docScanBusyPreparing(int done, int total) {
+    return 'Menyiapkan halaman… $done/$total';
+  }
+
+  @override
+  String docScanBusyReading(int done, int total) {
+    return 'Membaca teks… $done/$total';
+  }
+
+  @override
+  String get docScanBusyBuilding => 'Membuat PDF Anda…';
+
+  @override
+  String get docScanBusySaving => 'Menyimpan…';
+
+  @override
+  String get docScanNoTextLayer =>
+      'Disimpan tanpa teks yang bisa dicari — pembaca teks belum siap di ponsel ini.';
+
+  @override
+  String get docScanDiscardTitle => 'Buang hasil scan ini?';
+
+  @override
+  String get docScanDiscardBody => 'Halaman yang di-scan belum disimpan.';
+
+  @override
+  String get docScanDiscard => 'Buang';
+
+  @override
+  String get docScanKeepEditing => 'Lanjut edit';
+
+  @override
+  String get docScanBadgeEdges => 'Tepi otomatis';
+
+  @override
+  String get docScanBadgeSearchable => 'PDF bisa dicari';
+
+  @override
+  String get docScanBadgeOffline => 'Tetap di ponsel Anda';
+
+  @override
+  String get docScanExportFailed => 'Gagal membuat file. Silakan coba lagi.';
+
+  @override
+  String docScanPageOf(int number, int total) {
+    return 'Halaman $number dari $total';
+  }
+
+  @override
+  String get idCardIntroTitle => 'Dua sisi dalam satu halaman';
+
+  @override
+  String get idCardIntro =>
+      'Scan sisi depan dan belakang kartu apa pun — KTP, SIM, atau kartu pelajar — dan dapatkan halaman rapi yang siap dicetak atau dibagikan.';
+
+  @override
+  String get idCardFront => 'Sisi depan';
+
+  @override
+  String get idCardBack => 'Sisi belakang';
+
+  @override
+  String get idCardScanFront => 'Scan sisi depan';
+
+  @override
+  String get idCardScanBack => 'Scan sisi belakang';
+
+  @override
+  String idCardStepOf(int step) {
+    return 'Langkah $step dari 2';
+  }
+
+  @override
+  String get idCardTipsTitle => 'Tips agar hasil scan rapi';
+
+  @override
+  String get idCardTipFlat => 'Letakkan kartu di permukaan datar yang gelap';
+
+  @override
+  String get idCardTipLight =>
+      'Gunakan cahaya terang dan merata, hindari silau';
+
+  @override
+  String get idCardTipEdges =>
+      'Pegang ponsel lurus di atas kartu — tepinya dipotong otomatis';
+
+  @override
+  String get idCardRotate => 'Putar';
+
+  @override
+  String get idCardRetake => 'Ulangi';
+
+  @override
+  String get idCardRemove => 'Hapus';
+
+  @override
+  String get idCardSwap => 'Tukar sisi';
+
+  @override
+  String get idCardFromGallery => 'Pilih foto saja';
+
+  @override
+  String get idCardBackOptional =>
+      'Tidak ada sisi belakang? Anda bisa menyimpan sisi depan saja.';
+
+  @override
+  String get idCardLayoutTitle => 'Tata letak halaman';
+
+  @override
+  String get idCardPaper => 'Kertas';
+
+  @override
+  String get idCardSize => 'Ukuran kartu';
+
+  @override
+  String get idCardActual => 'Ukuran asli';
+
+  @override
+  String get idCardFitWidth => 'Selebar halaman';
+
+  @override
+  String get idCardActualHint =>
+      'Dicetak seukuran kartu asli (85,6 × 54 mm). Cetak dengan skala 100%.';
+
+  @override
+  String get idCardFitHint =>
+      'Kartu memenuhi lebar halaman — lebih mudah dibaca.';
+
+  @override
+  String get idCardLabels => 'Tampilkan label Depan dan Belakang';
+
+  @override
+  String get idCardFilePrefix => 'Kartu ID';
+
+  @override
+  String get idCardSaveJpg => 'Simpan JPG';
+
+  @override
+  String get idCardPrint => 'Cetak';
+
+  @override
+  String get idCardShareTitle => 'Bagikan sebagai';
+
+  @override
+  String get idCardSharePdf => 'Dokumen PDF';
+
+  @override
+  String get idCardShareJpg => 'Satu gambar (JPG)';
+
+  @override
+  String get idCardPreview => 'Pratinjau halaman';
+
+  @override
+  String get idCardPrintFailed => 'Fitur cetak tidak tersedia di ponsel ini.';
+
+  @override
+  String get idCardFrontLabel => 'Depan';
+
+  @override
+  String get idCardBackLabel => 'Belakang';
+
+  @override
+  String get idCardImageSaved => 'Gambar disimpan ke galeri';
+
+  @override
+  String get idCardEmptySlot => 'Belum di-scan';
+
+  @override
+  String get readerOpenPdf => 'Buka PDF';
+
+  @override
+  String get readerHeroTitle => 'Baca PDF apa pun';
+
+  @override
+  String get readerHeroBody =>
+      'Cepat dan privat. Bisa tanpa internet dan ingat halaman Anda.';
+
+  @override
+  String get readerBadgeSearch => 'Cari';
+
+  @override
+  String get readerBadgeNight => 'Mode malam';
+
+  @override
+  String get readerBadgeListen => 'Bacakan';
+
+  @override
+  String get readerBadgeOffline => 'Offline';
+
+  @override
+  String get readerContinueReading => 'Lanjut membaca';
+
+  @override
+  String get readerContinue => 'Lanjutkan';
+
+  @override
+  String get readerRecent => 'Terbaru';
+
+  @override
+  String get readerEmptyTitle => 'Belum ada PDF';
+
+  @override
+  String get readerEmptyBody =>
+      'PDF yang Anda buka akan muncul di sini, jadi Anda bisa melanjutkan dari halaman terakhir.';
+
+  @override
+  String get readerTipTitle => 'Buka PDF langsung dari WhatsApp';
+
+  @override
+  String get readerTipBody =>
+      'Ketuk PDF di WhatsApp, Unduhan, atau email, pilih Toolbox, lalu ketuk “Selalu”.';
+
+  @override
+  String readerPageOf(int page, int total) {
+    return 'Halaman $page dari $total';
+  }
+
+  @override
+  String readerPages(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count halaman',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerAgoJustNow => 'Baru saja';
+
+  @override
+  String readerAgoMinutes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mnt lalu',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String readerAgoHours(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count jam lalu',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerAgoYesterday => 'Kemarin';
+
+  @override
+  String readerAgoDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count hari lalu',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerRemove => 'Hapus dari daftar';
+
+  @override
+  String get readerRemoved => 'Dihapus dari daftar';
+
+  @override
+  String get readerLoading => 'Membuka PDF…';
+
+  @override
+  String get readerErrorInvalid =>
+      'File ini tidak bisa dibuka. Mungkin rusak atau bukan PDF asli.';
+
+  @override
+  String get readerErrorMissing =>
+      'File ini sudah tidak tersedia. Mungkin sudah dipindah atau dihapus.';
+
+  @override
+  String get readerOpenAnother => 'Buka PDF lain';
+
+  @override
+  String get readerPasswordTitle => 'PDF ini terkunci';
+
+  @override
+  String get readerPasswordBody =>
+      'Masukkan kata sandinya untuk membaca. Kata sandi tetap di ponsel Anda.';
+
+  @override
+  String get readerPasswordLabel => 'Kata sandi';
+
+  @override
+  String get readerPasswordWrong => 'Kata sandi salah. Silakan coba lagi.';
+
+  @override
+  String get readerUnlock => 'Buka';
+
+  @override
+  String get readerShowPassword => 'Tampilkan kata sandi';
+
+  @override
+  String get readerHidePassword => 'Sembunyikan kata sandi';
+
+  @override
+  String get readerSearchHint => 'Cari di dokumen';
+
+  @override
+  String get readerSearchNoMatches => 'Tidak ditemukan';
+
+  @override
+  String readerSearchCount(int current, int total) {
+    return '$current dari $total';
+  }
+
+  @override
+  String get readerSearching => 'Mencari…';
+
+  @override
+  String get readerSearchNoText =>
+      'PDF ini tidak punya teks yang bisa dicari. Mungkin ini dokumen hasil pindai.';
+
+  @override
+  String get readerSearchNext => 'Hasil berikutnya';
+
+  @override
+  String get readerSearchPrevious => 'Hasil sebelumnya';
+
+  @override
+  String get readerSearchClose => 'Tutup pencarian';
+
+  @override
+  String get readerAppearance => 'Warna halaman';
+
+  @override
+  String get readerThemeDay => 'Siang';
+
+  @override
+  String get readerThemeSepia => 'Sepia';
+
+  @override
+  String get readerThemeNight => 'Malam';
+
+  @override
+  String get readerGoToPage => 'Ke halaman';
+
+  @override
+  String get readerPageNumber => 'Nomor halaman';
+
+  @override
+  String get readerGo => 'Buka';
+
+  @override
+  String get readerTools => 'Alat';
+
+  @override
+  String get readerToolsTitle => 'Lakukan lebih banyak dengan PDF ini';
+
+  @override
+  String get readerListen => 'Dengarkan';
+
+  @override
+  String readerReadingAloud(int page) {
+    return 'Membacakan halaman $page';
+  }
+
+  @override
+  String get readerNoTextToRead =>
+      'Tidak ada teks untuk dibacakan di sini. Mungkin ini gambar hasil pindai.';
+
+  @override
+  String get readerPrint => 'Cetak';
+
+  @override
+  String get readerPrintFailed => 'Mencetak tidak tersedia saat ini.';
+
+  @override
+  String get readerScrollHandle => 'Seret untuk menggulir halaman';
+
+  @override
+  String get imageViewerTitle => 'Foto';
+
+  @override
+  String imageViewerOf(int index, int total) {
+    return '$index dari $total';
+  }
+
+  @override
+  String get imageViewerDetails => 'Detail';
+
+  @override
+  String get imageViewerName => 'Nama';
+
+  @override
+  String get imageViewerSize => 'Ukuran';
+
+  @override
+  String get imageViewerDimensions => 'Dimensi';
+
+  @override
+  String get imageViewerOpenFailed => 'Gambar ini tidak bisa dibuka.';
+
+  @override
+  String get imageViewerDoMore => 'Lakukan lebih banyak dengan foto ini';
+
+  @override
+  String get imageViewerEmpty => 'Tidak ada gambar untuk ditampilkan';
+
+  @override
+  String get cameraTranslateHeroTitle => 'Terjemahkan foto apa saja';
+
+  @override
+  String get cameraTranslateHeroBody =>
+      'Foto papan, menu, atau formulir, lalu baca dalam bahasamu — langsung di gambar.';
+
+  @override
+  String get cameraTranslateTakePhoto => 'Ambil foto';
+
+  @override
+  String get cameraTranslateChoosePhoto => 'Pilih foto';
+
+  @override
+  String get cameraTranslateFrom => 'Dari';
+
+  @override
+  String get cameraTranslateTo => 'Ke';
+
+  @override
+  String get cameraTranslateAutoDetect => 'Deteksi bahasa';
+
+  @override
+  String get cameraTranslateAutoSubtitle => 'Menemukan bahasa foto untukmu';
+
+  @override
+  String cameraTranslateDetected(String language) {
+    return 'Terdeteksi: $language';
+  }
+
+  @override
+  String get cameraTranslateSwap => 'Tukar bahasa';
+
+  @override
+  String get cameraTranslateTipsTitle => 'Tips agar hasil terbaik';
+
+  @override
+  String get cameraTranslateTipSteady =>
+      'Pegang ponsel dengan stabil dan penuhi layar dengan teks.';
+
+  @override
+  String get cameraTranslateTipLight =>
+      'Gunakan cahaya yang cukup dan hindari pantulan serta bayangan.';
+
+  @override
+  String get cameraTranslateTipTap =>
+      'Setelah diterjemahkan, ketuk teks mana saja untuk menyalin atau mendengarkannya.';
+
+  @override
+  String get cameraTranslateScriptsNote =>
+      'Bisa membaca bahasa Inggris dan bahasa lain beraksara Latin, Hindi, Marathi, Mandarin, Jepang, dan Korea. Aksara lain seperti Urdu, Arab, Bengali, atau Rusia belum bisa dibaca dari foto.';
+
+  @override
+  String get cameraTranslatePreparing => 'Membuka foto…';
+
+  @override
+  String get cameraTranslateReading => 'Mencari teks…';
+
+  @override
+  String get cameraTranslateTranslating => 'Menerjemahkan…';
+
+  @override
+  String cameraTranslateProgress(int done, int total) {
+    return '$done dari $total';
+  }
+
+  @override
+  String cameraTranslateDownloading(String language) {
+    return 'Mengunduh $language…';
+  }
+
+  @override
+  String get cameraTranslateDownloadNote =>
+      'Sekitar 30 MB, hanya pertama kali. Setelah itu bisa dipakai offline.';
+
+  @override
+  String cameraTranslateDownloadStep(int current, int total) {
+    return 'Bahasa $current dari $total';
+  }
+
+  @override
+  String get cameraTranslateFinishing => 'Hampir selesai…';
+
+  @override
+  String get cameraTranslateNoTextTitle => 'Teks tidak ditemukan';
+
+  @override
+  String get cameraTranslateNoTextBody =>
+      'Coba lagi lebih dekat ke teks, dengan cahaya yang cukup, dan ponsel dipegang stabil.';
+
+  @override
+  String get cameraTranslateNoTextHint =>
+      'Teks beraksara Urdu, Arab, Bengali, atau Rusia belum bisa dibaca dari foto.';
+
+  @override
+  String get cameraTranslateOpenFailed =>
+      'Foto ini tidak bisa dibuka. Coba foto lain.';
+
+  @override
+  String get cameraTranslateDownloadFailed =>
+      'Bahasa tidak bisa diunduh. Sambungkan ke internet dan coba lagi — ini hanya perlu sekali.';
+
+  @override
+  String get cameraTranslateReaderNotReady =>
+      'Layanan Google Play masih menyiapkan pembaca teks untuk bahasa ini. Periksa koneksi internet dan coba lagi dalam satu menit.';
+
+  @override
+  String get cameraTranslateReadTimeout =>
+      'Membaca teks memakan waktu terlalu lama. Silakan coba lagi.';
+
+  @override
+  String get cameraTranslateFailed =>
+      'Terjadi kesalahan saat menerjemahkan. Silakan coba lagi.';
+
+  @override
+  String get cameraTranslateTryAgain => 'Coba lagi';
+
+  @override
+  String get cameraTranslateNewPhoto => 'Foto baru';
+
+  @override
+  String get cameraTranslateOriginal => 'Asli';
+
+  @override
+  String get cameraTranslateTranslated => 'Diterjemahkan';
+
+  @override
+  String get cameraTranslateTranslation => 'Terjemahan';
+
+  @override
+  String get cameraTranslateHint =>
+      'Ketuk teks untuk detail · Tekan lama untuk melihat aslinya';
+
+  @override
+  String get cameraTranslatePhotoLabel =>
+      'Foto dengan teks terjemahan. Cubit atau ketuk dua kali untuk memperbesar.';
+
+  @override
+  String get cameraTranslateCopyAll => 'Salin semua';
+
+  @override
+  String get cameraTranslateTranslatorShort => 'Penerjemah';
+
+  @override
+  String get cameraTranslateOpenTranslator => 'Buka di Penerjemah';
+
+  @override
+  String get cameraTranslateSaveToGallery => 'Simpan ke galeri';
+
+  @override
+  String get cameraTranslateListen => 'Dengarkan';
+
+  @override
+  String cameraTranslateAlreadyIn(String language) {
+    return 'Teks ini sudah dalam bahasa $language.';
+  }
+
+  @override
+  String cameraTranslateAllSame(String language) {
+    return 'Teks ini sudah dalam bahasa $language. Pilih bahasa lain di “Ke”.';
+  }
+
+  @override
+  String get cameraTranslateSearch => 'Cari bahasa';
+
+  @override
+  String get cameraTranslateNoMatch => 'Bahasa tidak ditemukan';
+
+  @override
+  String get ppStepSize => 'Ukuran';
+
+  @override
+  String get ppStepAlign => 'Atur';
+
+  @override
+  String get ppStepBackground => 'Latar';
+
+  @override
+  String get ppStepSave => 'Simpan';
+
+  @override
+  String ppStepOf(int current, int total) {
+    return 'Langkah $current dari $total';
+  }
+
+  @override
+  String get ppChooseSizeTitle => 'Pilih ukuran foto';
+
+  @override
+  String get ppChooseSizeBody =>
+      'Pilih negara dan dokumen. Anda bisa mengubahnya nanti.';
+
+  @override
+  String get ppSearchHint => 'Cari negara atau ukuran, mis. 3x4';
+
+  @override
+  String get ppLastUsed => 'Terakhir dipakai';
+
+  @override
+  String get ppCountries => 'Negara';
+
+  @override
+  String get ppCommonSizes => 'Ukuran umum';
+
+  @override
+  String get ppCommonSize => 'Ukuran umum';
+
+  @override
+  String get ppCustomSize => 'Ukuran sendiri';
+
+  @override
+  String get ppCustomSizeDesc =>
+      'Lebar dan tinggi sendiri dalam mm atau piksel';
+
+  @override
+  String get ppNoResults => 'Tidak ada ukuran yang cocok.';
+
+  @override
+  String get ppOfficialNote =>
+      'Aturan bisa berubah. Periksa persyaratan resmi terbaru sebelum mengirim foto Anda.';
+
+  @override
+  String get ppPhotoAdded =>
+      'Foto sudah ditambahkan. Sekarang pilih ukurannya.';
+
+  @override
+  String get ppChangePhoto => 'Ganti';
+
+  @override
+  String get ppCustomTitle => 'Ukuran sendiri';
+
+  @override
+  String get ppUnitMm => 'Milimeter';
+
+  @override
+  String get ppUnitPx => 'Piksel';
+
+  @override
+  String get ppWidth => 'Lebar';
+
+  @override
+  String get ppHeight => 'Tinggi';
+
+  @override
+  String ppCustomRange(String min, String max) {
+    return 'Masukkan nilai dari $min sampai $max';
+  }
+
+  @override
+  String get ppUseSize => 'Pakai ukuran ini';
+
+  @override
+  String get ppCountryPakistan => 'Pakistan';
+
+  @override
+  String get ppCountryIndia => 'India';
+
+  @override
+  String get ppCountryIndonesia => 'Indonesia';
+
+  @override
+  String get ppCountryUk => 'Inggris';
+
+  @override
+  String get ppCountrySchengen => 'Schengen / Uni Eropa';
+
+  @override
+  String get ppCountryUsa => 'Amerika Serikat';
+
+  @override
+  String get ppCountryCanada => 'Kanada';
+
+  @override
+  String get ppCountryAustralia => 'Australia';
+
+  @override
+  String get ppCountryChina => 'Tiongkok';
+
+  @override
+  String get ppDocPassport => 'Paspor';
+
+  @override
+  String get ppDocVisa => 'Visa';
+
+  @override
+  String get ppDocPassportVisa => 'Paspor & visa';
+
+  @override
+  String get ppDocPassportForms => 'Formulir paspor & ID';
+
+  @override
+  String get ppDocVisaId => 'Visa & kartu identitas';
+
+  @override
+  String get ppDocForms => 'Formulir & lamaran';
+
+  @override
+  String get ppAddPhotoTitle => 'Tambahkan foto Anda';
+
+  @override
+  String get ppAddPhotoBody =>
+      'Gunakan foto yang jelas dan terbaru. Anda akan merapikannya di langkah berikutnya.';
+
+  @override
+  String get ppTipWall => 'Berdiri di depan dinding polos berwarna terang';
+
+  @override
+  String get ppTipLight =>
+      'Gunakan cahaya lembut dan merata, tanpa bayangan di wajah';
+
+  @override
+  String get ppTipLook => 'Lihat lurus ke kamera dengan wajah netral';
+
+  @override
+  String get ppOnDevice => 'Tetap di ponsel Anda';
+
+  @override
+  String get ppPrintReady => 'Siap cetak 300 DPI';
+
+  @override
+  String get ppPreparing => 'Membuka foto…';
+
+  @override
+  String get ppOpenFailed => 'Foto ini tidak bisa dibuka. Coba foto lain.';
+
+  @override
+  String get ppAlignHint =>
+      'Geser dan cubit agar puncak kepala ada di garis atas dan dagu di antara dua garis bawah.';
+
+  @override
+  String get ppGuideTop => 'Puncak kepala';
+
+  @override
+  String get ppGuideChin => 'Dagu';
+
+  @override
+  String get ppEditorLabel =>
+      'Posisi foto. Geser untuk memindahkan, cubit untuk memperbesar.';
+
+  @override
+  String get ppNotCovered =>
+      'Sebagian foto kosong. Perbesar atau geser fotonya.';
+
+  @override
+  String get ppStraighten => 'Luruskan';
+
+  @override
+  String get ppAutoFit => 'Pas otomatis';
+
+  @override
+  String get ppAutoFitting => 'Mencari wajah…';
+
+  @override
+  String get ppNext => 'Lanjut';
+
+  @override
+  String get ppBgOriginal => 'Asli';
+
+  @override
+  String get ppBgWhite => 'Putih';
+
+  @override
+  String get ppBgLightGrey => 'Abu-abu muda';
+
+  @override
+  String get ppBgLightBlue => 'Biru muda';
+
+  @override
+  String get ppBgBlue => 'Biru';
+
+  @override
+  String get ppBgRed => 'Merah';
+
+  @override
+  String get ppBgHint =>
+      'Sebagian besar paspor dan visa memerlukan latar putih polos atau terang.';
+
+  @override
+  String get ppBgFinding => 'Mencari orang di foto Anda…';
+
+  @override
+  String get ppBgDownloading =>
+      'Menyiapkan alat latar. Ini hanya sekali dan butuh internet…';
+
+  @override
+  String get ppBgNotReady =>
+      'Alat latar belum siap. Periksa koneksi internet dan coba lagi dalam satu menit.';
+
+  @override
+  String get ppBgNoPerson =>
+      'Tidak ada orang di foto ini, jadi latar tidak bisa diganti.';
+
+  @override
+  String get ppBgFailed =>
+      'Latar tidak bisa diganti. Anda bisa memakai latar asli.';
+
+  @override
+  String get ppYourPhoto => 'Foto Anda';
+
+  @override
+  String get ppHoldToCompare => 'Tahan untuk melihat aslinya';
+
+  @override
+  String get ppBrightness => 'Kecerahan';
+
+  @override
+  String get ppContrast => 'Kontras';
+
+  @override
+  String get ppRendering => 'Membuat foto Anda…';
+
+  @override
+  String get ppRenderFailed =>
+      'Terjadi kesalahan saat membuat foto. Silakan coba lagi.';
+
+  @override
+  String ppPixels(int width, int height) {
+    return '$width × $height piksel';
+  }
+
+  @override
+  String ppDpi(int dpi) {
+    return '$dpi DPI';
+  }
+
+  @override
+  String get ppSavePhoto => 'Simpan foto';
+
+  @override
+  String get ppMakeSmaller => 'Perkecil file';
+
+  @override
+  String get ppMakeSmallerHint =>
+      'Untuk situs yang meminta file kecil, misalnya di bawah 50 KB.';
+
+  @override
+  String get ppPrintSheet => 'Lembar cetak';
+
+  @override
+  String get ppPrintSheetBody =>
+      'Cetak banyak salinan dalam satu lembar di toko foto mana pun.';
+
+  @override
+  String get ppPaper4x6 => '4R (10×15 cm)';
+
+  @override
+  String get ppPaperA4 => 'A4';
+
+  @override
+  String ppCopiesFit(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count foto muat',
+      one: '1 foto muat',
+      zero: 'Tidak ada foto yang muat',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ppCopies => 'Salinan';
+
+  @override
+  String get ppFewerCopies => 'Kurangi salinan';
+
+  @override
+  String get ppMoreCopies => 'Tambah salinan';
+
+  @override
+  String get ppSavePdf => 'Simpan PDF';
+
+  @override
+  String get ppSaveImage => 'Simpan gambar';
+
+  @override
+  String get ppPrintTip =>
+      'Cetak dengan ukuran asli (100%). Matikan \"Fit to page\".';
+
+  @override
+  String get ppSharedInstead => 'Gagal menyimpan, jadi menu bagikan dibuka.';
+
+  @override
+  String get ppNewPhoto => 'Foto baru';
+
+  @override
+  String get ctsPickTitle => 'Kecilkan agar bisa diunggah';
+
+  @override
+  String get ctsPickBody =>
+      'Perkecil foto, tanda tangan, atau PDF ke ukuran yang diminta formulir, seperti 20 KB, 50 KB, atau 1 MB. Ada ukuran siap pakai untuk SSC, IBPS, UPSC, PPSC, Teletalk, dan CPNS.';
+
+  @override
+  String get ctsPickPhotos => 'Pilih foto';
+
+  @override
+  String get ctsPickPdf => 'Pilih PDF atau file';
+
+  @override
+  String get ctsBadgeOffline => 'Tanpa internet';
+
+  @override
+  String get ctsPrivacyNote => 'File Anda tidak pernah keluar dari ponsel.';
+
+  @override
+  String get ctsOpening => 'Membuka…';
+
+  @override
+  String ctsOpeningN(int current, int total) {
+    return 'Membuka foto $current dari $total…';
+  }
+
+  @override
+  String get ctsChange => 'Ganti';
+
+  @override
+  String ctsPdfInfo(String size, int pages) {
+    String _temp0 = intl.Intl.pluralLogic(
+      pages,
+      locale: localeName,
+      other: '$pages halaman',
+    );
+    return '$size · $_temp0';
+  }
+
+  @override
+  String ctsPhotosCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count foto',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String ctsPhotosTotal(String size) {
+    return 'Total $size';
+  }
+
+  @override
+  String ctsBatchLimit(int count) {
+    return 'Hanya $count foto pertama yang ditambahkan.';
+  }
+
+  @override
+  String ctsSomeSkipped(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count file tidak bisa dibuka',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsTargetTitle => 'Ukuran target';
+
+  @override
+  String get ctsTargetHint =>
+      'Pilih ukuran maksimum yang diizinkan formulir Anda.';
+
+  @override
+  String get ctsCustom => 'Lainnya';
+
+  @override
+  String get ctsCustomLabel => 'Ukuran';
+
+  @override
+  String get ctsCustomTooSmall => 'Pilih minimal 2 KB.';
+
+  @override
+  String get ctsAlreadySmaller => 'File Anda sudah lebih kecil dari ini.';
+
+  @override
+  String get ctsChooseTarget => 'Pilih ukuran target';
+
+  @override
+  String ctsCompressTo(String size) {
+    return 'Kompres ke $size';
+  }
+
+  @override
+  String get ctsExactTitle => 'Ukuran pas dalam piksel';
+
+  @override
+  String get ctsExactHint => 'Hanya jika diminta formulir, mis. 200 × 230';
+
+  @override
+  String get ctsWidth => 'Lebar (px)';
+
+  @override
+  String get ctsHeight => 'Tinggi (px)';
+
+  @override
+  String get ctsKeepAspect => 'Pertahankan proporsi';
+
+  @override
+  String get ctsFitCrop => 'Potong agar penuh';
+
+  @override
+  String get ctsFitPad => 'Tambah tepi putih';
+
+  @override
+  String get ctsPresetPhoto => 'Foto';
+
+  @override
+  String get ctsPresetSignature => 'Tanda tangan';
+
+  @override
+  String get ctsPresetPassport => 'Paspor';
+
+  @override
+  String get ctsPresetSquare => 'Persegi';
+
+  @override
+  String get ctsPresetThumb => 'Jempol';
+
+  @override
+  String get ctsDimsInvalid => 'Isi lebar dan tinggi antara 16 dan 8000.';
+
+  @override
+  String get ctsTransparentNote =>
+      'Disimpan sebagai JPG. Bagian transparan menjadi putih.';
+
+  @override
+  String get ctsPdfNote =>
+      'Kami coba memperkecil PDF dulu tanpa mengubah teksnya.';
+
+  @override
+  String get ctsPresetsButton => 'Ukuran formulir';
+
+  @override
+  String get ctsPresetsHint =>
+      'SSC, IBPS, UPSC, PPSC, Teletalk, CPNS, dan lainnya';
+
+  @override
+  String get ctsPresetsTitle => 'Ukuran formulir';
+
+  @override
+  String get ctsPresetsSearch => 'Cari ujian atau formulir';
+
+  @override
+  String get ctsPresetsNotice =>
+      'Cek pengumuman terbaru — aturan berubah setiap periode seleksi.';
+
+  @override
+  String get ctsPresetsEmpty =>
+      'Tidak ada ukuran yang cocok dengan pencarian Anda.';
+
+  @override
+  String get ctsClearPreset => 'Hapus ukuran formulir';
+
+  @override
+  String get ctsCountryPakistan => 'Pakistan';
+
+  @override
+  String get ctsCountryIndia => 'India';
+
+  @override
+  String get ctsCountryBangladesh => 'Bangladesh';
+
+  @override
+  String get ctsCountryIndonesia => 'Indonesia';
+
+  @override
+  String get ctsCountryGeneral => 'Formulir apa pun';
+
+  @override
+  String get ctsTypePhoto => 'Foto';
+
+  @override
+  String get ctsTypeSignature => 'Tanda tangan';
+
+  @override
+  String get ctsTypeThumb => 'Cap jempol kiri';
+
+  @override
+  String get ctsTypePhotoSelfie => 'Pas foto dan swafoto';
+
+  @override
+  String get ctsCleanSignature => 'Bersihkan tanda tangan';
+
+  @override
+  String get ctsCleanSignatureHint =>
+      'Membuat kertas putih bersih dan tinta lebih gelap.';
+
+  @override
+  String get ctsWorkingPhoto => 'Mengompres…';
+
+  @override
+  String ctsWorkingPhotoN(int current, int total) {
+    return 'Mengompres foto $current dari $total…';
+  }
+
+  @override
+  String get ctsPdfOptimizing => 'Memperkecil tanpa mengubah teks…';
+
+  @override
+  String ctsPdfRendering(int current, int total) {
+    return 'Membaca halaman $current dari $total…';
+  }
+
+  @override
+  String get ctsPdfSearching => 'Mencari kualitas terbaik…';
+
+  @override
+  String ctsPdfBuilding(int current, int total) {
+    return 'Membuat halaman $current dari $total…';
+  }
+
+  @override
+  String get ctsRasterTitle => 'Ubah halaman menjadi gambar?';
+
+  @override
+  String ctsRasterBody(String size) {
+    return 'PDF ini hanya bisa di bawah $size jika halamannya disimpan sebagai gambar. Tampilannya tetap sama, tetapi teksnya tidak bisa dipilih, disalin, atau dicari.';
+  }
+
+  @override
+  String get ctsRasterContinue => 'Lanjutkan';
+
+  @override
+  String ctsUnderBadge(String size) {
+    return 'Di bawah $size';
+  }
+
+  @override
+  String ctsWithinRange(String range) {
+    return 'Dalam $range';
+  }
+
+  @override
+  String ctsAlreadyUnder(String size) {
+    return 'Sudah di bawah $size';
+  }
+
+  @override
+  String get ctsAlreadyUnderBody =>
+      'Tidak perlu diubah. Anda bisa langsung mengunggahnya.';
+
+  @override
+  String ctsNotReached(String size) {
+    return 'Tidak bisa mencapai $size';
+  }
+
+  @override
+  String ctsNotReachedBody(String size) {
+    return 'Ukuran terkecil yang bisa dibuat adalah $size. Coba target lebih besar atau piksel lebih kecil.';
+  }
+
+  @override
+  String ctsBelowMin(String size) {
+    return 'Lebih kecil dari $size';
+  }
+
+  @override
+  String get ctsBelowMinBody =>
+      'Beberapa formulir menolak file sekecil ini. Coba foto yang lebih jelas dan detail.';
+
+  @override
+  String ctsBatchSummary(int ok, int total, String size) {
+    return '$ok dari $total dalam $size';
+  }
+
+  @override
+  String ctsSmaller(int percent) {
+    return '$percent% lebih kecil';
+  }
+
+  @override
+  String get ctsBefore => 'Sebelum';
+
+  @override
+  String get ctsAfter => 'Sesudah';
+
+  @override
+  String get ctsZoomHint => 'Cubit untuk memperbesar dan cek kualitas';
+
+  @override
+  String ctsPdfPages(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count halaman',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsTextKept => 'Teks masih bisa dipilih';
+
+  @override
+  String get ctsTextImages =>
+      'Halaman kini berupa gambar (teks tidak bisa dipilih)';
+
+  @override
+  String get ctsSavePhoto => 'Simpan ke galeri';
+
+  @override
+  String ctsSaveAll(int count) {
+    return 'Simpan semua ($count)';
+  }
+
+  @override
+  String get ctsSavePdf => 'Simpan ke Unduhan';
+
+  @override
+  String get ctsShareAll => 'Bagikan semua';
+
+  @override
+  String ctsSavedCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count foto disimpan ke galeri',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsChangeTarget => 'Ganti ukuran';
+
+  @override
+  String get ctsNewFile => 'File baru';
+
+  @override
+  String ctsPhotoN(int number) {
+    return 'Foto $number';
+  }
+
+  @override
+  String get ctsErrorOpen =>
+      'File ini tidak bisa dibuka. Mungkin rusak, atau bukan foto (JPG, PNG, HEIC, WebP) atau PDF.';
+
+  @override
+  String get ctsErrorLocked =>
+      'PDF ini dilindungi kata sandi. Buka kuncinya dulu, lalu coba lagi.';
+
+  @override
+  String get ctsErrorEmpty => 'PDF ini tidak punya halaman.';
+
+  @override
+  String get ctsErrorFailed =>
+      'Terjadi kesalahan saat mengompres. Silakan coba lagi.';
+
+  @override
+  String get ctsChooseAnother => 'Pilih file lain';
+
+  @override
+  String get simCodesSetupIntro =>
+      'Pilih negara dan operator Anda. Kode terbuka di aplikasi telepon dengan sekali ketuk.';
+
+  @override
+  String get simCodesCountry => 'Negara Anda';
+
+  @override
+  String get simCodesNetwork => 'Operator Anda';
+
+  @override
+  String get simCodesNetworkHint =>
+      'Pilih satu, atau dua jika memakai dual SIM.';
+
+  @override
+  String simCodesSimSlot(int n) {
+    return 'SIM $n';
+  }
+
+  @override
+  String get simCodesChangeNetwork => 'Ganti operator';
+
+  @override
+  String get simCodesNoNetwork => 'Belum ada operator dipilih';
+
+  @override
+  String get simCodesCountryPK => 'Pakistan';
+
+  @override
+  String get simCodesCountryIN => 'India';
+
+  @override
+  String get simCodesCountryBD => 'Bangladesh';
+
+  @override
+  String get simCodesCountryID => 'Indonesia';
+
+  @override
+  String get simCodesBalance => 'Pulsa';
+
+  @override
+  String get simCodesBalanceDesc => 'Cek sisa pulsa Anda';
+
+  @override
+  String get simCodesData => 'Kuota';
+
+  @override
+  String get simCodesDataDesc => 'Cek sisa kuota internet';
+
+  @override
+  String get simCodesMyNumber => 'Nomor saya';
+
+  @override
+  String get simCodesMyNumberDesc => 'Tampilkan nomor HP Anda';
+
+  @override
+  String get simCodesPackages => 'Paket';
+
+  @override
+  String get simCodesPackagesDesc =>
+      'Lihat paket dan langganan aktif, lalu hentikan yang tidak Anda mau';
+
+  @override
+  String get simCodesCare => 'Layanan pelanggan';
+
+  @override
+  String get simCodesCareDesc => 'Hubungi call center operator Anda';
+
+  @override
+  String get simCodesAdvance => 'Pulsa darurat';
+
+  @override
+  String get simCodesAdvanceDesc =>
+      'Pinjam pulsa saat habis. Biasanya dikenakan biaya layanan.';
+
+  @override
+  String get simCodesDnd => 'Blokir telepon promosi';
+
+  @override
+  String get simCodesDndDesc =>
+      'Jangan ganggu: hentikan telepon dan SMS pemasaran';
+
+  @override
+  String get simCodesDial => 'Panggil';
+
+  @override
+  String get simCodesText => 'SMS';
+
+  @override
+  String get simCodesCopyCode => 'Salin kode';
+
+  @override
+  String get simCodesOpensMenu => 'Membuka menu';
+
+  @override
+  String simCodesSmsTo(String text, String number) {
+    return 'Kirim “$text” ke $number';
+  }
+
+  @override
+  String simCodesSmsEmpty(String number) {
+    return 'Kirim SMS kosong ke $number';
+  }
+
+  @override
+  String get simCodesSearchHint => 'Cari semua operator dan kode';
+
+  @override
+  String get simCodesNoResults => 'Kode tidak ditemukan';
+
+  @override
+  String get simCodesMyCodes => 'Kode saya';
+
+  @override
+  String get simCodesMyCodesHint =>
+      'Simpan kode yang sering Anda pakai, misalnya paket yang dibeli tiap bulan.';
+
+  @override
+  String get simCodesAddCode => 'Tambah kode sendiri';
+
+  @override
+  String get simCodesName => 'Nama';
+
+  @override
+  String get simCodesNameEmpty => 'Masukkan nama';
+
+  @override
+  String get simCodesCode => 'Kode';
+
+  @override
+  String get simCodesCodeInvalid => 'Gunakan angka, * dan # saja';
+
+  @override
+  String get simCodesDeleted => 'Kode dihapus';
+
+  @override
+  String get simCodesNote =>
+      'Kode ditentukan oleh operator Anda dan bisa berubah. Terakhir dicek: Desember 2026.';
+
+  @override
+  String get simCodesPrivacy =>
+      'Aplikasi telepon terbuka dengan kode sudah terisi. Aplikasi ini tidak mengirim apa pun.';
+
+  @override
+  String get simCodesOpenFailed => 'Tidak dapat membuka aplikasi telepon';
+
+  @override
+  String get magnifierAllowTitle => 'Izinkan kamera';
+
+  @override
+  String get magnifierAllowBody =>
+      'Kaca pembesar menampilkan gambar kamera yang diperbesar agar Anda bisa membaca tulisan kecil, seperti label obat atau tagihan. Tidak ada yang direkam atau disimpan.';
+
+  @override
+  String get magnifierAllowButton => 'Izinkan kamera';
+
+  @override
+  String get magnifierDeniedBody =>
+      'Akses kamera dimatikan untuk aplikasi ini. Buka Setelan, ketuk Izin, lalu izinkan kamera.';
+
+  @override
+  String get magnifierCameraError =>
+      'Kamera tidak dapat dimulai. Tutup aplikasi lain yang memakai kamera, lalu coba lagi.';
+
+  @override
+  String get magnifierZoomIn => 'Perbesar';
+
+  @override
+  String get magnifierZoomOut => 'Perkecil';
+
+  @override
+  String magnifierZoomLevel(int percent) {
+    return 'Zoom $percent%';
+  }
+
+  @override
+  String magnifierPictureZoom(String factor) {
+    return 'Diperbesar $factor×';
+  }
+
+  @override
+  String get magnifierLight => 'Lampu';
+
+  @override
+  String get magnifierNoLight => 'Kamera ini tidak punya lampu';
+
+  @override
+  String get magnifierFreeze => 'Bekukan';
+
+  @override
+  String get magnifierUnfreeze => 'Langsung';
+
+  @override
+  String get magnifierColors => 'Warna';
+
+  @override
+  String get magnifierFrozenHint =>
+      'Gambar dibekukan. Cubit untuk memperbesar, seret untuk menggeser.';
+
+  @override
+  String get magnifierLiveHint =>
+      'Cubit atau gunakan penggeser untuk zoom. Ketuk untuk fokus.';
+
+  @override
+  String get magnifierFilterNormal => 'Normal';
+
+  @override
+  String get magnifierFilterHighContrast => 'Kontras tinggi';
+
+  @override
+  String get magnifierFilterInverted => 'Terbalik';
+
+  @override
+  String get magnifierFilterYellow => 'Hitam di atas kuning';
+
+  @override
+  String get soundMeterAllowTitle => 'Izinkan mikrofon';
+
+  @override
+  String get soundMeterAllowBody =>
+      'Pengukur Suara mendengarkan lewat mikrofon untuk mengukur seberapa bising di sekitar Anda. Tidak ada yang direkam atau disimpan, dan tidak ada yang keluar dari ponsel Anda.';
+
+  @override
+  String get soundMeterAllowButton => 'Izinkan mikrofon';
+
+  @override
+  String get soundMeterDeniedBody =>
+      'Akses mikrofon dimatikan untuk aplikasi ini. Buka Setelan, ketuk Izin, lalu izinkan mikrofon.';
+
+  @override
+  String get soundMeterMicBusy =>
+      'Aplikasi lain (misalnya panggilan) sedang memakai mikrofon. Tutup, lalu coba lagi.';
+
+  @override
+  String get soundMeterMicUnavailable =>
+      'Mikrofon tidak dapat dimulai di ponsel ini.';
+
+  @override
+  String get soundMeterMicSilent =>
+      'Tidak ada suara yang masuk ke pengukur. Mungkin aplikasi lain sedang memakai mikrofon.';
+
+  @override
+  String get soundMeterListening => 'Mendengarkan';
+
+  @override
+  String get soundMeterPaused => 'Dijeda';
+
+  @override
+  String get soundMeterUnit => 'dB';
+
+  @override
+  String soundMeterDbValue(int value) {
+    return '$value dB';
+  }
+
+  @override
+  String soundMeterLevelLabel(int level, String band) {
+    return 'Tingkat suara $level desibel, $band';
+  }
+
+  @override
+  String get soundMeterBandFaint => 'Sangat sunyi';
+
+  @override
+  String get soundMeterBandQuiet => 'Sunyi';
+
+  @override
+  String get soundMeterBandModerate => 'Sedang';
+
+  @override
+  String get soundMeterBandLoud => 'Keras';
+
+  @override
+  String get soundMeterBandVeryLoud => 'Sangat keras';
+
+  @override
+  String get soundMeterBandHarmful => 'Berbahaya bagi pendengaran';
+
+  @override
+  String get soundMeterMin => 'Min';
+
+  @override
+  String get soundMeterAvg => 'Rata-rata';
+
+  @override
+  String get soundMeterMax => 'Maks';
+
+  @override
+  String get soundMeterPause => 'Jeda';
+
+  @override
+  String get soundMeterResume => 'Lanjutkan';
+
+  @override
+  String get soundMeterGraphTitle => '30 detik terakhir';
+
+  @override
+  String get soundMeterScaleTitle => 'Bandingkan dengan suara sehari-hari';
+
+  @override
+  String get soundMeterRefWhisper => 'Berbisik';
+
+  @override
+  String get soundMeterRefConversation => 'Percakapan';
+
+  @override
+  String get soundMeterRefTraffic => 'Lalu lintas padat';
+
+  @override
+  String get soundMeterRefConcert => 'Konser rock';
+
+  @override
+  String soundMeterAboutDb(int db) {
+    return '~$db dB';
+  }
+
+  @override
+  String get soundMeterYouAreHere => 'Paling mirip saat ini';
+
+  @override
+  String get soundMeterHearingTip =>
+      'Berjam-jam mendengar suara di atas 85 dB dapat merusak pendengaran.';
+
+  @override
+  String get soundMeterCalibrate => 'Kalibrasi';
+
+  @override
+  String get soundMeterCalibrateTitle => 'Kalibrasi pengukur';
+
+  @override
+  String get soundMeterCalibrateBody =>
+      'Punya alat ukur suara sungguhan? Letakkan di samping ponsel dan geser penggeser sampai keduanya menunjukkan angka yang sama.';
+
+  @override
+  String soundMeterCalibrateOffset(String offset) {
+    return 'Penyesuaian: $offset dB';
+  }
+
+  @override
+  String get soundMeterCalibrateDefault => 'Gunakan bawaan';
+
+  @override
+  String get soundMeterDisclaimer =>
+      'Mikrofon ponsel bukan alat ukur laboratorium yang terkalibrasi. Hasilnya perkiraan dan bisa berbeda beberapa dB antarponsel.';
 }

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Widget-picker preview for Android 8-11 (Android 12+ renders the real
+  layout via previewLayout). A 4x1 card with the four round buttons.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:width="280dp" android:height="72dp" android:drawable="@drawable/qa_widget_bg" />
+
+    <item android:width="44dp" android:height="44dp" android:gravity="center_vertical|start" android:left="24dp" android:drawable="@drawable/qa_chip_bg" />
+    <item android:width="24dp" android:height="24dp" android:gravity="center_vertical|start" android:left="34dp" android:drawable="@drawable/ic_qa_scan_doc" />
+
+    <item android:width="44dp" android:height="44dp" android:gravity="center_vertical|start" android:left="90dp" android:drawable="@drawable/qa_chip_bg" />
+    <item android:width="24dp" android:height="24dp" android:gravity="center_vertical|start" android:left="100dp" android:drawable="@drawable/ic_qa_scan_qr" />
+
+    <item android:width="44dp" android:height="44dp" android:gravity="center_vertical|start" android:left="146dp" android:drawable="@drawable/qa_chip_bg" />
+    <item android:width="24dp" android:height="24dp" android:gravity="center_vertical|start" android:left="156dp" android:drawable="@drawable/ic_qa_translate" />
+
+    <item android:width="44dp" android:height="44dp" android:gravity="center_vertical|start" android:left="212dp" android:drawable="@drawable/qa_chip_bg_on" />
+    <item android:width="24dp" android:height="24dp" android:gravity="center_vertical|start" android:left="222dp" android:drawable="@drawable/ic_qa_flashlight_lit" />
+</layer-list>

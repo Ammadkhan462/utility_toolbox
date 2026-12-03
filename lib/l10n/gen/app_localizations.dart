@@ -277,7 +277,7 @@ abstract class AppLocalizations {
   /// Comma-separated search words people in your language would type to find this tool. Not shown in the UI. Add local synonyms freely; keep the English words too.
   ///
   /// In en, this message translates to:
-  /// **'scan paper, camscanner, document, pdf scanner, receipt'**
+  /// **'scan paper, camscanner, camscanner alternative, document, pdf scanner, searchable pdf, multi page scan, receipt'**
   String get toolDocScannerKeywords;
 
   /// Tool name (short, about 20 characters max)
@@ -7099,13 +7099,13 @@ abstract class AppLocalizations {
   /// No description provided for @toolCameraTranslateDesc.
   ///
   /// In en, this message translates to:
-  /// **'Translate text in a photo, right on the picture'**
+  /// **'Translate signs, menus and labels right on the photo'**
   String get toolCameraTranslateDesc;
 
   /// No description provided for @toolCameraTranslateKeywords.
   ///
   /// In en, this message translates to:
-  /// **'camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate'**
+  /// **'camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate, scan and translate, lens translate'**
   String get toolCameraTranslateKeywords;
 
   /// No description provided for @toolCompressToSizeTitle.
@@ -7117,13 +7117,13 @@ abstract class AppLocalizations {
   /// No description provided for @toolCompressToSizeDesc.
   ///
   /// In en, this message translates to:
-  /// **'Get a photo or PDF under 20, 50 or 100 KB'**
+  /// **'Get a photo, signature or PDF under 20, 50 or 100 KB for any form'**
   String get toolCompressToSizeDesc;
 
   /// No description provided for @toolCompressToSizeKeywords.
   ///
   /// In en, this message translates to:
-  /// **'compress to kb, resize kb, reduce size, 20kb, 50kb, 100kb, 200kb, photo size, pdf size, form upload'**
+  /// **'compress to kb, resize kb, reduce size, 10kb, 20kb, 50kb, 100kb, 200kb, photo size, signature size, pdf size, form upload, exam photo, ssc, ibps, upsc, ppsc, teletalk, cpns'**
   String get toolCompressToSizeKeywords;
 
   /// No description provided for @toolIdCardScanTitle.
@@ -7135,13 +7135,13 @@ abstract class AppLocalizations {
   /// No description provided for @toolIdCardScanDesc.
   ///
   /// In en, this message translates to:
-  /// **'Both sides of a card on one page'**
+  /// **'Both sides of an ID card on one page'**
   String get toolIdCardScanDesc;
 
   /// No description provided for @toolIdCardScanKeywords.
   ///
   /// In en, this message translates to:
-  /// **'id card scanner, cnic scan, aadhaar scan, both sides, card copy, license scan, front and back'**
+  /// **'id card scanner, cnic scan, aadhaar scan, nic, ktp, both sides, front and back, card copy, photocopy, driving licence, license scan, student card'**
   String get toolIdCardScanKeywords;
 
   /// No description provided for @toolPassportPhotoTitle.
@@ -7159,7 +7159,7 @@ abstract class AppLocalizations {
   /// No description provided for @toolPassportPhotoKeywords.
   ///
   /// In en, this message translates to:
-  /// **'passport photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet'**
+  /// **'passport photo, passport size photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet'**
   String get toolPassportPhotoKeywords;
 
   /// No description provided for @toolPdfReaderTitle.
@@ -7177,8 +7177,3026 @@ abstract class AppLocalizations {
   /// No description provided for @toolPdfReaderKeywords.
   ///
   /// In en, this message translates to:
-  /// **'pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook'**
+  /// **'pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook, pdf opener, photo viewer'**
   String get toolPdfReaderKeywords;
+
+  /// No description provided for @homeRecentFiles.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent files'**
+  String get homeRecentFiles;
+
+  /// No description provided for @homeRecentFilesSeeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'See all'**
+  String get homeRecentFilesSeeAll;
+
+  /// No description provided for @homeTimeJustNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Just now'**
+  String get homeTimeJustNow;
+
+  /// No description provided for @homeTimeMinutesAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} min ago'**
+  String homeTimeMinutesAgo(int count);
+
+  /// No description provided for @homeTimeHoursAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} h ago'**
+  String homeTimeHoursAgo(int count);
+
+  /// No description provided for @homeTimeYesterday.
+  ///
+  /// In en, this message translates to:
+  /// **'Yesterday'**
+  String get homeTimeYesterday;
+
+  /// No description provided for @homeTimeDaysAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 day ago} other{{count} days ago}}'**
+  String homeTimeDaysAgo(int count);
+
+  /// No description provided for @toolMagnifierTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Magnifier'**
+  String get toolMagnifierTitle;
+
+  /// No description provided for @toolMagnifierDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom in on small print, with light and freeze'**
+  String get toolMagnifierDesc;
+
+  /// No description provided for @toolMagnifierKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'magnifier, magnifying glass, zoom, small text, small print, read, reading glasses, medicine label, loupe, torch, low vision'**
+  String get toolMagnifierKeywords;
+
+  /// No description provided for @toolSimCodesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance & SIM Codes'**
+  String get toolSimCodesTitle;
+
+  /// No description provided for @toolSimCodesDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'One-tap codes for balance, data and your number'**
+  String get toolSimCodesDesc;
+
+  /// No description provided for @toolSimCodesKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'balance check, ussd, sim codes, check number, data balance, internet balance, my number, customer care, advance, loan, jazz, zong, telenor, ufone, jio, airtel, vi, bsnl, grameenphone, robi, banglalink, teletalk, telkomsel, indosat, xl, axis, tri, smartfren, pulsa, kuota'**
+  String get toolSimCodesKeywords;
+
+  /// No description provided for @toolSoundMeterTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound Meter'**
+  String get toolSoundMeterTitle;
+
+  /// No description provided for @toolSoundMeterDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Measure how loud it is in decibels'**
+  String get toolSoundMeterDesc;
+
+  /// No description provided for @toolSoundMeterKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'sound meter, decibel, decibel meter, db, noise, loudness, sound level, noise meter, spl'**
+  String get toolSoundMeterKeywords;
+
+  /// No description provided for @docScanFilePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan'**
+  String get docScanFilePrefix;
+
+  /// No description provided for @docScanReorderHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold and drag to reorder. Tap a page to rotate, retake or delete it.'**
+  String get docScanReorderHint;
+
+  /// No description provided for @docScanAddPages.
+  ///
+  /// In en, this message translates to:
+  /// **'Add pages'**
+  String get docScanAddPages;
+
+  /// No description provided for @docScanNewScan.
+  ///
+  /// In en, this message translates to:
+  /// **'New scan'**
+  String get docScanNewScan;
+
+  /// No description provided for @docScanRotateLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Rotate left'**
+  String get docScanRotateLeft;
+
+  /// No description provided for @docScanRotateRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Rotate right'**
+  String get docScanRotateRight;
+
+  /// No description provided for @docScanRetake.
+  ///
+  /// In en, this message translates to:
+  /// **'Retake'**
+  String get docScanRetake;
+
+  /// No description provided for @docScanDeletePage.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete page'**
+  String get docScanDeletePage;
+
+  /// No description provided for @docScanPageDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Page deleted'**
+  String get docScanPageDeleted;
+
+  /// No description provided for @docScanMoveEarlier.
+  ///
+  /// In en, this message translates to:
+  /// **'Move earlier'**
+  String get docScanMoveEarlier;
+
+  /// No description provided for @docScanMoveLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Move later'**
+  String get docScanMoveLater;
+
+  /// No description provided for @docScanOutputTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Output'**
+  String get docScanOutputTitle;
+
+  /// No description provided for @docScanFormatLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Save as'**
+  String get docScanFormatLabel;
+
+  /// No description provided for @docScanFormatPdf.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF'**
+  String get docScanFormatPdf;
+
+  /// No description provided for @docScanFormatJpg.
+  ///
+  /// In en, this message translates to:
+  /// **'JPG images'**
+  String get docScanFormatJpg;
+
+  /// No description provided for @docScanPageSizeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Page size'**
+  String get docScanPageSizeLabel;
+
+  /// No description provided for @docScanSizeA4.
+  ///
+  /// In en, this message translates to:
+  /// **'A4'**
+  String get docScanSizeA4;
+
+  /// No description provided for @docScanSizeLetter.
+  ///
+  /// In en, this message translates to:
+  /// **'Letter'**
+  String get docScanSizeLetter;
+
+  /// No description provided for @docScanSizeFit.
+  ///
+  /// In en, this message translates to:
+  /// **'Fit to image'**
+  String get docScanSizeFit;
+
+  /// No description provided for @docScanQualityLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Quality'**
+  String get docScanQualityLabel;
+
+  /// No description provided for @docScanQualitySmall.
+  ///
+  /// In en, this message translates to:
+  /// **'Small file'**
+  String get docScanQualitySmall;
+
+  /// No description provided for @docScanQualityStandard.
+  ///
+  /// In en, this message translates to:
+  /// **'Standard'**
+  String get docScanQualityStandard;
+
+  /// No description provided for @docScanQualityHigh.
+  ///
+  /// In en, this message translates to:
+  /// **'High'**
+  String get docScanQualityHigh;
+
+  /// No description provided for @docScanQualitySmallHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Smallest file — quick to send on WhatsApp or email'**
+  String get docScanQualitySmallHint;
+
+  /// No description provided for @docScanQualityStandardHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Sharp text with a balanced file size'**
+  String get docScanQualityStandardHint;
+
+  /// No description provided for @docScanQualityHighHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Full detail for printing — larger file'**
+  String get docScanQualityHighHint;
+
+  /// No description provided for @docScanSearchable.
+  ///
+  /// In en, this message translates to:
+  /// **'Searchable text'**
+  String get docScanSearchable;
+
+  /// No description provided for @docScanSearchableHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Find and copy words in any PDF reader. Done on your phone.'**
+  String get docScanSearchableHint;
+
+  /// No description provided for @docScanFileName.
+  ///
+  /// In en, this message translates to:
+  /// **'File name'**
+  String get docScanFileName;
+
+  /// No description provided for @docScanSaveImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Save images'**
+  String get docScanSaveImages;
+
+  /// No description provided for @docScanNextSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'Do more with this scan'**
+  String get docScanNextSteps;
+
+  /// No description provided for @docScanActionExtract.
+  ///
+  /// In en, this message translates to:
+  /// **'Extract text'**
+  String get docScanActionExtract;
+
+  /// No description provided for @docScanActionSign.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign'**
+  String get docScanActionSign;
+
+  /// No description provided for @docScanActionCompress.
+  ///
+  /// In en, this message translates to:
+  /// **'Compress to size'**
+  String get docScanActionCompress;
+
+  /// No description provided for @docScanBusyPreparing.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing pages… {done}/{total}'**
+  String docScanBusyPreparing(int done, int total);
+
+  /// No description provided for @docScanBusyReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading text… {done}/{total}'**
+  String docScanBusyReading(int done, int total);
+
+  /// No description provided for @docScanBusyBuilding.
+  ///
+  /// In en, this message translates to:
+  /// **'Creating your PDF…'**
+  String get docScanBusyBuilding;
+
+  /// No description provided for @docScanBusySaving.
+  ///
+  /// In en, this message translates to:
+  /// **'Saving…'**
+  String get docScanBusySaving;
+
+  /// No description provided for @docScanNoTextLayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved without searchable text — text reading isn’t ready on this phone yet.'**
+  String get docScanNoTextLayer;
+
+  /// No description provided for @docScanDiscardTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard this scan?'**
+  String get docScanDiscardTitle;
+
+  /// No description provided for @docScanDiscardBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your scanned pages haven’t been saved yet.'**
+  String get docScanDiscardBody;
+
+  /// No description provided for @docScanDiscard.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard'**
+  String get docScanDiscard;
+
+  /// No description provided for @docScanKeepEditing.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep editing'**
+  String get docScanKeepEditing;
+
+  /// No description provided for @docScanBadgeEdges.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto edges'**
+  String get docScanBadgeEdges;
+
+  /// No description provided for @docScanBadgeSearchable.
+  ///
+  /// In en, this message translates to:
+  /// **'Searchable PDF'**
+  String get docScanBadgeSearchable;
+
+  /// No description provided for @docScanBadgeOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'Stays on your phone'**
+  String get docScanBadgeOffline;
+
+  /// No description provided for @docScanExportFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn’t create the file. Please try again.'**
+  String get docScanExportFailed;
+
+  /// No description provided for @docScanPageOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {number} of {total}'**
+  String docScanPageOf(int number, int total);
+
+  /// No description provided for @idCardIntroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Both sides on one page'**
+  String get idCardIntroTitle;
+
+  /// No description provided for @idCardIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan the front and back of any ID card — CNIC, Aadhaar, driving licence or student card — and get a clean page ready to print or share.'**
+  String get idCardIntro;
+
+  /// No description provided for @idCardFront.
+  ///
+  /// In en, this message translates to:
+  /// **'Front side'**
+  String get idCardFront;
+
+  /// No description provided for @idCardBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back side'**
+  String get idCardBack;
+
+  /// No description provided for @idCardScanFront.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan front side'**
+  String get idCardScanFront;
+
+  /// No description provided for @idCardScanBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan back side'**
+  String get idCardScanBack;
+
+  /// No description provided for @idCardStepOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {step} of 2'**
+  String idCardStepOf(int step);
+
+  /// No description provided for @idCardTipsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tips for a clean scan'**
+  String get idCardTipsTitle;
+
+  /// No description provided for @idCardTipFlat.
+  ///
+  /// In en, this message translates to:
+  /// **'Lay the card on a flat, dark surface'**
+  String get idCardTipFlat;
+
+  /// No description provided for @idCardTipLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Use bright, even light and avoid glare'**
+  String get idCardTipLight;
+
+  /// No description provided for @idCardTipEdges.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the phone straight above the card — edges are cropped for you'**
+  String get idCardTipEdges;
+
+  /// No description provided for @idCardRotate.
+  ///
+  /// In en, this message translates to:
+  /// **'Rotate'**
+  String get idCardRotate;
+
+  /// No description provided for @idCardRetake.
+  ///
+  /// In en, this message translates to:
+  /// **'Retake'**
+  String get idCardRetake;
+
+  /// No description provided for @idCardRemove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get idCardRemove;
+
+  /// No description provided for @idCardSwap.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap sides'**
+  String get idCardSwap;
+
+  /// No description provided for @idCardFromGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a photo instead'**
+  String get idCardFromGallery;
+
+  /// No description provided for @idCardBackOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'No back side? You can save the front only.'**
+  String get idCardBackOptional;
+
+  /// No description provided for @idCardLayoutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Page layout'**
+  String get idCardLayoutTitle;
+
+  /// No description provided for @idCardPaper.
+  ///
+  /// In en, this message translates to:
+  /// **'Paper'**
+  String get idCardPaper;
+
+  /// No description provided for @idCardSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Card size'**
+  String get idCardSize;
+
+  /// No description provided for @idCardActual.
+  ///
+  /// In en, this message translates to:
+  /// **'Actual size'**
+  String get idCardActual;
+
+  /// No description provided for @idCardFitWidth.
+  ///
+  /// In en, this message translates to:
+  /// **'Fit width'**
+  String get idCardFitWidth;
+
+  /// No description provided for @idCardActualHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Prints at the real card size (85.6 × 54 mm). Print at 100% scale.'**
+  String get idCardActualHint;
+
+  /// No description provided for @idCardFitHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Cards fill the page width — easier to read.'**
+  String get idCardFitHint;
+
+  /// No description provided for @idCardLabels.
+  ///
+  /// In en, this message translates to:
+  /// **'Show Front and Back labels'**
+  String get idCardLabels;
+
+  /// No description provided for @idCardFilePrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'ID Card'**
+  String get idCardFilePrefix;
+
+  /// No description provided for @idCardSaveJpg.
+  ///
+  /// In en, this message translates to:
+  /// **'Save JPG'**
+  String get idCardSaveJpg;
+
+  /// No description provided for @idCardPrint.
+  ///
+  /// In en, this message translates to:
+  /// **'Print'**
+  String get idCardPrint;
+
+  /// No description provided for @idCardShareTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Share as'**
+  String get idCardShareTitle;
+
+  /// No description provided for @idCardSharePdf.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF document'**
+  String get idCardSharePdf;
+
+  /// No description provided for @idCardShareJpg.
+  ///
+  /// In en, this message translates to:
+  /// **'Single image (JPG)'**
+  String get idCardShareJpg;
+
+  /// No description provided for @idCardPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Page preview'**
+  String get idCardPreview;
+
+  /// No description provided for @idCardPrintFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Printing isn’t available on this phone.'**
+  String get idCardPrintFailed;
+
+  /// No description provided for @idCardFrontLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Front'**
+  String get idCardFrontLabel;
+
+  /// No description provided for @idCardBackLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get idCardBackLabel;
+
+  /// No description provided for @idCardImageSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Image saved to your gallery'**
+  String get idCardImageSaved;
+
+  /// No description provided for @idCardEmptySlot.
+  ///
+  /// In en, this message translates to:
+  /// **'Not scanned yet'**
+  String get idCardEmptySlot;
+
+  /// No description provided for @readerOpenPdf.
+  ///
+  /// In en, this message translates to:
+  /// **'Open PDF'**
+  String get readerOpenPdf;
+
+  /// No description provided for @readerHeroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Read any PDF'**
+  String get readerHeroTitle;
+
+  /// No description provided for @readerHeroBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Fast and private. Works offline and remembers your page.'**
+  String get readerHeroBody;
+
+  /// No description provided for @readerBadgeSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search'**
+  String get readerBadgeSearch;
+
+  /// No description provided for @readerBadgeNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Night mode'**
+  String get readerBadgeNight;
+
+  /// No description provided for @readerBadgeListen.
+  ///
+  /// In en, this message translates to:
+  /// **'Read aloud'**
+  String get readerBadgeListen;
+
+  /// No description provided for @readerBadgeOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline'**
+  String get readerBadgeOffline;
+
+  /// No description provided for @readerContinueReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue reading'**
+  String get readerContinueReading;
+
+  /// No description provided for @readerContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get readerContinue;
+
+  /// No description provided for @readerRecent.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent'**
+  String get readerRecent;
+
+  /// No description provided for @readerEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No PDFs yet'**
+  String get readerEmptyTitle;
+
+  /// No description provided for @readerEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'PDFs you open will show up here, so you can pick up where you left off.'**
+  String get readerEmptyBody;
+
+  /// No description provided for @readerTipTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Open PDFs straight from WhatsApp'**
+  String get readerTipTitle;
+
+  /// No description provided for @readerTipBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a PDF in WhatsApp, Downloads or email, choose Toolbox, then tap “Always”.'**
+  String get readerTipBody;
+
+  /// No description provided for @readerPageOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {page} of {total}'**
+  String readerPageOf(int page, int total);
+
+  /// No description provided for @readerPages.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 page} other{{count} pages}}'**
+  String readerPages(int count);
+
+  /// No description provided for @readerAgoJustNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Just now'**
+  String get readerAgoJustNow;
+
+  /// No description provided for @readerAgoMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 min ago} other{{count} min ago}}'**
+  String readerAgoMinutes(int count);
+
+  /// No description provided for @readerAgoHours.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 hour ago} other{{count} hours ago}}'**
+  String readerAgoHours(int count);
+
+  /// No description provided for @readerAgoYesterday.
+  ///
+  /// In en, this message translates to:
+  /// **'Yesterday'**
+  String get readerAgoYesterday;
+
+  /// No description provided for @readerAgoDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 day ago} other{{count} days ago}}'**
+  String readerAgoDays(int count);
+
+  /// No description provided for @readerRemove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from list'**
+  String get readerRemove;
+
+  /// No description provided for @readerRemoved.
+  ///
+  /// In en, this message translates to:
+  /// **'Removed from list'**
+  String get readerRemoved;
+
+  /// No description provided for @readerLoading.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening PDF…'**
+  String get readerLoading;
+
+  /// No description provided for @readerErrorInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'This file can’t be opened. It may be damaged or not a real PDF.'**
+  String get readerErrorInvalid;
+
+  /// No description provided for @readerErrorMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'This file is no longer available. It may have been moved or deleted.'**
+  String get readerErrorMissing;
+
+  /// No description provided for @readerOpenAnother.
+  ///
+  /// In en, this message translates to:
+  /// **'Open another PDF'**
+  String get readerOpenAnother;
+
+  /// No description provided for @readerPasswordTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'This PDF is locked'**
+  String get readerPasswordTitle;
+
+  /// No description provided for @readerPasswordBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter its password to read it. The password stays on your phone.'**
+  String get readerPasswordBody;
+
+  /// No description provided for @readerPasswordLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get readerPasswordLabel;
+
+  /// No description provided for @readerPasswordWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'That password isn’t right. Please try again.'**
+  String get readerPasswordWrong;
+
+  /// No description provided for @readerUnlock.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get readerUnlock;
+
+  /// No description provided for @readerShowPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Show password'**
+  String get readerShowPassword;
+
+  /// No description provided for @readerHidePassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide password'**
+  String get readerHidePassword;
+
+  /// No description provided for @readerSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search in document'**
+  String get readerSearchHint;
+
+  /// No description provided for @readerSearchNoMatches.
+  ///
+  /// In en, this message translates to:
+  /// **'No matches'**
+  String get readerSearchNoMatches;
+
+  /// No description provided for @readerSearchCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{current} of {total}'**
+  String readerSearchCount(int current, int total);
+
+  /// No description provided for @readerSearching.
+  ///
+  /// In en, this message translates to:
+  /// **'Searching…'**
+  String get readerSearching;
+
+  /// No description provided for @readerSearchNoText.
+  ///
+  /// In en, this message translates to:
+  /// **'This PDF has no searchable text. It may be a scanned document.'**
+  String get readerSearchNoText;
+
+  /// No description provided for @readerSearchNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next match'**
+  String get readerSearchNext;
+
+  /// No description provided for @readerSearchPrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous match'**
+  String get readerSearchPrevious;
+
+  /// No description provided for @readerSearchClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close search'**
+  String get readerSearchClose;
+
+  /// No description provided for @readerAppearance.
+  ///
+  /// In en, this message translates to:
+  /// **'Page colour'**
+  String get readerAppearance;
+
+  /// No description provided for @readerThemeDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Day'**
+  String get readerThemeDay;
+
+  /// No description provided for @readerThemeSepia.
+  ///
+  /// In en, this message translates to:
+  /// **'Sepia'**
+  String get readerThemeSepia;
+
+  /// No description provided for @readerThemeNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Night'**
+  String get readerThemeNight;
+
+  /// No description provided for @readerGoToPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to page'**
+  String get readerGoToPage;
+
+  /// No description provided for @readerPageNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Page number'**
+  String get readerPageNumber;
+
+  /// No description provided for @readerGo.
+  ///
+  /// In en, this message translates to:
+  /// **'Go'**
+  String get readerGo;
+
+  /// No description provided for @readerTools.
+  ///
+  /// In en, this message translates to:
+  /// **'Tools'**
+  String get readerTools;
+
+  /// No description provided for @readerToolsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Do more with this PDF'**
+  String get readerToolsTitle;
+
+  /// No description provided for @readerListen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get readerListen;
+
+  /// No description provided for @readerReadingAloud.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading page {page} aloud'**
+  String readerReadingAloud(int page);
+
+  /// No description provided for @readerNoTextToRead.
+  ///
+  /// In en, this message translates to:
+  /// **'There’s no text here to read aloud. It may be a scanned image.'**
+  String get readerNoTextToRead;
+
+  /// No description provided for @readerPrint.
+  ///
+  /// In en, this message translates to:
+  /// **'Print'**
+  String get readerPrint;
+
+  /// No description provided for @readerPrintFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Printing isn’t available right now.'**
+  String get readerPrintFailed;
+
+  /// No description provided for @readerScrollHandle.
+  ///
+  /// In en, this message translates to:
+  /// **'Drag to scroll through pages'**
+  String get readerScrollHandle;
+
+  /// No description provided for @imageViewerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo'**
+  String get imageViewerTitle;
+
+  /// No description provided for @imageViewerOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{index} of {total}'**
+  String imageViewerOf(int index, int total);
+
+  /// No description provided for @imageViewerDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Details'**
+  String get imageViewerDetails;
+
+  /// No description provided for @imageViewerName.
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get imageViewerName;
+
+  /// No description provided for @imageViewerSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Size'**
+  String get imageViewerSize;
+
+  /// No description provided for @imageViewerDimensions.
+  ///
+  /// In en, this message translates to:
+  /// **'Dimensions'**
+  String get imageViewerDimensions;
+
+  /// No description provided for @imageViewerOpenFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn’t open this image.'**
+  String get imageViewerOpenFailed;
+
+  /// No description provided for @imageViewerDoMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Do more with this photo'**
+  String get imageViewerDoMore;
+
+  /// No description provided for @imageViewerEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No image to show'**
+  String get imageViewerEmpty;
+
+  /// No description provided for @cameraTranslateHeroTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Translate any photo'**
+  String get cameraTranslateHeroTitle;
+
+  /// No description provided for @cameraTranslateHeroBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a photo of a sign, menu or form and read it in your language — right on the picture.'**
+  String get cameraTranslateHeroBody;
+
+  /// No description provided for @cameraTranslateTakePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Take photo'**
+  String get cameraTranslateTakePhoto;
+
+  /// No description provided for @cameraTranslateChoosePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose photo'**
+  String get cameraTranslateChoosePhoto;
+
+  /// No description provided for @cameraTranslateFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'From'**
+  String get cameraTranslateFrom;
+
+  /// No description provided for @cameraTranslateTo.
+  ///
+  /// In en, this message translates to:
+  /// **'To'**
+  String get cameraTranslateTo;
+
+  /// No description provided for @cameraTranslateAutoDetect.
+  ///
+  /// In en, this message translates to:
+  /// **'Detect language'**
+  String get cameraTranslateAutoDetect;
+
+  /// No description provided for @cameraTranslateAutoSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Finds the language of the photo for you'**
+  String get cameraTranslateAutoSubtitle;
+
+  /// No description provided for @cameraTranslateDetected.
+  ///
+  /// In en, this message translates to:
+  /// **'Detected: {language}'**
+  String cameraTranslateDetected(String language);
+
+  /// No description provided for @cameraTranslateSwap.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap languages'**
+  String get cameraTranslateSwap;
+
+  /// No description provided for @cameraTranslateTipsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tips for best results'**
+  String get cameraTranslateTipsTitle;
+
+  /// No description provided for @cameraTranslateTipSteady.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the phone steady and fill the screen with the text.'**
+  String get cameraTranslateTipSteady;
+
+  /// No description provided for @cameraTranslateTipLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Use good light and avoid glare and shadows.'**
+  String get cameraTranslateTipLight;
+
+  /// No description provided for @cameraTranslateTipTap.
+  ///
+  /// In en, this message translates to:
+  /// **'After translating, tap any text to copy it or hear it.'**
+  String get cameraTranslateTipTap;
+
+  /// No description provided for @cameraTranslateScriptsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Reads English and other Latin-alphabet languages, Hindi, Marathi, Chinese, Japanese and Korean. Other scripts, like Urdu, Arabic, Bengali or Russian, can’t be read from photos yet.'**
+  String get cameraTranslateScriptsNote;
+
+  /// No description provided for @cameraTranslatePreparing.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening photo…'**
+  String get cameraTranslatePreparing;
+
+  /// No description provided for @cameraTranslateReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Finding text…'**
+  String get cameraTranslateReading;
+
+  /// No description provided for @cameraTranslateTranslating.
+  ///
+  /// In en, this message translates to:
+  /// **'Translating…'**
+  String get cameraTranslateTranslating;
+
+  /// No description provided for @cameraTranslateProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total}'**
+  String cameraTranslateProgress(int done, int total);
+
+  /// No description provided for @cameraTranslateDownloading.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading {language}…'**
+  String cameraTranslateDownloading(String language);
+
+  /// No description provided for @cameraTranslateDownloadNote.
+  ///
+  /// In en, this message translates to:
+  /// **'About 30 MB, only the first time. After that it works offline.'**
+  String get cameraTranslateDownloadNote;
+
+  /// No description provided for @cameraTranslateDownloadStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Language {current} of {total}'**
+  String cameraTranslateDownloadStep(int current, int total);
+
+  /// No description provided for @cameraTranslateFinishing.
+  ///
+  /// In en, this message translates to:
+  /// **'Almost done…'**
+  String get cameraTranslateFinishing;
+
+  /// No description provided for @cameraTranslateNoTextTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No text found'**
+  String get cameraTranslateNoTextTitle;
+
+  /// No description provided for @cameraTranslateNoTextBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again closer to the text, in good light, with the phone held steady.'**
+  String get cameraTranslateNoTextBody;
+
+  /// No description provided for @cameraTranslateNoTextHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Text in Urdu, Arabic, Bengali or Russian script can’t be read from photos yet.'**
+  String get cameraTranslateNoTextHint;
+
+  /// No description provided for @cameraTranslateOpenFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'This photo couldn’t be opened. Try another one.'**
+  String get cameraTranslateOpenFailed;
+
+  /// No description provided for @cameraTranslateDownloadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The language couldn’t be downloaded. Connect to the internet and try again — this is needed only once.'**
+  String get cameraTranslateDownloadFailed;
+
+  /// No description provided for @cameraTranslateReaderNotReady.
+  ///
+  /// In en, this message translates to:
+  /// **'The text reader for this language is still being set up by Google Play services. Check your internet connection and try again in a minute.'**
+  String get cameraTranslateReaderNotReady;
+
+  /// No description provided for @cameraTranslateReadTimeout.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading the text took too long. Please try again.'**
+  String get cameraTranslateReadTimeout;
+
+  /// No description provided for @cameraTranslateFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong while translating. Please try again.'**
+  String get cameraTranslateFailed;
+
+  /// No description provided for @cameraTranslateTryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get cameraTranslateTryAgain;
+
+  /// No description provided for @cameraTranslateNewPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'New photo'**
+  String get cameraTranslateNewPhoto;
+
+  /// No description provided for @cameraTranslateOriginal.
+  ///
+  /// In en, this message translates to:
+  /// **'Original'**
+  String get cameraTranslateOriginal;
+
+  /// No description provided for @cameraTranslateTranslated.
+  ///
+  /// In en, this message translates to:
+  /// **'Translated'**
+  String get cameraTranslateTranslated;
+
+  /// No description provided for @cameraTranslateTranslation.
+  ///
+  /// In en, this message translates to:
+  /// **'Translation'**
+  String get cameraTranslateTranslation;
+
+  /// No description provided for @cameraTranslateHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap any text for details · Press and hold to see the original'**
+  String get cameraTranslateHint;
+
+  /// No description provided for @cameraTranslatePhotoLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo with translated text. Pinch or double-tap to zoom.'**
+  String get cameraTranslatePhotoLabel;
+
+  /// No description provided for @cameraTranslateCopyAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy all'**
+  String get cameraTranslateCopyAll;
+
+  /// No description provided for @cameraTranslateTranslatorShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Translator'**
+  String get cameraTranslateTranslatorShort;
+
+  /// No description provided for @cameraTranslateOpenTranslator.
+  ///
+  /// In en, this message translates to:
+  /// **'Open in Translator'**
+  String get cameraTranslateOpenTranslator;
+
+  /// No description provided for @cameraTranslateSaveToGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Save to gallery'**
+  String get cameraTranslateSaveToGallery;
+
+  /// No description provided for @cameraTranslateListen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get cameraTranslateListen;
+
+  /// No description provided for @cameraTranslateAlreadyIn.
+  ///
+  /// In en, this message translates to:
+  /// **'This text is already in {language}.'**
+  String cameraTranslateAlreadyIn(String language);
+
+  /// No description provided for @cameraTranslateAllSame.
+  ///
+  /// In en, this message translates to:
+  /// **'This text is already in {language}. Choose another language under “To”.'**
+  String cameraTranslateAllSame(String language);
+
+  /// No description provided for @cameraTranslateSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search languages'**
+  String get cameraTranslateSearch;
+
+  /// No description provided for @cameraTranslateNoMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'No languages found'**
+  String get cameraTranslateNoMatch;
+
+  /// No description provided for @ppStepSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Size'**
+  String get ppStepSize;
+
+  /// No description provided for @ppStepAlign.
+  ///
+  /// In en, this message translates to:
+  /// **'Align'**
+  String get ppStepAlign;
+
+  /// No description provided for @ppStepBackground.
+  ///
+  /// In en, this message translates to:
+  /// **'Background'**
+  String get ppStepBackground;
+
+  /// No description provided for @ppStepSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get ppStepSave;
+
+  /// No description provided for @ppStepOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {current} of {total}'**
+  String ppStepOf(int current, int total);
+
+  /// No description provided for @ppChooseSizeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a photo size'**
+  String get ppChooseSizeTitle;
+
+  /// No description provided for @ppChooseSizeBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick your country and document. You can change it later.'**
+  String get ppChooseSizeBody;
+
+  /// No description provided for @ppSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search country or size, e.g. 35x45'**
+  String get ppSearchHint;
+
+  /// No description provided for @ppLastUsed.
+  ///
+  /// In en, this message translates to:
+  /// **'Last used'**
+  String get ppLastUsed;
+
+  /// No description provided for @ppCountries.
+  ///
+  /// In en, this message translates to:
+  /// **'Countries'**
+  String get ppCountries;
+
+  /// No description provided for @ppCommonSizes.
+  ///
+  /// In en, this message translates to:
+  /// **'Common sizes'**
+  String get ppCommonSizes;
+
+  /// No description provided for @ppCommonSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Common size'**
+  String get ppCommonSize;
+
+  /// No description provided for @ppCustomSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom size'**
+  String get ppCustomSize;
+
+  /// No description provided for @ppCustomSizeDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Your own width and height in mm or pixels'**
+  String get ppCustomSizeDesc;
+
+  /// No description provided for @ppNoResults.
+  ///
+  /// In en, this message translates to:
+  /// **'No sizes match your search.'**
+  String get ppNoResults;
+
+  /// No description provided for @ppOfficialNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Rules can change. Check the latest official requirements before you submit your photo.'**
+  String get ppOfficialNote;
+
+  /// No description provided for @ppPhotoAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo added. Now choose the size.'**
+  String get ppPhotoAdded;
+
+  /// No description provided for @ppChangePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Change'**
+  String get ppChangePhoto;
+
+  /// No description provided for @ppCustomTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom size'**
+  String get ppCustomTitle;
+
+  /// No description provided for @ppUnitMm.
+  ///
+  /// In en, this message translates to:
+  /// **'Millimetres'**
+  String get ppUnitMm;
+
+  /// No description provided for @ppUnitPx.
+  ///
+  /// In en, this message translates to:
+  /// **'Pixels'**
+  String get ppUnitPx;
+
+  /// No description provided for @ppWidth.
+  ///
+  /// In en, this message translates to:
+  /// **'Width'**
+  String get ppWidth;
+
+  /// No description provided for @ppHeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Height'**
+  String get ppHeight;
+
+  /// No description provided for @ppCustomRange.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a value from {min} to {max}'**
+  String ppCustomRange(String min, String max);
+
+  /// No description provided for @ppUseSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Use this size'**
+  String get ppUseSize;
+
+  /// No description provided for @ppCountryPakistan.
+  ///
+  /// In en, this message translates to:
+  /// **'Pakistan'**
+  String get ppCountryPakistan;
+
+  /// No description provided for @ppCountryIndia.
+  ///
+  /// In en, this message translates to:
+  /// **'India'**
+  String get ppCountryIndia;
+
+  /// No description provided for @ppCountryIndonesia.
+  ///
+  /// In en, this message translates to:
+  /// **'Indonesia'**
+  String get ppCountryIndonesia;
+
+  /// No description provided for @ppCountryUk.
+  ///
+  /// In en, this message translates to:
+  /// **'United Kingdom'**
+  String get ppCountryUk;
+
+  /// No description provided for @ppCountrySchengen.
+  ///
+  /// In en, this message translates to:
+  /// **'Schengen / EU'**
+  String get ppCountrySchengen;
+
+  /// No description provided for @ppCountryUsa.
+  ///
+  /// In en, this message translates to:
+  /// **'United States'**
+  String get ppCountryUsa;
+
+  /// No description provided for @ppCountryCanada.
+  ///
+  /// In en, this message translates to:
+  /// **'Canada'**
+  String get ppCountryCanada;
+
+  /// No description provided for @ppCountryAustralia.
+  ///
+  /// In en, this message translates to:
+  /// **'Australia'**
+  String get ppCountryAustralia;
+
+  /// No description provided for @ppCountryChina.
+  ///
+  /// In en, this message translates to:
+  /// **'China'**
+  String get ppCountryChina;
+
+  /// No description provided for @ppDocPassport.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport'**
+  String get ppDocPassport;
+
+  /// No description provided for @ppDocVisa.
+  ///
+  /// In en, this message translates to:
+  /// **'Visa'**
+  String get ppDocVisa;
+
+  /// No description provided for @ppDocPassportVisa.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport & visa'**
+  String get ppDocPassportVisa;
+
+  /// No description provided for @ppDocPassportForms.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport & ID forms'**
+  String get ppDocPassportForms;
+
+  /// No description provided for @ppDocVisaId.
+  ///
+  /// In en, this message translates to:
+  /// **'Visa & ID card'**
+  String get ppDocVisaId;
+
+  /// No description provided for @ppDocForms.
+  ///
+  /// In en, this message translates to:
+  /// **'Forms & applications'**
+  String get ppDocForms;
+
+  /// No description provided for @ppAddPhotoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your photo'**
+  String get ppAddPhotoTitle;
+
+  /// No description provided for @ppAddPhotoBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Use a clear, recent photo. You\'ll line it up in the next step.'**
+  String get ppAddPhotoBody;
+
+  /// No description provided for @ppTipWall.
+  ///
+  /// In en, this message translates to:
+  /// **'Stand in front of a plain, light wall'**
+  String get ppTipWall;
+
+  /// No description provided for @ppTipLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Use soft, even light with no shadows on the face'**
+  String get ppTipLight;
+
+  /// No description provided for @ppTipLook.
+  ///
+  /// In en, this message translates to:
+  /// **'Look straight at the camera with a neutral face'**
+  String get ppTipLook;
+
+  /// No description provided for @ppOnDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Stays on your phone'**
+  String get ppOnDevice;
+
+  /// No description provided for @ppPrintReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Print-ready 300 DPI'**
+  String get ppPrintReady;
+
+  /// No description provided for @ppPreparing.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening photo…'**
+  String get ppPreparing;
+
+  /// No description provided for @ppOpenFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'This photo couldn\'t be opened. Try another one.'**
+  String get ppOpenFailed;
+
+  /// No description provided for @ppAlignHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Drag and pinch so the top of the head is on the top line and the chin is between the two lower lines.'**
+  String get ppAlignHint;
+
+  /// No description provided for @ppGuideTop.
+  ///
+  /// In en, this message translates to:
+  /// **'Top of head'**
+  String get ppGuideTop;
+
+  /// No description provided for @ppGuideChin.
+  ///
+  /// In en, this message translates to:
+  /// **'Chin'**
+  String get ppGuideChin;
+
+  /// No description provided for @ppEditorLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo position. Drag to move, pinch to zoom.'**
+  String get ppEditorLabel;
+
+  /// No description provided for @ppNotCovered.
+  ///
+  /// In en, this message translates to:
+  /// **'Part of the photo is empty. Zoom in or move the photo.'**
+  String get ppNotCovered;
+
+  /// No description provided for @ppStraighten.
+  ///
+  /// In en, this message translates to:
+  /// **'Straighten'**
+  String get ppStraighten;
+
+  /// No description provided for @ppAutoFit.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-fit'**
+  String get ppAutoFit;
+
+  /// No description provided for @ppAutoFitting.
+  ///
+  /// In en, this message translates to:
+  /// **'Finding face…'**
+  String get ppAutoFitting;
+
+  /// No description provided for @ppNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get ppNext;
+
+  /// No description provided for @ppBgOriginal.
+  ///
+  /// In en, this message translates to:
+  /// **'Original'**
+  String get ppBgOriginal;
+
+  /// No description provided for @ppBgWhite.
+  ///
+  /// In en, this message translates to:
+  /// **'White'**
+  String get ppBgWhite;
+
+  /// No description provided for @ppBgLightGrey.
+  ///
+  /// In en, this message translates to:
+  /// **'Light grey'**
+  String get ppBgLightGrey;
+
+  /// No description provided for @ppBgLightBlue.
+  ///
+  /// In en, this message translates to:
+  /// **'Light blue'**
+  String get ppBgLightBlue;
+
+  /// No description provided for @ppBgBlue.
+  ///
+  /// In en, this message translates to:
+  /// **'Blue'**
+  String get ppBgBlue;
+
+  /// No description provided for @ppBgRed.
+  ///
+  /// In en, this message translates to:
+  /// **'Red'**
+  String get ppBgRed;
+
+  /// No description provided for @ppBgHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Most passports and visas need a plain white or light background.'**
+  String get ppBgHint;
+
+  /// No description provided for @ppBgFinding.
+  ///
+  /// In en, this message translates to:
+  /// **'Finding the person in your photo…'**
+  String get ppBgFinding;
+
+  /// No description provided for @ppBgDownloading.
+  ///
+  /// In en, this message translates to:
+  /// **'Getting the background tool ready. This happens only once and needs internet…'**
+  String get ppBgDownloading;
+
+  /// No description provided for @ppBgNotReady.
+  ///
+  /// In en, this message translates to:
+  /// **'The background tool isn\'t ready yet. Check your internet connection and try again in a minute.'**
+  String get ppBgNotReady;
+
+  /// No description provided for @ppBgNoPerson.
+  ///
+  /// In en, this message translates to:
+  /// **'No person was found in this photo, so the background can\'t be changed.'**
+  String get ppBgNoPerson;
+
+  /// No description provided for @ppBgFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The background couldn\'t be changed. You can keep the original.'**
+  String get ppBgFailed;
+
+  /// No description provided for @ppYourPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Your photo'**
+  String get ppYourPhoto;
+
+  /// No description provided for @ppHoldToCompare.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold to see the original'**
+  String get ppHoldToCompare;
+
+  /// No description provided for @ppBrightness.
+  ///
+  /// In en, this message translates to:
+  /// **'Brightness'**
+  String get ppBrightness;
+
+  /// No description provided for @ppContrast.
+  ///
+  /// In en, this message translates to:
+  /// **'Contrast'**
+  String get ppContrast;
+
+  /// No description provided for @ppRendering.
+  ///
+  /// In en, this message translates to:
+  /// **'Making your photo…'**
+  String get ppRendering;
+
+  /// No description provided for @ppRenderFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong while making your photo. Please try again.'**
+  String get ppRenderFailed;
+
+  /// No description provided for @ppPixels.
+  ///
+  /// In en, this message translates to:
+  /// **'{width} × {height} px'**
+  String ppPixels(int width, int height);
+
+  /// No description provided for @ppDpi.
+  ///
+  /// In en, this message translates to:
+  /// **'{dpi} DPI'**
+  String ppDpi(int dpi);
+
+  /// No description provided for @ppSavePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Save photo'**
+  String get ppSavePhoto;
+
+  /// No description provided for @ppMakeSmaller.
+  ///
+  /// In en, this message translates to:
+  /// **'Make smaller'**
+  String get ppMakeSmaller;
+
+  /// No description provided for @ppMakeSmallerHint.
+  ///
+  /// In en, this message translates to:
+  /// **'For websites that need a small file, for example under 50 KB.'**
+  String get ppMakeSmallerHint;
+
+  /// No description provided for @ppPrintSheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Print sheet'**
+  String get ppPrintSheet;
+
+  /// No description provided for @ppPrintSheetBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Print many copies on one sheet at any photo shop.'**
+  String get ppPrintSheetBody;
+
+  /// No description provided for @ppPaper4x6.
+  ///
+  /// In en, this message translates to:
+  /// **'4×6 in (10×15 cm)'**
+  String get ppPaper4x6;
+
+  /// No description provided for @ppPaperA4.
+  ///
+  /// In en, this message translates to:
+  /// **'A4'**
+  String get ppPaperA4;
+
+  /// No description provided for @ppCopiesFit.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{No photos fit on this paper} =1{1 photo fits} other{{count} photos fit}}'**
+  String ppCopiesFit(int count);
+
+  /// No description provided for @ppCopies.
+  ///
+  /// In en, this message translates to:
+  /// **'Copies'**
+  String get ppCopies;
+
+  /// No description provided for @ppFewerCopies.
+  ///
+  /// In en, this message translates to:
+  /// **'Fewer copies'**
+  String get ppFewerCopies;
+
+  /// No description provided for @ppMoreCopies.
+  ///
+  /// In en, this message translates to:
+  /// **'More copies'**
+  String get ppMoreCopies;
+
+  /// No description provided for @ppSavePdf.
+  ///
+  /// In en, this message translates to:
+  /// **'Save PDF'**
+  String get ppSavePdf;
+
+  /// No description provided for @ppSaveImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Save image'**
+  String get ppSaveImage;
+
+  /// No description provided for @ppPrintTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Print at actual size (100%). Turn off \"Fit to page\".'**
+  String get ppPrintTip;
+
+  /// No description provided for @ppSharedInstead.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save, so the share menu was opened instead.'**
+  String get ppSharedInstead;
+
+  /// No description provided for @ppNewPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'New photo'**
+  String get ppNewPhoto;
+
+  /// No description provided for @ctsPickTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Make it small enough to upload'**
+  String get ctsPickTitle;
+
+  /// No description provided for @ctsPickBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Shrink a photo, signature or PDF to the exact size a form asks for, like 20 KB, 50 KB or 1 MB. Ready-made sizes for SSC, IBPS, UPSC, PPSC, Teletalk and CPNS.'**
+  String get ctsPickBody;
+
+  /// No description provided for @ctsPickPhotos.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose photos'**
+  String get ctsPickPhotos;
+
+  /// No description provided for @ctsPickPdf.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a PDF or file'**
+  String get ctsPickPdf;
+
+  /// No description provided for @ctsBadgeOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'Works offline'**
+  String get ctsBadgeOffline;
+
+  /// No description provided for @ctsPrivacyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Your files never leave your phone.'**
+  String get ctsPrivacyNote;
+
+  /// No description provided for @ctsOpening.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening…'**
+  String get ctsOpening;
+
+  /// No description provided for @ctsOpeningN.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening photo {current} of {total}…'**
+  String ctsOpeningN(int current, int total);
+
+  /// No description provided for @ctsChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Change'**
+  String get ctsChange;
+
+  /// No description provided for @ctsPdfInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'{size} · {pages, plural, =1{1 page} other{{pages} pages}}'**
+  String ctsPdfInfo(String size, int pages);
+
+  /// No description provided for @ctsPhotosCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 photo} other{{count} photos}}'**
+  String ctsPhotosCount(int count);
+
+  /// No description provided for @ctsPhotosTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Total {size}'**
+  String ctsPhotosTotal(String size);
+
+  /// No description provided for @ctsBatchLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Only the first {count} photos were added.'**
+  String ctsBatchLimit(int count);
+
+  /// No description provided for @ctsSomeSkipped.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 file couldn\'t be opened} other{{count} files couldn\'t be opened}}'**
+  String ctsSomeSkipped(int count);
+
+  /// No description provided for @ctsTargetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Target size'**
+  String get ctsTargetTitle;
+
+  /// No description provided for @ctsTargetHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick the maximum size your form allows.'**
+  String get ctsTargetHint;
+
+  /// No description provided for @ctsCustom.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom'**
+  String get ctsCustom;
+
+  /// No description provided for @ctsCustomLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Size'**
+  String get ctsCustomLabel;
+
+  /// No description provided for @ctsCustomTooSmall.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose at least 2 KB.'**
+  String get ctsCustomTooSmall;
+
+  /// No description provided for @ctsAlreadySmaller.
+  ///
+  /// In en, this message translates to:
+  /// **'Your file is already smaller than this.'**
+  String get ctsAlreadySmaller;
+
+  /// No description provided for @ctsChooseTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a target size'**
+  String get ctsChooseTarget;
+
+  /// No description provided for @ctsCompressTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Compress to {size}'**
+  String ctsCompressTo(String size);
+
+  /// No description provided for @ctsExactTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Exact size in pixels'**
+  String get ctsExactTitle;
+
+  /// No description provided for @ctsExactHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Only if the form asks for it, e.g. 200 × 230'**
+  String get ctsExactHint;
+
+  /// No description provided for @ctsWidth.
+  ///
+  /// In en, this message translates to:
+  /// **'Width (px)'**
+  String get ctsWidth;
+
+  /// No description provided for @ctsHeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Height (px)'**
+  String get ctsHeight;
+
+  /// No description provided for @ctsKeepAspect.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep proportions'**
+  String get ctsKeepAspect;
+
+  /// No description provided for @ctsFitCrop.
+  ///
+  /// In en, this message translates to:
+  /// **'Crop to fill'**
+  String get ctsFitCrop;
+
+  /// No description provided for @ctsFitPad.
+  ///
+  /// In en, this message translates to:
+  /// **'Add white border'**
+  String get ctsFitPad;
+
+  /// No description provided for @ctsPresetPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo'**
+  String get ctsPresetPhoto;
+
+  /// No description provided for @ctsPresetSignature.
+  ///
+  /// In en, this message translates to:
+  /// **'Signature'**
+  String get ctsPresetSignature;
+
+  /// No description provided for @ctsPresetPassport.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport'**
+  String get ctsPresetPassport;
+
+  /// No description provided for @ctsPresetSquare.
+  ///
+  /// In en, this message translates to:
+  /// **'Square'**
+  String get ctsPresetSquare;
+
+  /// No description provided for @ctsPresetThumb.
+  ///
+  /// In en, this message translates to:
+  /// **'Thumb'**
+  String get ctsPresetThumb;
+
+  /// No description provided for @ctsDimsInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a width and height between 16 and 8000.'**
+  String get ctsDimsInvalid;
+
+  /// No description provided for @ctsTransparentNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved as JPG. See-through parts become white.'**
+  String get ctsTransparentNote;
+
+  /// No description provided for @ctsPdfNote.
+  ///
+  /// In en, this message translates to:
+  /// **'We first try to shrink the PDF without changing its text.'**
+  String get ctsPdfNote;
+
+  /// No description provided for @ctsPresetsButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Form presets'**
+  String get ctsPresetsButton;
+
+  /// No description provided for @ctsPresetsHint.
+  ///
+  /// In en, this message translates to:
+  /// **'SSC, IBPS, UPSC, PPSC, Teletalk, CPNS and more'**
+  String get ctsPresetsHint;
+
+  /// No description provided for @ctsPresetsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Form presets'**
+  String get ctsPresetsTitle;
+
+  /// No description provided for @ctsPresetsSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Search exam or form'**
+  String get ctsPresetsSearch;
+
+  /// No description provided for @ctsPresetsNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the latest notice — rules change every exam cycle.'**
+  String get ctsPresetsNotice;
+
+  /// No description provided for @ctsPresetsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No presets match your search.'**
+  String get ctsPresetsEmpty;
+
+  /// No description provided for @ctsClearPreset.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove preset'**
+  String get ctsClearPreset;
+
+  /// No description provided for @ctsCountryPakistan.
+  ///
+  /// In en, this message translates to:
+  /// **'Pakistan'**
+  String get ctsCountryPakistan;
+
+  /// No description provided for @ctsCountryIndia.
+  ///
+  /// In en, this message translates to:
+  /// **'India'**
+  String get ctsCountryIndia;
+
+  /// No description provided for @ctsCountryBangladesh.
+  ///
+  /// In en, this message translates to:
+  /// **'Bangladesh'**
+  String get ctsCountryBangladesh;
+
+  /// No description provided for @ctsCountryIndonesia.
+  ///
+  /// In en, this message translates to:
+  /// **'Indonesia'**
+  String get ctsCountryIndonesia;
+
+  /// No description provided for @ctsCountryGeneral.
+  ///
+  /// In en, this message translates to:
+  /// **'Any form'**
+  String get ctsCountryGeneral;
+
+  /// No description provided for @ctsTypePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo'**
+  String get ctsTypePhoto;
+
+  /// No description provided for @ctsTypeSignature.
+  ///
+  /// In en, this message translates to:
+  /// **'Signature'**
+  String get ctsTypeSignature;
+
+  /// No description provided for @ctsTypeThumb.
+  ///
+  /// In en, this message translates to:
+  /// **'Left thumb impression'**
+  String get ctsTypeThumb;
+
+  /// No description provided for @ctsTypePhotoSelfie.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo and selfie'**
+  String get ctsTypePhotoSelfie;
+
+  /// No description provided for @ctsCleanSignature.
+  ///
+  /// In en, this message translates to:
+  /// **'Clean up signature'**
+  String get ctsCleanSignature;
+
+  /// No description provided for @ctsCleanSignatureHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Makes the paper pure white and the ink darker.'**
+  String get ctsCleanSignatureHint;
+
+  /// No description provided for @ctsWorkingPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Compressing…'**
+  String get ctsWorkingPhoto;
+
+  /// No description provided for @ctsWorkingPhotoN.
+  ///
+  /// In en, this message translates to:
+  /// **'Compressing photo {current} of {total}…'**
+  String ctsWorkingPhotoN(int current, int total);
+
+  /// No description provided for @ctsPdfOptimizing.
+  ///
+  /// In en, this message translates to:
+  /// **'Shrinking without changing the text…'**
+  String get ctsPdfOptimizing;
+
+  /// No description provided for @ctsPdfRendering.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading page {current} of {total}…'**
+  String ctsPdfRendering(int current, int total);
+
+  /// No description provided for @ctsPdfSearching.
+  ///
+  /// In en, this message translates to:
+  /// **'Finding the best quality…'**
+  String get ctsPdfSearching;
+
+  /// No description provided for @ctsPdfBuilding.
+  ///
+  /// In en, this message translates to:
+  /// **'Building page {current} of {total}…'**
+  String ctsPdfBuilding(int current, int total);
+
+  /// No description provided for @ctsRasterTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn pages into images?'**
+  String get ctsRasterTitle;
+
+  /// No description provided for @ctsRasterBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This PDF can only get under {size} if its pages are saved as pictures. They will look the same, but you won\'t be able to select, copy or search the text.'**
+  String ctsRasterBody(String size);
+
+  /// No description provided for @ctsRasterContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get ctsRasterContinue;
+
+  /// No description provided for @ctsUnderBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Under {size}'**
+  String ctsUnderBadge(String size);
+
+  /// No description provided for @ctsWithinRange.
+  ///
+  /// In en, this message translates to:
+  /// **'Within {range}'**
+  String ctsWithinRange(String range);
+
+  /// No description provided for @ctsAlreadyUnder.
+  ///
+  /// In en, this message translates to:
+  /// **'Already under {size}'**
+  String ctsAlreadyUnder(String size);
+
+  /// No description provided for @ctsAlreadyUnderBody.
+  ///
+  /// In en, this message translates to:
+  /// **'No change needed. You can upload it as it is.'**
+  String get ctsAlreadyUnderBody;
+
+  /// No description provided for @ctsNotReached.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t reach {size}'**
+  String ctsNotReached(String size);
+
+  /// No description provided for @ctsNotReachedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The smallest we could make is {size}. Try a bigger target or a smaller pixel size.'**
+  String ctsNotReachedBody(String size);
+
+  /// No description provided for @ctsBelowMin.
+  ///
+  /// In en, this message translates to:
+  /// **'Smaller than {size}'**
+  String ctsBelowMin(String size);
+
+  /// No description provided for @ctsBelowMinBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Some forms reject files this small. Try a clearer, more detailed photo.'**
+  String get ctsBelowMinBody;
+
+  /// No description provided for @ctsBatchSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'{ok} of {total} within {size}'**
+  String ctsBatchSummary(int ok, int total, String size);
+
+  /// No description provided for @ctsSmaller.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% smaller'**
+  String ctsSmaller(int percent);
+
+  /// No description provided for @ctsBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'Before'**
+  String get ctsBefore;
+
+  /// No description provided for @ctsAfter.
+  ///
+  /// In en, this message translates to:
+  /// **'After'**
+  String get ctsAfter;
+
+  /// No description provided for @ctsZoomHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Pinch to zoom and check the quality'**
+  String get ctsZoomHint;
+
+  /// No description provided for @ctsPdfPages.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 page} other{{count} pages}}'**
+  String ctsPdfPages(int count);
+
+  /// No description provided for @ctsTextKept.
+  ///
+  /// In en, this message translates to:
+  /// **'Text is still selectable'**
+  String get ctsTextKept;
+
+  /// No description provided for @ctsTextImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Pages are now images (text can\'t be selected)'**
+  String get ctsTextImages;
+
+  /// No description provided for @ctsSavePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Save to gallery'**
+  String get ctsSavePhoto;
+
+  /// No description provided for @ctsSaveAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Save all ({count})'**
+  String ctsSaveAll(int count);
+
+  /// No description provided for @ctsSavePdf.
+  ///
+  /// In en, this message translates to:
+  /// **'Save to Downloads'**
+  String get ctsSavePdf;
+
+  /// No description provided for @ctsShareAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Share all'**
+  String get ctsShareAll;
+
+  /// No description provided for @ctsSavedCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Saved 1 photo to the gallery} other{Saved {count} photos to the gallery}}'**
+  String ctsSavedCount(int count);
+
+  /// No description provided for @ctsChangeTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'Change size'**
+  String get ctsChangeTarget;
+
+  /// No description provided for @ctsNewFile.
+  ///
+  /// In en, this message translates to:
+  /// **'New file'**
+  String get ctsNewFile;
+
+  /// No description provided for @ctsPhotoN.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo {number}'**
+  String ctsPhotoN(int number);
+
+  /// No description provided for @ctsErrorOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'This file couldn\'t be opened. It may be damaged, or it isn\'t a photo (JPG, PNG, HEIC, WebP) or PDF.'**
+  String get ctsErrorOpen;
+
+  /// No description provided for @ctsErrorLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'This PDF is protected with a password. Unlock it first, then try again.'**
+  String get ctsErrorLocked;
+
+  /// No description provided for @ctsErrorEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'This PDF has no pages.'**
+  String get ctsErrorEmpty;
+
+  /// No description provided for @ctsErrorFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong while compressing. Please try again.'**
+  String get ctsErrorFailed;
+
+  /// No description provided for @ctsChooseAnother.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose another file'**
+  String get ctsChooseAnother;
+
+  /// Intro text on the first-run setup screen
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your country and network. Codes open in your phone\'s dialer with one tap.'**
+  String get simCodesSetupIntro;
+
+  /// Setup section title
+  ///
+  /// In en, this message translates to:
+  /// **'Your country'**
+  String get simCodesCountry;
+
+  /// Setup section title: the mobile operator
+  ///
+  /// In en, this message translates to:
+  /// **'Your network'**
+  String get simCodesNetwork;
+
+  /// Setup hint under the network list
+  ///
+  /// In en, this message translates to:
+  /// **'Pick one, or two if you use dual SIM.'**
+  String get simCodesNetworkHint;
+
+  /// Shown next to a picked network: SIM 1 or SIM 2
+  ///
+  /// In en, this message translates to:
+  /// **'SIM {n}'**
+  String simCodesSimSlot(int n);
+
+  /// Button / tooltip that reopens the country and network setup
+  ///
+  /// In en, this message translates to:
+  /// **'Change network'**
+  String get simCodesChangeNetwork;
+
+  /// Card title when the user picked no network
+  ///
+  /// In en, this message translates to:
+  /// **'No network selected'**
+  String get simCodesNoNetwork;
+
+  /// Country name
+  ///
+  /// In en, this message translates to:
+  /// **'Pakistan'**
+  String get simCodesCountryPK;
+
+  /// Country name
+  ///
+  /// In en, this message translates to:
+  /// **'India'**
+  String get simCodesCountryIN;
+
+  /// Country name
+  ///
+  /// In en, this message translates to:
+  /// **'Bangladesh'**
+  String get simCodesCountryBD;
+
+  /// Country name
+  ///
+  /// In en, this message translates to:
+  /// **'Indonesia'**
+  String get simCodesCountryID;
+
+  /// Card title: prepaid credit balance
+  ///
+  /// In en, this message translates to:
+  /// **'Balance'**
+  String get simCodesBalance;
+
+  /// Card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Check your remaining credit'**
+  String get simCodesBalanceDesc;
+
+  /// Card title: mobile data balance
+  ///
+  /// In en, this message translates to:
+  /// **'Internet'**
+  String get simCodesData;
+
+  /// Card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Check your remaining data'**
+  String get simCodesDataDesc;
+
+  /// Card title: find your own phone number
+  ///
+  /// In en, this message translates to:
+  /// **'My number'**
+  String get simCodesMyNumber;
+
+  /// Card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Show your own phone number'**
+  String get simCodesMyNumberDesc;
+
+  /// Card title: active bundles and paid subscriptions (VAS)
+  ///
+  /// In en, this message translates to:
+  /// **'Packages'**
+  String get simCodesPackages;
+
+  /// Card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'See active packages and subscriptions, and stop the ones you don\'t want'**
+  String get simCodesPackagesDesc;
+
+  /// Card title: operator helpline
+  ///
+  /// In en, this message translates to:
+  /// **'Customer care'**
+  String get simCodesCare;
+
+  /// Card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Call your network\'s helpline'**
+  String get simCodesCareDesc;
+
+  /// Card title: emergency credit / loan from the operator
+  ///
+  /// In en, this message translates to:
+  /// **'Advance credit'**
+  String get simCodesAdvance;
+
+  /// Card subtitle; warns about the fee
+  ///
+  /// In en, this message translates to:
+  /// **'Borrow credit when you run out. A service fee is usually charged.'**
+  String get simCodesAdvanceDesc;
+
+  /// Card title: Do Not Disturb registry
+  ///
+  /// In en, this message translates to:
+  /// **'Block promo calls'**
+  String get simCodesDnd;
+
+  /// Card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Do Not Disturb: stop marketing calls and SMS'**
+  String get simCodesDndDesc;
+
+  /// Button: opens the phone dialer with the code filled in (does not call)
+  ///
+  /// In en, this message translates to:
+  /// **'Dial'**
+  String get simCodesDial;
+
+  /// Button: opens the messages app with the text filled in (does not send)
+  ///
+  /// In en, this message translates to:
+  /// **'SMS'**
+  String get simCodesText;
+
+  /// Tooltip / menu item
+  ///
+  /// In en, this message translates to:
+  /// **'Copy code'**
+  String get simCodesCopyCode;
+
+  /// Small note: this code shows the network's menu, pick the option there
+  ///
+  /// In en, this message translates to:
+  /// **'Opens a menu'**
+  String get simCodesOpensMenu;
+
+  /// Instruction under an SMS code
+  ///
+  /// In en, this message translates to:
+  /// **'Send “{text}” to {number}'**
+  String simCodesSmsTo(String text, String number);
+
+  /// Instruction under an SMS code with no text
+  ///
+  /// In en, this message translates to:
+  /// **'Send an empty SMS to {number}'**
+  String simCodesSmsEmpty(String number);
+
+  /// Search field hint
+  ///
+  /// In en, this message translates to:
+  /// **'Search all networks and codes'**
+  String get simCodesSearchHint;
+
+  /// Search found nothing
+  ///
+  /// In en, this message translates to:
+  /// **'No codes found'**
+  String get simCodesNoResults;
+
+  /// Section title: codes the user saved
+  ///
+  /// In en, this message translates to:
+  /// **'My codes'**
+  String get simCodesMyCodes;
+
+  /// Shown when the user has no saved codes
+  ///
+  /// In en, this message translates to:
+  /// **'Save codes you use often, like a bundle you buy every month.'**
+  String get simCodesMyCodesHint;
+
+  /// Button and dialog title
+  ///
+  /// In en, this message translates to:
+  /// **'Add my own code'**
+  String get simCodesAddCode;
+
+  /// Input label: name of a saved code
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get simCodesName;
+
+  /// Validation error
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a name'**
+  String get simCodesNameEmpty;
+
+  /// Input label: the USSD code
+  ///
+  /// In en, this message translates to:
+  /// **'Code'**
+  String get simCodesCode;
+
+  /// Validation error. Keep * and # as they are.
+  ///
+  /// In en, this message translates to:
+  /// **'Use digits, * and # only'**
+  String get simCodesCodeInvalid;
+
+  /// Snackbar after deleting a saved code
+  ///
+  /// In en, this message translates to:
+  /// **'Code deleted'**
+  String get simCodesDeleted;
+
+  /// Small print under the codes
+  ///
+  /// In en, this message translates to:
+  /// **'Codes are set by your network and can change. Last checked: December 2026.'**
+  String get simCodesNote;
+
+  /// Small print
+  ///
+  /// In en, this message translates to:
+  /// **'Your phone\'s dialer opens with the code filled in. Nothing is sent from this app.'**
+  String get simCodesPrivacy;
+
+  /// Snackbar when the dialer or SMS app could not be opened
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open the phone app'**
+  String get simCodesOpenFailed;
+
+  /// No description provided for @magnifierAllowTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow the camera'**
+  String get magnifierAllowTitle;
+
+  /// No description provided for @magnifierAllowBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The magnifier shows the camera picture enlarged so you can read small print, like medicine labels and bills. Nothing is recorded or saved.'**
+  String get magnifierAllowBody;
+
+  /// No description provided for @magnifierAllowButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow camera'**
+  String get magnifierAllowButton;
+
+  /// No description provided for @magnifierDeniedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access is turned off for this app. Open Settings, tap Permissions and allow the camera.'**
+  String get magnifierDeniedBody;
+
+  /// No description provided for @magnifierCameraError.
+  ///
+  /// In en, this message translates to:
+  /// **'The camera couldn’t start. Close other apps that use the camera and try again.'**
+  String get magnifierCameraError;
+
+  /// No description provided for @magnifierZoomIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom in'**
+  String get magnifierZoomIn;
+
+  /// No description provided for @magnifierZoomOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom out'**
+  String get magnifierZoomOut;
+
+  /// No description provided for @magnifierZoomLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom {percent}%'**
+  String magnifierZoomLevel(int percent);
+
+  /// No description provided for @magnifierPictureZoom.
+  ///
+  /// In en, this message translates to:
+  /// **'Enlarged {factor}×'**
+  String magnifierPictureZoom(String factor);
+
+  /// No description provided for @magnifierLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get magnifierLight;
+
+  /// No description provided for @magnifierNoLight.
+  ///
+  /// In en, this message translates to:
+  /// **'This camera has no light'**
+  String get magnifierNoLight;
+
+  /// No description provided for @magnifierFreeze.
+  ///
+  /// In en, this message translates to:
+  /// **'Freeze'**
+  String get magnifierFreeze;
+
+  /// No description provided for @magnifierUnfreeze.
+  ///
+  /// In en, this message translates to:
+  /// **'Live'**
+  String get magnifierUnfreeze;
+
+  /// No description provided for @magnifierColors.
+  ///
+  /// In en, this message translates to:
+  /// **'Colors'**
+  String get magnifierColors;
+
+  /// No description provided for @magnifierFrozenHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Picture frozen. Pinch to enlarge, drag to move.'**
+  String get magnifierFrozenHint;
+
+  /// No description provided for @magnifierLiveHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Pinch or use the slider to zoom. Tap to focus.'**
+  String get magnifierLiveHint;
+
+  /// No description provided for @magnifierFilterNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Normal'**
+  String get magnifierFilterNormal;
+
+  /// No description provided for @magnifierFilterHighContrast.
+  ///
+  /// In en, this message translates to:
+  /// **'High contrast'**
+  String get magnifierFilterHighContrast;
+
+  /// No description provided for @magnifierFilterInverted.
+  ///
+  /// In en, this message translates to:
+  /// **'Inverted'**
+  String get magnifierFilterInverted;
+
+  /// No description provided for @magnifierFilterYellow.
+  ///
+  /// In en, this message translates to:
+  /// **'Black on yellow'**
+  String get magnifierFilterYellow;
+
+  /// No description provided for @soundMeterAllowTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow the microphone'**
+  String get soundMeterAllowTitle;
+
+  /// No description provided for @soundMeterAllowBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound Meter listens through the microphone to measure how loud it is around you. Nothing is recorded or saved, and nothing leaves your phone.'**
+  String get soundMeterAllowBody;
+
+  /// No description provided for @soundMeterAllowButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow microphone'**
+  String get soundMeterAllowButton;
+
+  /// No description provided for @soundMeterDeniedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Microphone access is turned off for this app. Open Settings, tap Permissions and allow the microphone.'**
+  String get soundMeterDeniedBody;
+
+  /// No description provided for @soundMeterMicBusy.
+  ///
+  /// In en, this message translates to:
+  /// **'Another app (for example a call) is using the microphone. Close it and try again.'**
+  String get soundMeterMicBusy;
+
+  /// No description provided for @soundMeterMicUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'The microphone couldn’t start on this phone.'**
+  String get soundMeterMicUnavailable;
+
+  /// No description provided for @soundMeterMicSilent.
+  ///
+  /// In en, this message translates to:
+  /// **'No sound is reaching the meter. Another app may be using the microphone.'**
+  String get soundMeterMicSilent;
+
+  /// No description provided for @soundMeterListening.
+  ///
+  /// In en, this message translates to:
+  /// **'Listening'**
+  String get soundMeterListening;
+
+  /// No description provided for @soundMeterPaused.
+  ///
+  /// In en, this message translates to:
+  /// **'Paused'**
+  String get soundMeterPaused;
+
+  /// No description provided for @soundMeterUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'dB'**
+  String get soundMeterUnit;
+
+  /// No description provided for @soundMeterDbValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} dB'**
+  String soundMeterDbValue(int value);
+
+  /// No description provided for @soundMeterLevelLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound level {level} decibels, {band}'**
+  String soundMeterLevelLabel(int level, String band);
+
+  /// No description provided for @soundMeterBandFaint.
+  ///
+  /// In en, this message translates to:
+  /// **'Very quiet'**
+  String get soundMeterBandFaint;
+
+  /// No description provided for @soundMeterBandQuiet.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet'**
+  String get soundMeterBandQuiet;
+
+  /// No description provided for @soundMeterBandModerate.
+  ///
+  /// In en, this message translates to:
+  /// **'Moderate'**
+  String get soundMeterBandModerate;
+
+  /// No description provided for @soundMeterBandLoud.
+  ///
+  /// In en, this message translates to:
+  /// **'Loud'**
+  String get soundMeterBandLoud;
+
+  /// No description provided for @soundMeterBandVeryLoud.
+  ///
+  /// In en, this message translates to:
+  /// **'Very loud'**
+  String get soundMeterBandVeryLoud;
+
+  /// No description provided for @soundMeterBandHarmful.
+  ///
+  /// In en, this message translates to:
+  /// **'Harmful to hearing'**
+  String get soundMeterBandHarmful;
+
+  /// No description provided for @soundMeterMin.
+  ///
+  /// In en, this message translates to:
+  /// **'Min'**
+  String get soundMeterMin;
+
+  /// No description provided for @soundMeterAvg.
+  ///
+  /// In en, this message translates to:
+  /// **'Average'**
+  String get soundMeterAvg;
+
+  /// No description provided for @soundMeterMax.
+  ///
+  /// In en, this message translates to:
+  /// **'Max'**
+  String get soundMeterMax;
+
+  /// No description provided for @soundMeterPause.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get soundMeterPause;
+
+  /// No description provided for @soundMeterResume.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume'**
+  String get soundMeterResume;
+
+  /// No description provided for @soundMeterGraphTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 30 seconds'**
+  String get soundMeterGraphTitle;
+
+  /// No description provided for @soundMeterScaleTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare with everyday sounds'**
+  String get soundMeterScaleTitle;
+
+  /// No description provided for @soundMeterRefWhisper.
+  ///
+  /// In en, this message translates to:
+  /// **'Whisper'**
+  String get soundMeterRefWhisper;
+
+  /// No description provided for @soundMeterRefConversation.
+  ///
+  /// In en, this message translates to:
+  /// **'Conversation'**
+  String get soundMeterRefConversation;
+
+  /// No description provided for @soundMeterRefTraffic.
+  ///
+  /// In en, this message translates to:
+  /// **'Busy traffic'**
+  String get soundMeterRefTraffic;
+
+  /// No description provided for @soundMeterRefConcert.
+  ///
+  /// In en, this message translates to:
+  /// **'Rock concert'**
+  String get soundMeterRefConcert;
+
+  /// No description provided for @soundMeterAboutDb.
+  ///
+  /// In en, this message translates to:
+  /// **'~{db} dB'**
+  String soundMeterAboutDb(int db);
+
+  /// No description provided for @soundMeterYouAreHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Closest to now'**
+  String get soundMeterYouAreHere;
+
+  /// No description provided for @soundMeterHearingTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Hours of sound above 85 dB can damage hearing.'**
+  String get soundMeterHearingTip;
+
+  /// No description provided for @soundMeterCalibrate.
+  ///
+  /// In en, this message translates to:
+  /// **'Calibrate'**
+  String get soundMeterCalibrate;
+
+  /// No description provided for @soundMeterCalibrateTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Calibrate the meter'**
+  String get soundMeterCalibrateTitle;
+
+  /// No description provided for @soundMeterCalibrateBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Have a real sound level meter? Put it next to the phone and move the slider until both show the same number.'**
+  String get soundMeterCalibrateBody;
+
+  /// No description provided for @soundMeterCalibrateOffset.
+  ///
+  /// In en, this message translates to:
+  /// **'Adjustment: {offset} dB'**
+  String soundMeterCalibrateOffset(String offset);
+
+  /// No description provided for @soundMeterCalibrateDefault.
+  ///
+  /// In en, this message translates to:
+  /// **'Use default'**
+  String get soundMeterCalibrateDefault;
+
+  /// No description provided for @soundMeterDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone microphones are not calibrated lab meters. Readings are estimates and can differ by several dB between phones.'**
+  String get soundMeterDisclaimer;
 }
 
 class _AppLocalizationsDelegate

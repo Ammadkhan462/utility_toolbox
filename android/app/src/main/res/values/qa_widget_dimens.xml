@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Quick actions widget corner radius; Android 12+ uses the system value (values-v31). -->
+    <dimen name="qa_widget_radius">24dp</dimen>
+</resources>

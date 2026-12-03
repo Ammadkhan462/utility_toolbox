@@ -17,4 +17,15 @@
 
     <!-- Quick Settings tile. -->
     <string name="tile_scan_qr">QR scannen</string>
+
+    <!-- Quick actions widget, Flashlight + Scan tiles, PDF Reader shortcut (1.3.0). -->
+    <string name="qa_widget_label">Schnellzugriff</string>
+    <string name="qa_widget_description">Dokumente und QR-Codes scannen, übersetzen oder die Taschenlampe einschalten – mit einem Tipp.</string>
+    <string name="qa_flashlight">Taschenlampe</string>
+    <string name="qa_state_on">An</string>
+    <string name="qa_state_off">Aus</string>
+    <string name="qa_torch_unavailable">Der Blitz ist belegt. Taschenlampe wird geöffnet…</string>
+    <string name="tile_scan_doc">Dok. scannen</string>
+    <string name="shortcut_pdf_reader_short">PDF-Reader</string>
+    <string name="shortcut_pdf_reader_long">PDF öffnen</string>
 </resources>

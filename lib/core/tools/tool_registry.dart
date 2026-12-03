@@ -563,6 +563,17 @@ class ToolRegistry {
       description: (l) => l.toolIpPingDesc,
       keywords: (l) => l.toolIpPingKeywords,
     ),
+    ToolDefinition(
+      id: 'sim_codes',
+      route: AppRoutes.simCodes,
+      icon: Icons.sim_card_rounded,
+      category: ToolCategory.network,
+      colors: _green,
+      title: (l) => l.toolSimCodesTitle,
+      description: (l) => l.toolSimCodesDesc,
+      keywords: (l) => l.toolSimCodesKeywords,
+      isNew: true,
+    ),
 
     // ── Device & location ─────────────────────────────────────────────────
     ToolDefinition(
@@ -594,6 +605,28 @@ class ToolRegistry {
       title: (l) => l.toolFlashlightTitle,
       description: (l) => l.toolFlashlightDesc,
       keywords: (l) => l.toolFlashlightKeywords,
+    ),
+    ToolDefinition(
+      id: 'magnifier',
+      route: AppRoutes.magnifier,
+      icon: Icons.zoom_in_rounded,
+      category: ToolCategory.device,
+      colors: _amber,
+      title: (l) => l.toolMagnifierTitle,
+      description: (l) => l.toolMagnifierDesc,
+      keywords: (l) => l.toolMagnifierKeywords,
+      isNew: true,
+    ),
+    ToolDefinition(
+      id: 'sound_meter',
+      route: AppRoutes.soundMeter,
+      icon: Icons.graphic_eq_rounded,
+      category: ToolCategory.device,
+      colors: _red,
+      title: (l) => l.toolSoundMeterTitle,
+      description: (l) => l.toolSoundMeterDesc,
+      keywords: (l) => l.toolSoundMeterKeywords,
+      isNew: true,
     ),
     ToolDefinition(
       id: 'bubble_level',

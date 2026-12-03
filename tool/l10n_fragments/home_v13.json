@@ -1,0 +1,131 @@
+{
+  "en": {
+    "homeRecentFiles": "Recent files",
+    "homeRecentFilesSeeAll": "See all",
+    "homeTimeJustNow": "Just now",
+    "homeTimeMinutesAgo": "{count} min ago",
+    "@homeTimeMinutesAgo": {
+      "placeholders": {
+        "count": {
+          "type": "int"
+        }
+      }
+    },
+    "homeTimeHoursAgo": "{count} h ago",
+    "@homeTimeHoursAgo": {
+      "placeholders": {
+        "count": {
+          "type": "int"
+        }
+      }
+    },
+    "homeTimeYesterday": "Yesterday",
+    "homeTimeDaysAgo": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+    "@homeTimeDaysAgo": {
+      "placeholders": {
+        "count": {
+          "type": "int"
+        }
+      }
+    }
+  },
+  "ar": {
+    "homeRecentFiles": "الملفات الأخيرة",
+    "homeRecentFilesSeeAll": "عرض الكل",
+    "homeTimeJustNow": "الآن",
+    "homeTimeMinutesAgo": "منذ {count} د",
+    "homeTimeHoursAgo": "منذ {count} س",
+    "homeTimeYesterday": "أمس",
+    "homeTimeDaysAgo": "{count, plural, =1{منذ يوم} =2{منذ يومين} other{منذ {count} أيام}}"
+  },
+  "bn": {
+    "homeRecentFiles": "সাম্প্রতিক ফাইল",
+    "homeRecentFilesSeeAll": "সব দেখুন",
+    "homeTimeJustNow": "এইমাত্র",
+    "homeTimeMinutesAgo": "{count} মিনিট আগে",
+    "homeTimeHoursAgo": "{count} ঘণ্টা আগে",
+    "homeTimeYesterday": "গতকাল",
+    "homeTimeDaysAgo": "{count} দিন আগে"
+  },
+  "de": {
+    "homeRecentFiles": "Letzte Dateien",
+    "homeRecentFilesSeeAll": "Alle ansehen",
+    "homeTimeJustNow": "Gerade eben",
+    "homeTimeMinutesAgo": "vor {count} Min.",
+    "homeTimeHoursAgo": "vor {count} Std.",
+    "homeTimeYesterday": "Gestern",
+    "homeTimeDaysAgo": "{count, plural, =1{vor 1 Tag} other{vor {count} Tagen}}"
+  },
+  "es": {
+    "homeRecentFiles": "Archivos recientes",
+    "homeRecentFilesSeeAll": "Ver todo",
+    "homeTimeJustNow": "Ahora mismo",
+    "homeTimeMinutesAgo": "hace {count} min",
+    "homeTimeHoursAgo": "hace {count} h",
+    "homeTimeYesterday": "Ayer",
+    "homeTimeDaysAgo": "{count, plural, =1{hace 1 día} other{hace {count} días}}"
+  },
+  "fr": {
+    "homeRecentFiles": "Fichiers récents",
+    "homeRecentFilesSeeAll": "Tout voir",
+    "homeTimeJustNow": "À l’instant",
+    "homeTimeMinutesAgo": "il y a {count} min",
+    "homeTimeHoursAgo": "il y a {count} h",
+    "homeTimeYesterday": "Hier",
+    "homeTimeDaysAgo": "{count, plural, =1{il y a 1 jour} other{il y a {count} jours}}"
+  },
+  "hi": {
+    "homeRecentFiles": "हाल की फ़ाइलें",
+    "homeRecentFilesSeeAll": "सभी देखें",
+    "homeTimeJustNow": "अभी-अभी",
+    "homeTimeMinutesAgo": "{count} मिनट पहले",
+    "homeTimeHoursAgo": "{count} घंटे पहले",
+    "homeTimeYesterday": "कल",
+    "homeTimeDaysAgo": "{count} दिन पहले"
+  },
+  "id": {
+    "homeRecentFiles": "File terbaru",
+    "homeRecentFilesSeeAll": "Lihat semua",
+    "homeTimeJustNow": "Baru saja",
+    "homeTimeMinutesAgo": "{count} mnt lalu",
+    "homeTimeHoursAgo": "{count} jam lalu",
+    "homeTimeYesterday": "Kemarin",
+    "homeTimeDaysAgo": "{count} hari lalu"
+  },
+  "pt": {
+    "homeRecentFiles": "Arquivos recentes",
+    "homeRecentFilesSeeAll": "Ver tudo",
+    "homeTimeJustNow": "Agora mesmo",
+    "homeTimeMinutesAgo": "há {count} min",
+    "homeTimeHoursAgo": "há {count} h",
+    "homeTimeYesterday": "Ontem",
+    "homeTimeDaysAgo": "{count, plural, =1{há 1 dia} other{há {count} dias}}"
+  },
+  "ru": {
+    "homeRecentFiles": "Недавние файлы",
+    "homeRecentFilesSeeAll": "Все файлы",
+    "homeTimeJustNow": "Только что",
+    "homeTimeMinutesAgo": "{count} мин назад",
+    "homeTimeHoursAgo": "{count} ч назад",
+    "homeTimeYesterday": "Вчера",
+    "homeTimeDaysAgo": "{count, plural, =1{1 день назад} few{{count} дня назад} many{{count} дней назад} other{{count} дня назад}}"
+  },
+  "tr": {
+    "homeRecentFiles": "Son dosyalar",
+    "homeRecentFilesSeeAll": "Tümünü gör",
+    "homeTimeJustNow": "Az önce",
+    "homeTimeMinutesAgo": "{count} dk önce",
+    "homeTimeHoursAgo": "{count} sa önce",
+    "homeTimeYesterday": "Dün",
+    "homeTimeDaysAgo": "{count} gün önce"
+  },
+  "ur": {
+    "homeRecentFiles": "حالیہ فائلیں",
+    "homeRecentFilesSeeAll": "سب دیکھیں",
+    "homeTimeJustNow": "ابھی ابھی",
+    "homeTimeMinutesAgo": "{count} منٹ پہلے",
+    "homeTimeHoursAgo": "{count} گھنٹے پہلے",
+    "homeTimeYesterday": "کل",
+    "homeTimeDaysAgo": "{count} دن پہلے"
+  }
+}

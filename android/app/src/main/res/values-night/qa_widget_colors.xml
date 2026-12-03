@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Quick actions widget (dark). -->
+<resources>
+    <color name="qa_widget_surface_start">#FF22243A</color>
+    <color name="qa_widget_surface_end">#FF17182A</color>
+    <color name="qa_widget_stroke">#24FFFFFF</color>
+    <color name="qa_widget_text">#FFEDEBFF</color>
+    <color name="qa_widget_text_secondary">#FFA9A7C8</color>
+    <color name="qa_chip_start">#FF7C6BFF</color>
+    <color name="qa_chip_end">#FF4A3DE0</color>
+    <color name="qa_chip_on_start">#FFFFD54F</color>
+    <color name="qa_chip_on_end">#FFFFA726</color>
+</resources>

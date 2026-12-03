@@ -4328,55 +4328,1840 @@ class AppLocalizationsEs extends AppLocalizations {
   String get wordPdfReady => 'PDF listo';
 
   @override
-  String get toolCameraTranslateTitle => 'Camera Translate';
+  String get toolCameraTranslateTitle => 'Traductor de cámara';
 
   @override
   String get toolCameraTranslateDesc =>
-      'Translate text in a photo, right on the picture';
+      'Traduce carteles, menús y etiquetas directamente en la foto';
 
   @override
   String get toolCameraTranslateKeywords =>
-      'camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate';
+      'traductor de cámara, traducir foto, traductor de imágenes, traducir imagen, traducir cartel, traducir menú, traducir OCR, escanear y traducir';
 
   @override
-  String get toolCompressToSizeTitle => 'Compress to Exact Size';
+  String get toolCompressToSizeTitle => 'Comprimir a tamaño exacto';
 
   @override
   String get toolCompressToSizeDesc =>
-      'Get a photo or PDF under 20, 50 or 100 KB';
+      'Deja una foto, firma o PDF por debajo de 20, 50 o 100 KB para cualquier formulario';
 
   @override
   String get toolCompressToSizeKeywords =>
-      'compress to kb, resize kb, reduce size, 20kb, 50kb, 100kb, 200kb, photo size, pdf size, form upload';
+      'comprimir a kb, reducir tamaño, reducir foto, 20kb, 50kb, 100kb, tamaño de foto, firma, reducir pdf, subir formulario, foto examen, compress to kb';
 
   @override
-  String get toolIdCardScanTitle => 'ID Card Scanner';
+  String get toolIdCardScanTitle => 'Escáner de identificación';
 
   @override
-  String get toolIdCardScanDesc => 'Both sides of a card on one page';
+  String get toolIdCardScanDesc =>
+      'Ambas caras de tu identificación en una página';
 
   @override
   String get toolIdCardScanKeywords =>
-      'id card scanner, cnic scan, aadhaar scan, both sides, card copy, license scan, front and back';
+      'escáner de identificación, dni, cédula, carnet, ambas caras, anverso y reverso, copia de dni, fotocopia, licencia de conducir, carnet de estudiante, id card scanner, cnic, aadhaar';
 
   @override
-  String get toolPassportPhotoTitle => 'Passport & ID Photo';
+  String get toolPassportPhotoTitle => 'Foto de pasaporte y carnet';
 
   @override
-  String get toolPassportPhotoDesc =>
-      'Exact-size photos with a white background';
+  String get toolPassportPhotoDesc => 'Fotos de tamaño exacto con fondo blanco';
 
   @override
   String get toolPassportPhotoKeywords =>
-      'passport photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet';
+      'foto de pasaporte, foto carnet, foto dni, foto de visa, foto tamaño pasaporte, fondo blanco, passport photo, id photo, visa photo, 2x2, 35x45, print sheet';
 
   @override
-  String get toolPdfReaderTitle => 'PDF Reader';
+  String get toolPdfReaderTitle => 'Lector de PDF';
 
   @override
-  String get toolPdfReaderDesc => 'Open, read and search any PDF';
+  String get toolPdfReaderDesc => 'Abre, lee y busca en cualquier PDF';
 
   @override
   String get toolPdfReaderKeywords =>
-      'pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook';
+      'lector pdf, visor pdf, abrir pdf, leer pdf, visor de documentos, libro electrónico, visor de fotos, pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook, pdf opener, photo viewer';
+
+  @override
+  String get homeRecentFiles => 'Archivos recientes';
+
+  @override
+  String get homeRecentFilesSeeAll => 'Ver todo';
+
+  @override
+  String get homeTimeJustNow => 'Ahora mismo';
+
+  @override
+  String homeTimeMinutesAgo(int count) {
+    return 'hace $count min';
+  }
+
+  @override
+  String homeTimeHoursAgo(int count) {
+    return 'hace $count h';
+  }
+
+  @override
+  String get homeTimeYesterday => 'Ayer';
+
+  @override
+  String homeTimeDaysAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'hace $count días',
+      one: 'hace 1 día',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get toolMagnifierTitle => 'Lupa';
+
+  @override
+  String get toolMagnifierDesc =>
+      'Amplía la letra pequeña, con luz y congelar imagen';
+
+  @override
+  String get toolMagnifierKeywords =>
+      'lupa, ampliar, zoom, letra pequeña, leer, prospecto, medicamento, linterna, baja visión, magnifier';
+
+  @override
+  String get toolSimCodesTitle => 'Saldo y códigos SIM';
+
+  @override
+  String get toolSimCodesDesc =>
+      'Códigos con un toque para saldo, datos y tu número';
+
+  @override
+  String get toolSimCodesKeywords =>
+      'consultar saldo, ussd, códigos sim, mi número, saldo de datos, atención al cliente, préstamo de saldo, balance check, sim codes, check number, data balance, jazz, zong, telenor, ufone, jio, airtel, vi, bsnl, grameenphone, robi, banglalink, teletalk, telkomsel, indosat, xl, axis, tri, smartfren';
+
+  @override
+  String get toolSoundMeterTitle => 'Sonómetro';
+
+  @override
+  String get toolSoundMeterDesc => 'Mide en decibelios cuánto ruido hay';
+
+  @override
+  String get toolSoundMeterKeywords =>
+      'sonómetro, decibelios, db, ruido, volumen, nivel de sonido, medidor de ruido, sound meter';
+
+  @override
+  String get docScanFilePrefix => 'Escaneo';
+
+  @override
+  String get docScanReorderHint =>
+      'Mantén pulsado y arrastra para reordenar. Toca una página para girarla, repetirla o eliminarla.';
+
+  @override
+  String get docScanAddPages => 'Añadir páginas';
+
+  @override
+  String get docScanNewScan => 'Nuevo escaneo';
+
+  @override
+  String get docScanRotateLeft => 'Girar a la izquierda';
+
+  @override
+  String get docScanRotateRight => 'Girar a la derecha';
+
+  @override
+  String get docScanRetake => 'Repetir';
+
+  @override
+  String get docScanDeletePage => 'Eliminar página';
+
+  @override
+  String get docScanPageDeleted => 'Página eliminada';
+
+  @override
+  String get docScanMoveEarlier => 'Mover antes';
+
+  @override
+  String get docScanMoveLater => 'Mover después';
+
+  @override
+  String get docScanOutputTitle => 'Resultado';
+
+  @override
+  String get docScanFormatLabel => 'Guardar como';
+
+  @override
+  String get docScanFormatPdf => 'PDF';
+
+  @override
+  String get docScanFormatJpg => 'Imágenes JPG';
+
+  @override
+  String get docScanPageSizeLabel => 'Tamaño de página';
+
+  @override
+  String get docScanSizeA4 => 'A4';
+
+  @override
+  String get docScanSizeLetter => 'Carta';
+
+  @override
+  String get docScanSizeFit => 'Ajustar a la imagen';
+
+  @override
+  String get docScanQualityLabel => 'Calidad';
+
+  @override
+  String get docScanQualitySmall => 'Archivo pequeño';
+
+  @override
+  String get docScanQualityStandard => 'Estándar';
+
+  @override
+  String get docScanQualityHigh => 'Alta';
+
+  @override
+  String get docScanQualitySmallHint =>
+      'El archivo más pequeño: rápido de enviar por WhatsApp o correo';
+
+  @override
+  String get docScanQualityStandardHint =>
+      'Texto nítido con un tamaño equilibrado';
+
+  @override
+  String get docScanQualityHighHint =>
+      'Máximo detalle para imprimir: archivo más grande';
+
+  @override
+  String get docScanSearchable => 'Texto con búsqueda';
+
+  @override
+  String get docScanSearchableHint =>
+      'Busca y copia palabras en cualquier lector de PDF. Se hace en tu teléfono.';
+
+  @override
+  String get docScanFileName => 'Nombre del archivo';
+
+  @override
+  String get docScanSaveImages => 'Guardar imágenes';
+
+  @override
+  String get docScanNextSteps => 'Más opciones con este escaneo';
+
+  @override
+  String get docScanActionExtract => 'Extraer texto';
+
+  @override
+  String get docScanActionSign => 'Firmar';
+
+  @override
+  String get docScanActionCompress => 'Comprimir a un tamaño';
+
+  @override
+  String docScanBusyPreparing(int done, int total) {
+    return 'Preparando páginas… $done/$total';
+  }
+
+  @override
+  String docScanBusyReading(int done, int total) {
+    return 'Leyendo el texto… $done/$total';
+  }
+
+  @override
+  String get docScanBusyBuilding => 'Creando tu PDF…';
+
+  @override
+  String get docScanBusySaving => 'Guardando…';
+
+  @override
+  String get docScanNoTextLayer =>
+      'Guardado sin texto con búsqueda: la lectura de texto aún no está lista en este teléfono.';
+
+  @override
+  String get docScanDiscardTitle => '¿Descartar este escaneo?';
+
+  @override
+  String get docScanDiscardBody =>
+      'Tus páginas escaneadas aún no se han guardado.';
+
+  @override
+  String get docScanDiscard => 'Descartar';
+
+  @override
+  String get docScanKeepEditing => 'Seguir editando';
+
+  @override
+  String get docScanBadgeEdges => 'Bordes automáticos';
+
+  @override
+  String get docScanBadgeSearchable => 'PDF con búsqueda';
+
+  @override
+  String get docScanBadgeOffline => 'Se queda en tu teléfono';
+
+  @override
+  String get docScanExportFailed =>
+      'No se pudo crear el archivo. Inténtalo de nuevo.';
+
+  @override
+  String docScanPageOf(int number, int total) {
+    return 'Página $number de $total';
+  }
+
+  @override
+  String get idCardIntroTitle => 'Ambas caras en una página';
+
+  @override
+  String get idCardIntro =>
+      'Escanea el anverso y el reverso de cualquier identificación (DNI, cédula, licencia de conducir o carnet de estudiante) y obtén una página limpia lista para imprimir o compartir.';
+
+  @override
+  String get idCardFront => 'Anverso';
+
+  @override
+  String get idCardBack => 'Reverso';
+
+  @override
+  String get idCardScanFront => 'Escanear anverso';
+
+  @override
+  String get idCardScanBack => 'Escanear reverso';
+
+  @override
+  String idCardStepOf(int step) {
+    return 'Paso $step de 2';
+  }
+
+  @override
+  String get idCardTipsTitle => 'Consejos para un buen escaneo';
+
+  @override
+  String get idCardTipFlat =>
+      'Coloca la tarjeta sobre una superficie plana y oscura';
+
+  @override
+  String get idCardTipLight => 'Usa luz intensa y uniforme, y evita reflejos';
+
+  @override
+  String get idCardTipEdges =>
+      'Sostén el teléfono recto sobre la tarjeta: los bordes se recortan solos';
+
+  @override
+  String get idCardRotate => 'Girar';
+
+  @override
+  String get idCardRetake => 'Repetir';
+
+  @override
+  String get idCardRemove => 'Quitar';
+
+  @override
+  String get idCardSwap => 'Intercambiar caras';
+
+  @override
+  String get idCardFromGallery => 'Elegir una foto';
+
+  @override
+  String get idCardBackOptional =>
+      '¿Sin reverso? Puedes guardar solo el anverso.';
+
+  @override
+  String get idCardLayoutTitle => 'Diseño de página';
+
+  @override
+  String get idCardPaper => 'Papel';
+
+  @override
+  String get idCardSize => 'Tamaño de la tarjeta';
+
+  @override
+  String get idCardActual => 'Tamaño real';
+
+  @override
+  String get idCardFitWidth => 'Ajustar al ancho';
+
+  @override
+  String get idCardActualHint =>
+      'Se imprime al tamaño real de la tarjeta (85,6 × 54 mm). Imprime al 100 % de escala.';
+
+  @override
+  String get idCardFitHint =>
+      'Las tarjetas ocupan el ancho de la página: más fáciles de leer.';
+
+  @override
+  String get idCardLabels => 'Mostrar etiquetas Anverso y Reverso';
+
+  @override
+  String get idCardFilePrefix => 'Identificación';
+
+  @override
+  String get idCardSaveJpg => 'Guardar JPG';
+
+  @override
+  String get idCardPrint => 'Imprimir';
+
+  @override
+  String get idCardShareTitle => 'Compartir como';
+
+  @override
+  String get idCardSharePdf => 'Documento PDF';
+
+  @override
+  String get idCardShareJpg => 'Una sola imagen (JPG)';
+
+  @override
+  String get idCardPreview => 'Vista previa de la página';
+
+  @override
+  String get idCardPrintFailed =>
+      'La impresión no está disponible en este teléfono.';
+
+  @override
+  String get idCardFrontLabel => 'Anverso';
+
+  @override
+  String get idCardBackLabel => 'Reverso';
+
+  @override
+  String get idCardImageSaved => 'Imagen guardada en la galería';
+
+  @override
+  String get idCardEmptySlot => 'Aún sin escanear';
+
+  @override
+  String get readerOpenPdf => 'Abrir PDF';
+
+  @override
+  String get readerHeroTitle => 'Lee cualquier PDF';
+
+  @override
+  String get readerHeroBody =>
+      'Rápido y privado. Funciona sin internet y recuerda tu página.';
+
+  @override
+  String get readerBadgeSearch => 'Buscar';
+
+  @override
+  String get readerBadgeNight => 'Modo noche';
+
+  @override
+  String get readerBadgeListen => 'Leer en voz alta';
+
+  @override
+  String get readerBadgeOffline => 'Sin conexión';
+
+  @override
+  String get readerContinueReading => 'Seguir leyendo';
+
+  @override
+  String get readerContinue => 'Continuar';
+
+  @override
+  String get readerRecent => 'Recientes';
+
+  @override
+  String get readerEmptyTitle => 'Aún no hay PDF';
+
+  @override
+  String get readerEmptyBody =>
+      'Los PDF que abras aparecerán aquí para que sigas donde lo dejaste.';
+
+  @override
+  String get readerTipTitle => 'Abre PDF directamente desde WhatsApp';
+
+  @override
+  String get readerTipBody =>
+      'Toca un PDF en WhatsApp, Descargas o el correo, elige Toolbox y luego toca «Siempre».';
+
+  @override
+  String readerPageOf(int page, int total) {
+    return 'Página $page de $total';
+  }
+
+  @override
+  String readerPages(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count páginas',
+      one: '1 página',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerAgoJustNow => 'Ahora mismo';
+
+  @override
+  String readerAgoMinutes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'hace $count min',
+      one: 'hace 1 min',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String readerAgoHours(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'hace $count horas',
+      one: 'hace 1 hora',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerAgoYesterday => 'Ayer';
+
+  @override
+  String readerAgoDays(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'hace $count días',
+      one: 'hace 1 día',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get readerRemove => 'Quitar de la lista';
+
+  @override
+  String get readerRemoved => 'Quitado de la lista';
+
+  @override
+  String get readerLoading => 'Abriendo PDF…';
+
+  @override
+  String get readerErrorInvalid =>
+      'No se puede abrir este archivo. Puede estar dañado o no ser un PDF real.';
+
+  @override
+  String get readerErrorMissing =>
+      'Este archivo ya no está disponible. Puede que se haya movido o borrado.';
+
+  @override
+  String get readerOpenAnother => 'Abrir otro PDF';
+
+  @override
+  String get readerPasswordTitle => 'Este PDF está bloqueado';
+
+  @override
+  String get readerPasswordBody =>
+      'Escribe su contraseña para leerlo. La contraseña se queda en tu teléfono.';
+
+  @override
+  String get readerPasswordLabel => 'Contraseña';
+
+  @override
+  String get readerPasswordWrong =>
+      'La contraseña no es correcta. Inténtalo de nuevo.';
+
+  @override
+  String get readerUnlock => 'Abrir';
+
+  @override
+  String get readerShowPassword => 'Mostrar contraseña';
+
+  @override
+  String get readerHidePassword => 'Ocultar contraseña';
+
+  @override
+  String get readerSearchHint => 'Buscar en el documento';
+
+  @override
+  String get readerSearchNoMatches => 'Sin resultados';
+
+  @override
+  String readerSearchCount(int current, int total) {
+    return '$current de $total';
+  }
+
+  @override
+  String get readerSearching => 'Buscando…';
+
+  @override
+  String get readerSearchNoText =>
+      'Este PDF no tiene texto para buscar. Puede ser un documento escaneado.';
+
+  @override
+  String get readerSearchNext => 'Siguiente resultado';
+
+  @override
+  String get readerSearchPrevious => 'Resultado anterior';
+
+  @override
+  String get readerSearchClose => 'Cerrar búsqueda';
+
+  @override
+  String get readerAppearance => 'Color de página';
+
+  @override
+  String get readerThemeDay => 'Día';
+
+  @override
+  String get readerThemeSepia => 'Sepia';
+
+  @override
+  String get readerThemeNight => 'Noche';
+
+  @override
+  String get readerGoToPage => 'Ir a la página';
+
+  @override
+  String get readerPageNumber => 'Número de página';
+
+  @override
+  String get readerGo => 'Ir';
+
+  @override
+  String get readerTools => 'Herramientas';
+
+  @override
+  String get readerToolsTitle => 'Haz más con este PDF';
+
+  @override
+  String get readerListen => 'Escuchar';
+
+  @override
+  String readerReadingAloud(int page) {
+    return 'Leyendo la página $page en voz alta';
+  }
+
+  @override
+  String get readerNoTextToRead =>
+      'Aquí no hay texto para leer en voz alta. Puede ser una imagen escaneada.';
+
+  @override
+  String get readerPrint => 'Imprimir';
+
+  @override
+  String get readerPrintFailed => 'No se puede imprimir ahora.';
+
+  @override
+  String get readerScrollHandle => 'Arrastra para recorrer las páginas';
+
+  @override
+  String get imageViewerTitle => 'Foto';
+
+  @override
+  String imageViewerOf(int index, int total) {
+    return '$index de $total';
+  }
+
+  @override
+  String get imageViewerDetails => 'Detalles';
+
+  @override
+  String get imageViewerName => 'Nombre';
+
+  @override
+  String get imageViewerSize => 'Tamaño';
+
+  @override
+  String get imageViewerDimensions => 'Dimensiones';
+
+  @override
+  String get imageViewerOpenFailed => 'No se pudo abrir esta imagen.';
+
+  @override
+  String get imageViewerDoMore => 'Haz más con esta foto';
+
+  @override
+  String get imageViewerEmpty => 'No hay ninguna imagen';
+
+  @override
+  String get cameraTranslateHeroTitle => 'Traduce cualquier foto';
+
+  @override
+  String get cameraTranslateHeroBody =>
+      'Haz una foto de un cartel, un menú o un formulario y léelo en tu idioma, directamente en la imagen.';
+
+  @override
+  String get cameraTranslateTakePhoto => 'Hacer foto';
+
+  @override
+  String get cameraTranslateChoosePhoto => 'Elegir foto';
+
+  @override
+  String get cameraTranslateFrom => 'De';
+
+  @override
+  String get cameraTranslateTo => 'A';
+
+  @override
+  String get cameraTranslateAutoDetect => 'Detectar idioma';
+
+  @override
+  String get cameraTranslateAutoSubtitle =>
+      'Encuentra el idioma de la foto por ti';
+
+  @override
+  String cameraTranslateDetected(String language) {
+    return 'Detectado: $language';
+  }
+
+  @override
+  String get cameraTranslateSwap => 'Intercambiar idiomas';
+
+  @override
+  String get cameraTranslateTipsTitle => 'Consejos para mejores resultados';
+
+  @override
+  String get cameraTranslateTipSteady =>
+      'Mantén el móvil quieto y llena la pantalla con el texto.';
+
+  @override
+  String get cameraTranslateTipLight =>
+      'Usa buena luz y evita reflejos y sombras.';
+
+  @override
+  String get cameraTranslateTipTap =>
+      'Después de traducir, toca cualquier texto para copiarlo o escucharlo.';
+
+  @override
+  String get cameraTranslateScriptsNote =>
+      'Lee inglés y otros idiomas con alfabeto latino, hindi, maratí, chino, japonés y coreano. Otras escrituras, como urdu, árabe, bengalí o ruso, todavía no se pueden leer en fotos.';
+
+  @override
+  String get cameraTranslatePreparing => 'Abriendo la foto…';
+
+  @override
+  String get cameraTranslateReading => 'Buscando texto…';
+
+  @override
+  String get cameraTranslateTranslating => 'Traduciendo…';
+
+  @override
+  String cameraTranslateProgress(int done, int total) {
+    return '$done de $total';
+  }
+
+  @override
+  String cameraTranslateDownloading(String language) {
+    return 'Descargando $language…';
+  }
+
+  @override
+  String get cameraTranslateDownloadNote =>
+      'Unos 30 MB, solo la primera vez. Después funciona sin conexión.';
+
+  @override
+  String cameraTranslateDownloadStep(int current, int total) {
+    return 'Idioma $current de $total';
+  }
+
+  @override
+  String get cameraTranslateFinishing => 'Casi listo…';
+
+  @override
+  String get cameraTranslateNoTextTitle => 'No se encontró texto';
+
+  @override
+  String get cameraTranslateNoTextBody =>
+      'Vuelve a intentarlo más cerca del texto, con buena luz y el móvil quieto.';
+
+  @override
+  String get cameraTranslateNoTextHint =>
+      'Los textos en urdu, árabe, bengalí o ruso todavía no se pueden leer en fotos.';
+
+  @override
+  String get cameraTranslateOpenFailed =>
+      'No se pudo abrir esta foto. Prueba con otra.';
+
+  @override
+  String get cameraTranslateDownloadFailed =>
+      'No se pudo descargar el idioma. Conéctate a internet y vuelve a intentarlo; solo hace falta una vez.';
+
+  @override
+  String get cameraTranslateReaderNotReady =>
+      'Los servicios de Google Play aún están preparando el lector de texto para este idioma. Comprueba tu conexión a internet y vuelve a intentarlo en un minuto.';
+
+  @override
+  String get cameraTranslateReadTimeout =>
+      'Leer el texto tardó demasiado. Inténtalo de nuevo.';
+
+  @override
+  String get cameraTranslateFailed =>
+      'Algo salió mal al traducir. Inténtalo de nuevo.';
+
+  @override
+  String get cameraTranslateTryAgain => 'Reintentar';
+
+  @override
+  String get cameraTranslateNewPhoto => 'Nueva foto';
+
+  @override
+  String get cameraTranslateOriginal => 'Original';
+
+  @override
+  String get cameraTranslateTranslated => 'Traducido';
+
+  @override
+  String get cameraTranslateTranslation => 'Traducción';
+
+  @override
+  String get cameraTranslateHint =>
+      'Toca cualquier texto para ver detalles · Mantén pulsado para ver el original';
+
+  @override
+  String get cameraTranslatePhotoLabel =>
+      'Foto con texto traducido. Pellizca o toca dos veces para ampliar.';
+
+  @override
+  String get cameraTranslateCopyAll => 'Copiar todo';
+
+  @override
+  String get cameraTranslateTranslatorShort => 'Traductor';
+
+  @override
+  String get cameraTranslateOpenTranslator => 'Abrir en el Traductor';
+
+  @override
+  String get cameraTranslateSaveToGallery => 'Guardar en la galería';
+
+  @override
+  String get cameraTranslateListen => 'Escuchar';
+
+  @override
+  String cameraTranslateAlreadyIn(String language) {
+    return 'Este texto ya está en $language.';
+  }
+
+  @override
+  String cameraTranslateAllSame(String language) {
+    return 'Este texto ya está en $language. Elige otro idioma en «A».';
+  }
+
+  @override
+  String get cameraTranslateSearch => 'Buscar idiomas';
+
+  @override
+  String get cameraTranslateNoMatch => 'No se encontraron idiomas';
+
+  @override
+  String get ppStepSize => 'Tamaño';
+
+  @override
+  String get ppStepAlign => 'Ajustar';
+
+  @override
+  String get ppStepBackground => 'Fondo';
+
+  @override
+  String get ppStepSave => 'Guardar';
+
+  @override
+  String ppStepOf(int current, int total) {
+    return 'Paso $current de $total';
+  }
+
+  @override
+  String get ppChooseSizeTitle => 'Elige el tamaño de la foto';
+
+  @override
+  String get ppChooseSizeBody =>
+      'Elige tu país y documento. Puedes cambiarlo después.';
+
+  @override
+  String get ppSearchHint => 'Busca país o tamaño, p. ej. 35x45';
+
+  @override
+  String get ppLastUsed => 'Usado por última vez';
+
+  @override
+  String get ppCountries => 'Países';
+
+  @override
+  String get ppCommonSizes => 'Tamaños comunes';
+
+  @override
+  String get ppCommonSize => 'Tamaño común';
+
+  @override
+  String get ppCustomSize => 'Tamaño personalizado';
+
+  @override
+  String get ppCustomSizeDesc => 'Tu propio ancho y alto en mm o píxeles';
+
+  @override
+  String get ppNoResults => 'Ningún tamaño coincide con tu búsqueda.';
+
+  @override
+  String get ppOfficialNote =>
+      'Las normas pueden cambiar. Revisa los requisitos oficiales más recientes antes de enviar tu foto.';
+
+  @override
+  String get ppPhotoAdded => 'Foto añadida. Ahora elige el tamaño.';
+
+  @override
+  String get ppChangePhoto => 'Cambiar';
+
+  @override
+  String get ppCustomTitle => 'Tamaño personalizado';
+
+  @override
+  String get ppUnitMm => 'Milímetros';
+
+  @override
+  String get ppUnitPx => 'Píxeles';
+
+  @override
+  String get ppWidth => 'Ancho';
+
+  @override
+  String get ppHeight => 'Alto';
+
+  @override
+  String ppCustomRange(String min, String max) {
+    return 'Introduce un valor entre $min y $max';
+  }
+
+  @override
+  String get ppUseSize => 'Usar este tamaño';
+
+  @override
+  String get ppCountryPakistan => 'Pakistán';
+
+  @override
+  String get ppCountryIndia => 'India';
+
+  @override
+  String get ppCountryIndonesia => 'Indonesia';
+
+  @override
+  String get ppCountryUk => 'Reino Unido';
+
+  @override
+  String get ppCountrySchengen => 'Schengen / UE';
+
+  @override
+  String get ppCountryUsa => 'Estados Unidos';
+
+  @override
+  String get ppCountryCanada => 'Canadá';
+
+  @override
+  String get ppCountryAustralia => 'Australia';
+
+  @override
+  String get ppCountryChina => 'China';
+
+  @override
+  String get ppDocPassport => 'Pasaporte';
+
+  @override
+  String get ppDocVisa => 'Visa';
+
+  @override
+  String get ppDocPassportVisa => 'Pasaporte y visa';
+
+  @override
+  String get ppDocPassportForms => 'Trámites de pasaporte e ID';
+
+  @override
+  String get ppDocVisaId => 'Visa y documento de identidad';
+
+  @override
+  String get ppDocForms => 'Formularios y solicitudes';
+
+  @override
+  String get ppAddPhotoTitle => 'Añade tu foto';
+
+  @override
+  String get ppAddPhotoBody =>
+      'Usa una foto nítida y reciente. La ajustarás en el siguiente paso.';
+
+  @override
+  String get ppTipWall => 'Ponte delante de una pared lisa y clara';
+
+  @override
+  String get ppTipLight => 'Usa luz suave y uniforme, sin sombras en la cara';
+
+  @override
+  String get ppTipLook => 'Mira de frente a la cámara con expresión neutra';
+
+  @override
+  String get ppOnDevice => 'Se queda en tu teléfono';
+
+  @override
+  String get ppPrintReady => 'Lista para imprimir a 300 DPI';
+
+  @override
+  String get ppPreparing => 'Abriendo foto…';
+
+  @override
+  String get ppOpenFailed => 'No se pudo abrir esta foto. Prueba con otra.';
+
+  @override
+  String get ppAlignHint =>
+      'Arrastra y pellizca para que la parte superior de la cabeza quede en la línea de arriba y la barbilla entre las dos líneas de abajo.';
+
+  @override
+  String get ppGuideTop => 'Parte superior de la cabeza';
+
+  @override
+  String get ppGuideChin => 'Barbilla';
+
+  @override
+  String get ppEditorLabel =>
+      'Posición de la foto. Arrastra para mover y pellizca para hacer zoom.';
+
+  @override
+  String get ppNotCovered =>
+      'Parte de la foto está vacía. Acerca o mueve la foto.';
+
+  @override
+  String get ppStraighten => 'Enderezar';
+
+  @override
+  String get ppAutoFit => 'Ajuste automático';
+
+  @override
+  String get ppAutoFitting => 'Buscando la cara…';
+
+  @override
+  String get ppNext => 'Siguiente';
+
+  @override
+  String get ppBgOriginal => 'Original';
+
+  @override
+  String get ppBgWhite => 'Blanco';
+
+  @override
+  String get ppBgLightGrey => 'Gris claro';
+
+  @override
+  String get ppBgLightBlue => 'Azul claro';
+
+  @override
+  String get ppBgBlue => 'Azul';
+
+  @override
+  String get ppBgRed => 'Rojo';
+
+  @override
+  String get ppBgHint =>
+      'La mayoría de pasaportes y visas piden un fondo liso blanco o claro.';
+
+  @override
+  String get ppBgFinding => 'Buscando a la persona en tu foto…';
+
+  @override
+  String get ppBgDownloading =>
+      'Preparando la herramienta de fondo. Solo ocurre una vez y necesita internet…';
+
+  @override
+  String get ppBgNotReady =>
+      'La herramienta de fondo aún no está lista. Revisa tu conexión a internet y vuelve a intentarlo en un minuto.';
+
+  @override
+  String get ppBgNoPerson =>
+      'No se encontró ninguna persona en esta foto, así que no se puede cambiar el fondo.';
+
+  @override
+  String get ppBgFailed =>
+      'No se pudo cambiar el fondo. Puedes dejar el original.';
+
+  @override
+  String get ppYourPhoto => 'Tu foto';
+
+  @override
+  String get ppHoldToCompare => 'Mantén pulsado para ver el original';
+
+  @override
+  String get ppBrightness => 'Brillo';
+
+  @override
+  String get ppContrast => 'Contraste';
+
+  @override
+  String get ppRendering => 'Creando tu foto…';
+
+  @override
+  String get ppRenderFailed =>
+      'Algo salió mal al crear tu foto. Inténtalo de nuevo.';
+
+  @override
+  String ppPixels(int width, int height) {
+    return '$width × $height px';
+  }
+
+  @override
+  String ppDpi(int dpi) {
+    return '$dpi DPI';
+  }
+
+  @override
+  String get ppSavePhoto => 'Guardar foto';
+
+  @override
+  String get ppMakeSmaller => 'Reducir tamaño';
+
+  @override
+  String get ppMakeSmallerHint =>
+      'Para webs que piden un archivo pequeño, por ejemplo menos de 50 KB.';
+
+  @override
+  String get ppPrintSheet => 'Hoja para imprimir';
+
+  @override
+  String get ppPrintSheetBody =>
+      'Imprime muchas copias en una sola hoja en cualquier tienda de fotos.';
+
+  @override
+  String get ppPaper4x6 => '10×15 cm (4×6 in)';
+
+  @override
+  String get ppPaperA4 => 'A4';
+
+  @override
+  String ppCopiesFit(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Caben $count fotos',
+      one: 'Cabe 1 foto',
+      zero: 'No cabe ninguna foto en este papel',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ppCopies => 'Copias';
+
+  @override
+  String get ppFewerCopies => 'Menos copias';
+
+  @override
+  String get ppMoreCopies => 'Más copias';
+
+  @override
+  String get ppSavePdf => 'Guardar PDF';
+
+  @override
+  String get ppSaveImage => 'Guardar imagen';
+
+  @override
+  String get ppPrintTip =>
+      'Imprime a tamaño real (100 %). Desactiva «Ajustar a la página».';
+
+  @override
+  String get ppSharedInstead =>
+      'No se pudo guardar, así que se abrió el menú para compartir.';
+
+  @override
+  String get ppNewPhoto => 'Nueva foto';
+
+  @override
+  String get ctsPickTitle => 'Hazlo lo bastante pequeño para subirlo';
+
+  @override
+  String get ctsPickBody =>
+      'Reduce una foto, firma o PDF al tamaño exacto que pide el formulario, como 20 KB, 50 KB o 1 MB. Tamaños listos para SSC, IBPS, UPSC, PPSC, Teletalk y CPNS.';
+
+  @override
+  String get ctsPickPhotos => 'Elegir fotos';
+
+  @override
+  String get ctsPickPdf => 'Elegir un PDF o archivo';
+
+  @override
+  String get ctsBadgeOffline => 'Funciona sin conexión';
+
+  @override
+  String get ctsPrivacyNote => 'Tus archivos nunca salen de tu teléfono.';
+
+  @override
+  String get ctsOpening => 'Abriendo…';
+
+  @override
+  String ctsOpeningN(int current, int total) {
+    return 'Abriendo foto $current de $total…';
+  }
+
+  @override
+  String get ctsChange => 'Cambiar';
+
+  @override
+  String ctsPdfInfo(String size, int pages) {
+    String _temp0 = intl.Intl.pluralLogic(
+      pages,
+      locale: localeName,
+      other: '$pages páginas',
+      one: '1 página',
+    );
+    return '$size · $_temp0';
+  }
+
+  @override
+  String ctsPhotosCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count fotos',
+      one: '1 foto',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String ctsPhotosTotal(String size) {
+    return 'Total $size';
+  }
+
+  @override
+  String ctsBatchLimit(int count) {
+    return 'Solo se añadieron las primeras $count fotos.';
+  }
+
+  @override
+  String ctsSomeSkipped(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'No se pudieron abrir $count archivos',
+      one: 'No se pudo abrir 1 archivo',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsTargetTitle => 'Tamaño objetivo';
+
+  @override
+  String get ctsTargetHint =>
+      'Elige el tamaño máximo que permite tu formulario.';
+
+  @override
+  String get ctsCustom => 'Personalizado';
+
+  @override
+  String get ctsCustomLabel => 'Tamaño';
+
+  @override
+  String get ctsCustomTooSmall => 'Elige al menos 2 KB.';
+
+  @override
+  String get ctsAlreadySmaller => 'Tu archivo ya es más pequeño.';
+
+  @override
+  String get ctsChooseTarget => 'Elige un tamaño objetivo';
+
+  @override
+  String ctsCompressTo(String size) {
+    return 'Comprimir a $size';
+  }
+
+  @override
+  String get ctsExactTitle => 'Tamaño exacto en píxeles';
+
+  @override
+  String get ctsExactHint => 'Solo si el formulario lo pide, p. ej. 200 × 230';
+
+  @override
+  String get ctsWidth => 'Ancho (px)';
+
+  @override
+  String get ctsHeight => 'Alto (px)';
+
+  @override
+  String get ctsKeepAspect => 'Mantener proporciones';
+
+  @override
+  String get ctsFitCrop => 'Recortar para llenar';
+
+  @override
+  String get ctsFitPad => 'Añadir borde blanco';
+
+  @override
+  String get ctsPresetPhoto => 'Foto';
+
+  @override
+  String get ctsPresetSignature => 'Firma';
+
+  @override
+  String get ctsPresetPassport => 'Pasaporte';
+
+  @override
+  String get ctsPresetSquare => 'Cuadrada';
+
+  @override
+  String get ctsPresetThumb => 'Huella';
+
+  @override
+  String get ctsDimsInvalid => 'Escribe un ancho y un alto entre 16 y 8000.';
+
+  @override
+  String get ctsTransparentNote =>
+      'Se guarda como JPG. Las partes transparentes quedan en blanco.';
+
+  @override
+  String get ctsPdfNote =>
+      'Primero intentamos reducir el PDF sin cambiar su texto.';
+
+  @override
+  String get ctsPresetsButton => 'Formatos de formularios';
+
+  @override
+  String get ctsPresetsHint => 'SSC, IBPS, UPSC, PPSC, Teletalk, CPNS y más';
+
+  @override
+  String get ctsPresetsTitle => 'Formatos de formularios';
+
+  @override
+  String get ctsPresetsSearch => 'Buscar examen o formulario';
+
+  @override
+  String get ctsPresetsNotice =>
+      'Revisa la convocatoria más reciente: las reglas cambian en cada ciclo.';
+
+  @override
+  String get ctsPresetsEmpty => 'Ningún formato coincide con tu búsqueda.';
+
+  @override
+  String get ctsClearPreset => 'Quitar formato';
+
+  @override
+  String get ctsCountryPakistan => 'Pakistán';
+
+  @override
+  String get ctsCountryIndia => 'India';
+
+  @override
+  String get ctsCountryBangladesh => 'Bangladés';
+
+  @override
+  String get ctsCountryIndonesia => 'Indonesia';
+
+  @override
+  String get ctsCountryGeneral => 'Cualquier formulario';
+
+  @override
+  String get ctsTypePhoto => 'Foto';
+
+  @override
+  String get ctsTypeSignature => 'Firma';
+
+  @override
+  String get ctsTypeThumb => 'Huella del pulgar izquierdo';
+
+  @override
+  String get ctsTypePhotoSelfie => 'Foto y selfie';
+
+  @override
+  String get ctsCleanSignature => 'Limpiar firma';
+
+  @override
+  String get ctsCleanSignatureHint =>
+      'Deja el papel totalmente blanco y la tinta más oscura.';
+
+  @override
+  String get ctsWorkingPhoto => 'Comprimiendo…';
+
+  @override
+  String ctsWorkingPhotoN(int current, int total) {
+    return 'Comprimiendo foto $current de $total…';
+  }
+
+  @override
+  String get ctsPdfOptimizing => 'Reduciendo sin cambiar el texto…';
+
+  @override
+  String ctsPdfRendering(int current, int total) {
+    return 'Leyendo página $current de $total…';
+  }
+
+  @override
+  String get ctsPdfSearching => 'Buscando la mejor calidad…';
+
+  @override
+  String ctsPdfBuilding(int current, int total) {
+    return 'Creando página $current de $total…';
+  }
+
+  @override
+  String get ctsRasterTitle => '¿Convertir las páginas en imágenes?';
+
+  @override
+  String ctsRasterBody(String size) {
+    return 'Este PDF solo puede bajar de $size si sus páginas se guardan como imágenes. Se verán igual, pero no podrás seleccionar, copiar ni buscar el texto.';
+  }
+
+  @override
+  String get ctsRasterContinue => 'Continuar';
+
+  @override
+  String ctsUnderBadge(String size) {
+    return 'Menos de $size';
+  }
+
+  @override
+  String ctsWithinRange(String range) {
+    return 'Dentro de $range';
+  }
+
+  @override
+  String ctsAlreadyUnder(String size) {
+    return 'Ya pesa menos de $size';
+  }
+
+  @override
+  String get ctsAlreadyUnderBody =>
+      'No hace falta cambiar nada. Puedes subirlo tal cual.';
+
+  @override
+  String ctsNotReached(String size) {
+    return 'No se pudo llegar a $size';
+  }
+
+  @override
+  String ctsNotReachedBody(String size) {
+    return 'Lo más pequeño que logramos es $size. Prueba un tamaño mayor o menos píxeles.';
+  }
+
+  @override
+  String ctsBelowMin(String size) {
+    return 'Menos de $size';
+  }
+
+  @override
+  String get ctsBelowMinBody =>
+      'Algunos formularios rechazan archivos tan pequeños. Prueba con una foto más nítida y detallada.';
+
+  @override
+  String ctsBatchSummary(int ok, int total, String size) {
+    return '$ok de $total dentro de $size';
+  }
+
+  @override
+  String ctsSmaller(int percent) {
+    return '$percent % más pequeño';
+  }
+
+  @override
+  String get ctsBefore => 'Antes';
+
+  @override
+  String get ctsAfter => 'Después';
+
+  @override
+  String get ctsZoomHint => 'Pellizca para ampliar y revisar la calidad';
+
+  @override
+  String ctsPdfPages(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count páginas',
+      one: '1 página',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsTextKept => 'El texto se puede seleccionar';
+
+  @override
+  String get ctsTextImages =>
+      'Las páginas ahora son imágenes (el texto no se puede seleccionar)';
+
+  @override
+  String get ctsSavePhoto => 'Guardar en la galería';
+
+  @override
+  String ctsSaveAll(int count) {
+    return 'Guardar todo ($count)';
+  }
+
+  @override
+  String get ctsSavePdf => 'Guardar en Descargas';
+
+  @override
+  String get ctsShareAll => 'Compartir todo';
+
+  @override
+  String ctsSavedCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count fotos guardadas en la galería',
+      one: '1 foto guardada en la galería',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get ctsChangeTarget => 'Cambiar tamaño';
+
+  @override
+  String get ctsNewFile => 'Nuevo archivo';
+
+  @override
+  String ctsPhotoN(int number) {
+    return 'Foto $number';
+  }
+
+  @override
+  String get ctsErrorOpen =>
+      'No se pudo abrir este archivo. Puede estar dañado o no ser una foto (JPG, PNG, HEIC, WebP) ni un PDF.';
+
+  @override
+  String get ctsErrorLocked =>
+      'Este PDF está protegido con contraseña. Desbloquéalo primero y vuelve a intentarlo.';
+
+  @override
+  String get ctsErrorEmpty => 'Este PDF no tiene páginas.';
+
+  @override
+  String get ctsErrorFailed =>
+      'Algo salió mal al comprimir. Inténtalo de nuevo.';
+
+  @override
+  String get ctsChooseAnother => 'Elegir otro archivo';
+
+  @override
+  String get simCodesSetupIntro =>
+      'Elige tu país y tu operador. Los códigos se abren en el marcador con un toque.';
+
+  @override
+  String get simCodesCountry => 'Tu país';
+
+  @override
+  String get simCodesNetwork => 'Tu operador';
+
+  @override
+  String get simCodesNetworkHint => 'Elige uno, o dos si usas doble SIM.';
+
+  @override
+  String simCodesSimSlot(int n) {
+    return 'SIM $n';
+  }
+
+  @override
+  String get simCodesChangeNetwork => 'Cambiar operador';
+
+  @override
+  String get simCodesNoNetwork => 'Ningún operador seleccionado';
+
+  @override
+  String get simCodesCountryPK => 'Pakistán';
+
+  @override
+  String get simCodesCountryIN => 'India';
+
+  @override
+  String get simCodesCountryBD => 'Bangladés';
+
+  @override
+  String get simCodesCountryID => 'Indonesia';
+
+  @override
+  String get simCodesBalance => 'Saldo';
+
+  @override
+  String get simCodesBalanceDesc => 'Consulta tu saldo disponible';
+
+  @override
+  String get simCodesData => 'Internet';
+
+  @override
+  String get simCodesDataDesc => 'Consulta los datos que te quedan';
+
+  @override
+  String get simCodesMyNumber => 'Mi número';
+
+  @override
+  String get simCodesMyNumberDesc => 'Muestra tu número de teléfono';
+
+  @override
+  String get simCodesPackages => 'Paquetes';
+
+  @override
+  String get simCodesPackagesDesc =>
+      'Ve los paquetes y suscripciones activos y cancela los que no quieras';
+
+  @override
+  String get simCodesCare => 'Atención al cliente';
+
+  @override
+  String get simCodesCareDesc => 'Llama a la línea de ayuda de tu operador';
+
+  @override
+  String get simCodesAdvance => 'Saldo adelantado';
+
+  @override
+  String get simCodesAdvanceDesc =>
+      'Pide saldo prestado cuando se te acabe. Suele cobrarse una comisión.';
+
+  @override
+  String get simCodesDnd => 'Bloquear llamadas comerciales';
+
+  @override
+  String get simCodesDndDesc =>
+      'No molestar: detén llamadas y SMS publicitarios';
+
+  @override
+  String get simCodesDial => 'Marcar';
+
+  @override
+  String get simCodesText => 'SMS';
+
+  @override
+  String get simCodesCopyCode => 'Copiar código';
+
+  @override
+  String get simCodesOpensMenu => 'Abre un menú';
+
+  @override
+  String simCodesSmsTo(String text, String number) {
+    return 'Envía «$text» al $number';
+  }
+
+  @override
+  String simCodesSmsEmpty(String number) {
+    return 'Envía un SMS vacío al $number';
+  }
+
+  @override
+  String get simCodesSearchHint => 'Buscar en todos los operadores y códigos';
+
+  @override
+  String get simCodesNoResults => 'No se encontraron códigos';
+
+  @override
+  String get simCodesMyCodes => 'Mis códigos';
+
+  @override
+  String get simCodesMyCodesHint =>
+      'Guarda los códigos que usas a menudo, como un paquete que compras cada mes.';
+
+  @override
+  String get simCodesAddCode => 'Añadir mi propio código';
+
+  @override
+  String get simCodesName => 'Nombre';
+
+  @override
+  String get simCodesNameEmpty => 'Escribe un nombre';
+
+  @override
+  String get simCodesCode => 'Código';
+
+  @override
+  String get simCodesCodeInvalid => 'Usa solo dígitos, * y #';
+
+  @override
+  String get simCodesDeleted => 'Código eliminado';
+
+  @override
+  String get simCodesNote =>
+      'Los códigos los fija tu operador y pueden cambiar. Última revisión: diciembre de 2026.';
+
+  @override
+  String get simCodesPrivacy =>
+      'El marcador del teléfono se abre con el código escrito. Esta app no envía nada.';
+
+  @override
+  String get simCodesOpenFailed => 'No se pudo abrir la app de teléfono';
+
+  @override
+  String get magnifierAllowTitle => 'Permite usar la cámara';
+
+  @override
+  String get magnifierAllowBody =>
+      'La lupa muestra la imagen de la cámara ampliada para que puedas leer letra pequeña, como etiquetas de medicamentos o facturas. No se graba ni se guarda nada.';
+
+  @override
+  String get magnifierAllowButton => 'Permitir cámara';
+
+  @override
+  String get magnifierDeniedBody =>
+      'El acceso a la cámara está desactivado para esta app. Abre Ajustes, toca Permisos y permite la cámara.';
+
+  @override
+  String get magnifierCameraError =>
+      'No se pudo iniciar la cámara. Cierra otras apps que usen la cámara e inténtalo de nuevo.';
+
+  @override
+  String get magnifierZoomIn => 'Acercar';
+
+  @override
+  String get magnifierZoomOut => 'Alejar';
+
+  @override
+  String magnifierZoomLevel(int percent) {
+    return 'Zoom $percent %';
+  }
+
+  @override
+  String magnifierPictureZoom(String factor) {
+    return 'Ampliada $factor×';
+  }
+
+  @override
+  String get magnifierLight => 'Luz';
+
+  @override
+  String get magnifierNoLight => 'Esta cámara no tiene luz';
+
+  @override
+  String get magnifierFreeze => 'Congelar';
+
+  @override
+  String get magnifierUnfreeze => 'En vivo';
+
+  @override
+  String get magnifierColors => 'Colores';
+
+  @override
+  String get magnifierFrozenHint =>
+      'Imagen congelada. Separa dos dedos para ampliar y arrastra para moverla.';
+
+  @override
+  String get magnifierLiveHint =>
+      'Separa dos dedos o usa la barra para hacer zoom. Toca para enfocar.';
+
+  @override
+  String get magnifierFilterNormal => 'Normal';
+
+  @override
+  String get magnifierFilterHighContrast => 'Alto contraste';
+
+  @override
+  String get magnifierFilterInverted => 'Invertido';
+
+  @override
+  String get magnifierFilterYellow => 'Negro sobre amarillo';
+
+  @override
+  String get soundMeterAllowTitle => 'Permite usar el micrófono';
+
+  @override
+  String get soundMeterAllowBody =>
+      'El sonómetro escucha por el micrófono para medir cuánto ruido hay a tu alrededor. No se graba ni se guarda nada, y nada sale de tu teléfono.';
+
+  @override
+  String get soundMeterAllowButton => 'Permitir micrófono';
+
+  @override
+  String get soundMeterDeniedBody =>
+      'El acceso al micrófono está desactivado para esta app. Abre Ajustes, toca Permisos y permite el micrófono.';
+
+  @override
+  String get soundMeterMicBusy =>
+      'Otra app (por ejemplo, una llamada) está usando el micrófono. Ciérrala e inténtalo de nuevo.';
+
+  @override
+  String get soundMeterMicUnavailable =>
+      'No se pudo iniciar el micrófono en este teléfono.';
+
+  @override
+  String get soundMeterMicSilent =>
+      'No llega sonido al medidor. Puede que otra app esté usando el micrófono.';
+
+  @override
+  String get soundMeterListening => 'Escuchando';
+
+  @override
+  String get soundMeterPaused => 'En pausa';
+
+  @override
+  String get soundMeterUnit => 'dB';
+
+  @override
+  String soundMeterDbValue(int value) {
+    return '$value dB';
+  }
+
+  @override
+  String soundMeterLevelLabel(int level, String band) {
+    return 'Nivel de sonido $level decibelios, $band';
+  }
+
+  @override
+  String get soundMeterBandFaint => 'Muy silencioso';
+
+  @override
+  String get soundMeterBandQuiet => 'Silencioso';
+
+  @override
+  String get soundMeterBandModerate => 'Moderado';
+
+  @override
+  String get soundMeterBandLoud => 'Fuerte';
+
+  @override
+  String get soundMeterBandVeryLoud => 'Muy fuerte';
+
+  @override
+  String get soundMeterBandHarmful => 'Dañino para el oído';
+
+  @override
+  String get soundMeterMin => 'Mín.';
+
+  @override
+  String get soundMeterAvg => 'Media';
+
+  @override
+  String get soundMeterMax => 'Máx.';
+
+  @override
+  String get soundMeterPause => 'Pausar';
+
+  @override
+  String get soundMeterResume => 'Reanudar';
+
+  @override
+  String get soundMeterGraphTitle => 'Últimos 30 segundos';
+
+  @override
+  String get soundMeterScaleTitle => 'Compara con sonidos cotidianos';
+
+  @override
+  String get soundMeterRefWhisper => 'Susurro';
+
+  @override
+  String get soundMeterRefConversation => 'Conversación';
+
+  @override
+  String get soundMeterRefTraffic => 'Tráfico intenso';
+
+  @override
+  String get soundMeterRefConcert => 'Concierto de rock';
+
+  @override
+  String soundMeterAboutDb(int db) {
+    return '~$db dB';
+  }
+
+  @override
+  String get soundMeterYouAreHere => 'Lo más parecido a ahora';
+
+  @override
+  String get soundMeterHearingTip =>
+      'Pasar horas con sonidos de más de 85 dB puede dañar el oído.';
+
+  @override
+  String get soundMeterCalibrate => 'Calibrar';
+
+  @override
+  String get soundMeterCalibrateTitle => 'Calibrar el medidor';
+
+  @override
+  String get soundMeterCalibrateBody =>
+      '¿Tienes un sonómetro de verdad? Ponlo junto al teléfono y mueve la barra hasta que los dos marquen lo mismo.';
+
+  @override
+  String soundMeterCalibrateOffset(String offset) {
+    return 'Ajuste: $offset dB';
+  }
+
+  @override
+  String get soundMeterCalibrateDefault => 'Usar valor predeterminado';
+
+  @override
+  String get soundMeterDisclaimer =>
+      'Los micrófonos de los teléfonos no son medidores de laboratorio calibrados. Las lecturas son aproximadas y pueden variar varios dB entre teléfonos.';
 }

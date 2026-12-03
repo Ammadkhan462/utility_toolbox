@@ -17,4 +17,15 @@
 
     <!-- Quick Settings tile. -->
     <string name="tile_scan_qr">QR tara</string>
+
+    <!-- Quick actions widget, Flashlight + Scan tiles, PDF Reader shortcut (1.3.0). -->
+    <string name="qa_widget_label">Hızlı işlemler</string>
+    <string name="qa_widget_description">Tek dokunuşla belge ve QR kod tarayın, çeviri yapın veya feneri açın.</string>
+    <string name="qa_flashlight">El feneri</string>
+    <string name="qa_state_on">Açık</string>
+    <string name="qa_state_off">Kapalı</string>
+    <string name="qa_torch_unavailable">Flaş meşgul. El feneri açılıyor…</string>
+    <string name="tile_scan_doc">Belge tara</string>
+    <string name="shortcut_pdf_reader_short">PDF Okuyucu</string>
+    <string name="shortcut_pdf_reader_long">PDF aç</string>
 </resources>

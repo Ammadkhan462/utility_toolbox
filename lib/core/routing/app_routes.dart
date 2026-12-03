@@ -63,6 +63,7 @@ class AppRoutes {
   // Network
   static const wifiSpeedTest = '/wifi-speed-test';
   static const ipPing = '/ip-ping';
+  static const simCodes = '/sim-codes';
 
   // Device
   static const compass = '/compass';
@@ -70,6 +71,8 @@ class AppRoutes {
   static const flashlight = '/flashlight';
   static const bubbleLevel = '/bubble-level';
   static const stopwatchTimer = '/stopwatch-timer';
+  static const magnifier = '/magnifier';
+  static const soundMeter = '/sound-meter';
 
   // Security
   static const passwordGenerator = '/password-generator';

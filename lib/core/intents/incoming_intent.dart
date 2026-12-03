@@ -30,7 +30,11 @@ sealed class IncomingIntent {
           return text == null ? const UnsupportedIntent() : TextIntent(text);
         }
         if (kind == null) return const UnsupportedIntent();
-        return FilesIntent(kind: kind, paths: paths);
+        return FilesIntent(
+          kind: kind,
+          paths: paths,
+          fromView: raw['source'] == 'view',
+        );
       case 'error':
         return FailedIntent(raw['message']?.toString() ?? '');
     }
@@ -81,9 +85,18 @@ class TextIntent extends IncomingIntent {
 }
 
 class FilesIntent extends IncomingIntent {
-  const FilesIntent({required this.kind, required this.paths});
+  const FilesIntent({
+    required this.kind,
+    required this.paths,
+    this.fromView = false,
+  });
   final InputKind kind;
   final List<String> paths;
+
+  /// True for "Open with" (ACTION_VIEW): the user wants to look at the file,
+  /// so PDFs open in the reader and photos in the viewer directly. Shared
+  /// files (ACTION_SEND) still ask which tool to use.
+  final bool fromView;
 }
 
 class UnsupportedIntent extends IncomingIntent {

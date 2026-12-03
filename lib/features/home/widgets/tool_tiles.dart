@@ -184,47 +184,96 @@ class ToolStrip extends StatelessWidget {
   }
 }
 
-/// Large card for the four top jobs.
+/// Large card for the four top jobs: tool gradient, the icon on a frosted
+/// chip and a big faded copy of it in the corner for depth.
 class QuickActionCard extends ConsumerWidget {
   const QuickActionCard({super.key, required this.tool});
 
   final ToolDefinition tool;
 
+  static const double _padding = 14;
+  static const double _chip = 38;
+  static const double _titleSize = 15;
+  static const double _descSize = 11.5;
+
+  /// Card height that fits the chip and both text lines at [scaler].
+  static double heightFor(TextScaler scaler) =>
+      _padding * 2 +
+      _chip +
+      10 +
+      scaler.scale(_titleSize) * 1.3 +
+      scaler.scale(_descSize) * 1.3;
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l = AppLocalizations.of(context);
-    return Material(
-      borderRadius: BorderRadius.circular(20),
-      clipBehavior: Clip.antiAlias,
-      child: Ink(
-        decoration: BoxDecoration(gradient: tool.gradient),
-        child: InkWell(
-          onTap: () => _openFromTile(context, ref, tool),
-          onLongPress: () => showToolActions(context, ref, tool),
-          child: Padding(
-            padding: const EdgeInsets.all(14),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+    final title = tool.title(l);
+    final description = tool.description(l);
+    return Semantics(
+      button: true,
+      label: '$title. $description',
+      onTap: () => _openFromTile(context, ref, tool),
+      onLongPress: () => showToolActions(context, ref, tool),
+      excludeSemantics: true,
+      child: Material(
+        borderRadius: BorderRadius.circular(20),
+        clipBehavior: Clip.antiAlias,
+        child: Ink(
+          decoration: BoxDecoration(gradient: tool.gradient),
+          child: InkWell(
+            onTap: () => _openFromTile(context, ref, tool),
+            onLongPress: () => showToolActions(context, ref, tool),
+            child: Stack(
               children: [
-                Icon(tool.icon, color: Colors.white, size: 28),
-                const Spacer(),
-                Text(
-                  tool.title(l),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    color: Colors.white,
-                    fontWeight: FontWeight.w800,
-                    fontSize: 15,
+                PositionedDirectional(
+                  end: -14,
+                  bottom: -18,
+                  child: Icon(
+                    tool.icon,
+                    size: 84,
+                    color: Colors.white.withValues(alpha: 0.14),
                   ),
                 ),
-                Text(
-                  tool.description(l),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: TextStyle(
-                    color: Colors.white.withValues(alpha: 0.88),
-                    fontSize: 11.5,
+                Padding(
+                  padding: const EdgeInsets.all(_padding),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Container(
+                        width: _chip,
+                        height: _chip,
+                        decoration: BoxDecoration(
+                          color: Colors.white.withValues(alpha: 0.22),
+                          borderRadius: BorderRadius.circular(12),
+                          border: Border.all(
+                            color: Colors.white.withValues(alpha: 0.28),
+                          ),
+                        ),
+                        child: Icon(tool.icon, color: Colors.white, size: 22),
+                      ),
+                      const Spacer(),
+                      Text(
+                        title,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.w800,
+                          fontSize: _titleSize,
+                          height: 1.25,
+                        ),
+                      ),
+                      Text(
+                        description,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          color: Colors.white.withValues(alpha: 0.9),
+                          fontSize: _descSize,
+                          height: 1.25,
+                        ),
+                      ),
+                    ],
                   ),
                 ),
               ],

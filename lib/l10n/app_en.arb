@@ -109,7 +109,7 @@
   "@toolDocScannerDesc": {
     "description": "One-line tool description (about 40 characters max)"
   },
-  "toolDocScannerKeywords": "scan paper, camscanner, document, pdf scanner, receipt",
+  "toolDocScannerKeywords": "scan paper, camscanner, camscanner alternative, document, pdf scanner, searchable pdf, multi page scan, receipt",
   "@toolDocScannerKeywords": {
     "description": "Comma-separated search words people in your language would type to find this tool. Not shown in the UI. Add local synonyms freely; keep the English words too."
   },
@@ -3690,18 +3690,1117 @@
   "wordPdfStep3Desc": "Share the PDF to any app, email, or cloud storage.",
   "wordPdfReady": "PDF ready",
   "toolCameraTranslateTitle": "Camera Translate",
-  "toolCameraTranslateDesc": "Translate text in a photo, right on the picture",
-  "toolCameraTranslateKeywords": "camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate",
+  "toolCameraTranslateDesc": "Translate signs, menus and labels right on the photo",
+  "toolCameraTranslateKeywords": "camera translate, photo translate, image translator, translate picture, translate sign, menu translate, ocr translate, scan and translate, lens translate",
   "toolCompressToSizeTitle": "Compress to Exact Size",
-  "toolCompressToSizeDesc": "Get a photo or PDF under 20, 50 or 100 KB",
-  "toolCompressToSizeKeywords": "compress to kb, resize kb, reduce size, 20kb, 50kb, 100kb, 200kb, photo size, pdf size, form upload",
+  "toolCompressToSizeDesc": "Get a photo, signature or PDF under 20, 50 or 100 KB for any form",
+  "toolCompressToSizeKeywords": "compress to kb, resize kb, reduce size, 10kb, 20kb, 50kb, 100kb, 200kb, photo size, signature size, pdf size, form upload, exam photo, ssc, ibps, upsc, ppsc, teletalk, cpns",
   "toolIdCardScanTitle": "ID Card Scanner",
-  "toolIdCardScanDesc": "Both sides of a card on one page",
-  "toolIdCardScanKeywords": "id card scanner, cnic scan, aadhaar scan, both sides, card copy, license scan, front and back",
+  "toolIdCardScanDesc": "Both sides of an ID card on one page",
+  "toolIdCardScanKeywords": "id card scanner, cnic scan, aadhaar scan, nic, ktp, both sides, front and back, card copy, photocopy, driving licence, license scan, student card",
   "toolPassportPhotoTitle": "Passport & ID Photo",
   "toolPassportPhotoDesc": "Exact-size photos with a white background",
-  "toolPassportPhotoKeywords": "passport photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet",
+  "toolPassportPhotoKeywords": "passport photo, passport size photo, id photo, visa photo, photo maker, 2x2, 35x45, cnic, white background, print sheet",
   "toolPdfReaderTitle": "PDF Reader",
   "toolPdfReaderDesc": "Open, read and search any PDF",
-  "toolPdfReaderKeywords": "pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook"
+  "toolPdfReaderKeywords": "pdf reader, pdf viewer, open pdf, read pdf, document viewer, view pdf, ebook, pdf opener, photo viewer",
+  "homeRecentFiles": "Recent files",
+  "homeRecentFilesSeeAll": "See all",
+  "homeTimeJustNow": "Just now",
+  "homeTimeMinutesAgo": "{count} min ago",
+  "@homeTimeMinutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTimeHoursAgo": "{count} h ago",
+  "@homeTimeHoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTimeYesterday": "Yesterday",
+  "homeTimeDaysAgo": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+  "@homeTimeDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toolMagnifierTitle": "Magnifier",
+  "toolMagnifierDesc": "Zoom in on small print, with light and freeze",
+  "toolMagnifierKeywords": "magnifier, magnifying glass, zoom, small text, small print, read, reading glasses, medicine label, loupe, torch, low vision",
+  "toolSimCodesTitle": "Balance & SIM Codes",
+  "toolSimCodesDesc": "One-tap codes for balance, data and your number",
+  "toolSimCodesKeywords": "balance check, ussd, sim codes, check number, data balance, internet balance, my number, customer care, advance, loan, jazz, zong, telenor, ufone, jio, airtel, vi, bsnl, grameenphone, robi, banglalink, teletalk, telkomsel, indosat, xl, axis, tri, smartfren, pulsa, kuota",
+  "toolSoundMeterTitle": "Sound Meter",
+  "toolSoundMeterDesc": "Measure how loud it is in decibels",
+  "toolSoundMeterKeywords": "sound meter, decibel, decibel meter, db, noise, loudness, sound level, noise meter, spl",
+  "docScanFilePrefix": "Scan",
+  "docScanReorderHint": "Hold and drag to reorder. Tap a page to rotate, retake or delete it.",
+  "docScanAddPages": "Add pages",
+  "docScanNewScan": "New scan",
+  "docScanRotateLeft": "Rotate left",
+  "docScanRotateRight": "Rotate right",
+  "docScanRetake": "Retake",
+  "docScanDeletePage": "Delete page",
+  "docScanPageDeleted": "Page deleted",
+  "docScanMoveEarlier": "Move earlier",
+  "docScanMoveLater": "Move later",
+  "docScanOutputTitle": "Output",
+  "docScanFormatLabel": "Save as",
+  "docScanFormatPdf": "PDF",
+  "docScanFormatJpg": "JPG images",
+  "docScanPageSizeLabel": "Page size",
+  "docScanSizeA4": "A4",
+  "docScanSizeLetter": "Letter",
+  "docScanSizeFit": "Fit to image",
+  "docScanQualityLabel": "Quality",
+  "docScanQualitySmall": "Small file",
+  "docScanQualityStandard": "Standard",
+  "docScanQualityHigh": "High",
+  "docScanQualitySmallHint": "Smallest file — quick to send on WhatsApp or email",
+  "docScanQualityStandardHint": "Sharp text with a balanced file size",
+  "docScanQualityHighHint": "Full detail for printing — larger file",
+  "docScanSearchable": "Searchable text",
+  "docScanSearchableHint": "Find and copy words in any PDF reader. Done on your phone.",
+  "docScanFileName": "File name",
+  "docScanSaveImages": "Save images",
+  "docScanNextSteps": "Do more with this scan",
+  "docScanActionExtract": "Extract text",
+  "docScanActionSign": "Sign",
+  "docScanActionCompress": "Compress to size",
+  "docScanBusyPreparing": "Preparing pages… {done}/{total}",
+  "docScanBusyReading": "Reading text… {done}/{total}",
+  "docScanBusyBuilding": "Creating your PDF…",
+  "docScanBusySaving": "Saving…",
+  "docScanNoTextLayer": "Saved without searchable text — text reading isn’t ready on this phone yet.",
+  "docScanDiscardTitle": "Discard this scan?",
+  "docScanDiscardBody": "Your scanned pages haven’t been saved yet.",
+  "docScanDiscard": "Discard",
+  "docScanKeepEditing": "Keep editing",
+  "docScanBadgeEdges": "Auto edges",
+  "docScanBadgeSearchable": "Searchable PDF",
+  "docScanBadgeOffline": "Stays on your phone",
+  "docScanExportFailed": "Couldn’t create the file. Please try again.",
+  "docScanPageOf": "Page {number} of {total}",
+  "@docScanBusyPreparing": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@docScanBusyReading": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@docScanPageOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "idCardIntroTitle": "Both sides on one page",
+  "idCardIntro": "Scan the front and back of any ID card — CNIC, Aadhaar, driving licence or student card — and get a clean page ready to print or share.",
+  "idCardFront": "Front side",
+  "idCardBack": "Back side",
+  "idCardScanFront": "Scan front side",
+  "idCardScanBack": "Scan back side",
+  "idCardStepOf": "Step {step} of 2",
+  "idCardTipsTitle": "Tips for a clean scan",
+  "idCardTipFlat": "Lay the card on a flat, dark surface",
+  "idCardTipLight": "Use bright, even light and avoid glare",
+  "idCardTipEdges": "Hold the phone straight above the card — edges are cropped for you",
+  "idCardRotate": "Rotate",
+  "idCardRetake": "Retake",
+  "idCardRemove": "Remove",
+  "idCardSwap": "Swap sides",
+  "idCardFromGallery": "Pick a photo instead",
+  "idCardBackOptional": "No back side? You can save the front only.",
+  "idCardLayoutTitle": "Page layout",
+  "idCardPaper": "Paper",
+  "idCardSize": "Card size",
+  "idCardActual": "Actual size",
+  "idCardFitWidth": "Fit width",
+  "idCardActualHint": "Prints at the real card size (85.6 × 54 mm). Print at 100% scale.",
+  "idCardFitHint": "Cards fill the page width — easier to read.",
+  "idCardLabels": "Show Front and Back labels",
+  "idCardFilePrefix": "ID Card",
+  "idCardSaveJpg": "Save JPG",
+  "idCardPrint": "Print",
+  "idCardShareTitle": "Share as",
+  "idCardSharePdf": "PDF document",
+  "idCardShareJpg": "Single image (JPG)",
+  "idCardPreview": "Page preview",
+  "idCardPrintFailed": "Printing isn’t available on this phone.",
+  "idCardFrontLabel": "Front",
+  "idCardBackLabel": "Back",
+  "idCardImageSaved": "Image saved to your gallery",
+  "idCardEmptySlot": "Not scanned yet",
+  "@idCardStepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      }
+    }
+  },
+  "readerOpenPdf": "Open PDF",
+  "readerHeroTitle": "Read any PDF",
+  "readerHeroBody": "Fast and private. Works offline and remembers your page.",
+  "readerBadgeSearch": "Search",
+  "readerBadgeNight": "Night mode",
+  "readerBadgeListen": "Read aloud",
+  "readerBadgeOffline": "Offline",
+  "readerContinueReading": "Continue reading",
+  "readerContinue": "Continue",
+  "readerRecent": "Recent",
+  "readerEmptyTitle": "No PDFs yet",
+  "readerEmptyBody": "PDFs you open will show up here, so you can pick up where you left off.",
+  "readerTipTitle": "Open PDFs straight from WhatsApp",
+  "readerTipBody": "Tap a PDF in WhatsApp, Downloads or email, choose Toolbox, then tap “Always”.",
+  "readerPageOf": "Page {page} of {total}",
+  "@readerPageOf": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "readerPages": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@readerPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readerAgoJustNow": "Just now",
+  "readerAgoMinutes": "{count, plural, =1{1 min ago} other{{count} min ago}}",
+  "@readerAgoMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readerAgoHours": "{count, plural, =1{1 hour ago} other{{count} hours ago}}",
+  "@readerAgoHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readerAgoYesterday": "Yesterday",
+  "readerAgoDays": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+  "@readerAgoDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "readerRemove": "Remove from list",
+  "readerRemoved": "Removed from list",
+  "readerLoading": "Opening PDF…",
+  "readerErrorInvalid": "This file can’t be opened. It may be damaged or not a real PDF.",
+  "readerErrorMissing": "This file is no longer available. It may have been moved or deleted.",
+  "readerOpenAnother": "Open another PDF",
+  "readerPasswordTitle": "This PDF is locked",
+  "readerPasswordBody": "Enter its password to read it. The password stays on your phone.",
+  "readerPasswordLabel": "Password",
+  "readerPasswordWrong": "That password isn’t right. Please try again.",
+  "readerUnlock": "Open",
+  "readerShowPassword": "Show password",
+  "readerHidePassword": "Hide password",
+  "readerSearchHint": "Search in document",
+  "readerSearchNoMatches": "No matches",
+  "readerSearchCount": "{current} of {total}",
+  "@readerSearchCount": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "readerSearching": "Searching…",
+  "readerSearchNoText": "This PDF has no searchable text. It may be a scanned document.",
+  "readerSearchNext": "Next match",
+  "readerSearchPrevious": "Previous match",
+  "readerSearchClose": "Close search",
+  "readerAppearance": "Page colour",
+  "readerThemeDay": "Day",
+  "readerThemeSepia": "Sepia",
+  "readerThemeNight": "Night",
+  "readerGoToPage": "Go to page",
+  "readerPageNumber": "Page number",
+  "readerGo": "Go",
+  "readerTools": "Tools",
+  "readerToolsTitle": "Do more with this PDF",
+  "readerListen": "Listen",
+  "readerReadingAloud": "Reading page {page} aloud",
+  "@readerReadingAloud": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "readerNoTextToRead": "There’s no text here to read aloud. It may be a scanned image.",
+  "readerPrint": "Print",
+  "readerPrintFailed": "Printing isn’t available right now.",
+  "readerScrollHandle": "Drag to scroll through pages",
+  "imageViewerTitle": "Photo",
+  "imageViewerOf": "{index} of {total}",
+  "@imageViewerOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "imageViewerDetails": "Details",
+  "imageViewerName": "Name",
+  "imageViewerSize": "Size",
+  "imageViewerDimensions": "Dimensions",
+  "imageViewerOpenFailed": "Couldn’t open this image.",
+  "imageViewerDoMore": "Do more with this photo",
+  "imageViewerEmpty": "No image to show",
+  "cameraTranslateHeroTitle": "Translate any photo",
+  "cameraTranslateHeroBody": "Take a photo of a sign, menu or form and read it in your language — right on the picture.",
+  "cameraTranslateTakePhoto": "Take photo",
+  "cameraTranslateChoosePhoto": "Choose photo",
+  "cameraTranslateFrom": "From",
+  "cameraTranslateTo": "To",
+  "cameraTranslateAutoDetect": "Detect language",
+  "cameraTranslateAutoSubtitle": "Finds the language of the photo for you",
+  "cameraTranslateDetected": "Detected: {language}",
+  "@cameraTranslateDetected": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraTranslateSwap": "Swap languages",
+  "cameraTranslateTipsTitle": "Tips for best results",
+  "cameraTranslateTipSteady": "Hold the phone steady and fill the screen with the text.",
+  "cameraTranslateTipLight": "Use good light and avoid glare and shadows.",
+  "cameraTranslateTipTap": "After translating, tap any text to copy it or hear it.",
+  "cameraTranslateScriptsNote": "Reads English and other Latin-alphabet languages, Hindi, Marathi, Chinese, Japanese and Korean. Other scripts, like Urdu, Arabic, Bengali or Russian, can’t be read from photos yet.",
+  "cameraTranslatePreparing": "Opening photo…",
+  "cameraTranslateReading": "Finding text…",
+  "cameraTranslateTranslating": "Translating…",
+  "cameraTranslateProgress": "{done} of {total}",
+  "@cameraTranslateProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "cameraTranslateDownloading": "Downloading {language}…",
+  "@cameraTranslateDownloading": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraTranslateDownloadNote": "About 30 MB, only the first time. After that it works offline.",
+  "cameraTranslateDownloadStep": "Language {current} of {total}",
+  "@cameraTranslateDownloadStep": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "cameraTranslateFinishing": "Almost done…",
+  "cameraTranslateNoTextTitle": "No text found",
+  "cameraTranslateNoTextBody": "Try again closer to the text, in good light, with the phone held steady.",
+  "cameraTranslateNoTextHint": "Text in Urdu, Arabic, Bengali or Russian script can’t be read from photos yet.",
+  "cameraTranslateOpenFailed": "This photo couldn’t be opened. Try another one.",
+  "cameraTranslateDownloadFailed": "The language couldn’t be downloaded. Connect to the internet and try again — this is needed only once.",
+  "cameraTranslateReaderNotReady": "The text reader for this language is still being set up by Google Play services. Check your internet connection and try again in a minute.",
+  "cameraTranslateReadTimeout": "Reading the text took too long. Please try again.",
+  "cameraTranslateFailed": "Something went wrong while translating. Please try again.",
+  "cameraTranslateTryAgain": "Try again",
+  "cameraTranslateNewPhoto": "New photo",
+  "cameraTranslateOriginal": "Original",
+  "cameraTranslateTranslated": "Translated",
+  "cameraTranslateTranslation": "Translation",
+  "cameraTranslateHint": "Tap any text for details · Press and hold to see the original",
+  "cameraTranslatePhotoLabel": "Photo with translated text. Pinch or double-tap to zoom.",
+  "cameraTranslateCopyAll": "Copy all",
+  "cameraTranslateTranslatorShort": "Translator",
+  "cameraTranslateOpenTranslator": "Open in Translator",
+  "cameraTranslateSaveToGallery": "Save to gallery",
+  "cameraTranslateListen": "Listen",
+  "cameraTranslateAlreadyIn": "This text is already in {language}.",
+  "@cameraTranslateAlreadyIn": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraTranslateAllSame": "This text is already in {language}. Choose another language under “To”.",
+  "@cameraTranslateAllSame": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "cameraTranslateSearch": "Search languages",
+  "cameraTranslateNoMatch": "No languages found",
+  "ppStepSize": "Size",
+  "ppStepAlign": "Align",
+  "ppStepBackground": "Background",
+  "ppStepSave": "Save",
+  "ppStepOf": "Step {current} of {total}",
+  "@ppStepOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ppChooseSizeTitle": "Choose a photo size",
+  "ppChooseSizeBody": "Pick your country and document. You can change it later.",
+  "ppSearchHint": "Search country or size, e.g. 35x45",
+  "ppLastUsed": "Last used",
+  "ppCountries": "Countries",
+  "ppCommonSizes": "Common sizes",
+  "ppCommonSize": "Common size",
+  "ppCustomSize": "Custom size",
+  "ppCustomSizeDesc": "Your own width and height in mm or pixels",
+  "ppNoResults": "No sizes match your search.",
+  "ppOfficialNote": "Rules can change. Check the latest official requirements before you submit your photo.",
+  "ppPhotoAdded": "Photo added. Now choose the size.",
+  "ppChangePhoto": "Change",
+  "ppCustomTitle": "Custom size",
+  "ppUnitMm": "Millimetres",
+  "ppUnitPx": "Pixels",
+  "ppWidth": "Width",
+  "ppHeight": "Height",
+  "ppCustomRange": "Enter a value from {min} to {max}",
+  "@ppCustomRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "ppUseSize": "Use this size",
+  "ppCountryPakistan": "Pakistan",
+  "ppCountryIndia": "India",
+  "ppCountryIndonesia": "Indonesia",
+  "ppCountryUk": "United Kingdom",
+  "ppCountrySchengen": "Schengen / EU",
+  "ppCountryUsa": "United States",
+  "ppCountryCanada": "Canada",
+  "ppCountryAustralia": "Australia",
+  "ppCountryChina": "China",
+  "ppDocPassport": "Passport",
+  "ppDocVisa": "Visa",
+  "ppDocPassportVisa": "Passport & visa",
+  "ppDocPassportForms": "Passport & ID forms",
+  "ppDocVisaId": "Visa & ID card",
+  "ppDocForms": "Forms & applications",
+  "ppAddPhotoTitle": "Add your photo",
+  "ppAddPhotoBody": "Use a clear, recent photo. You'll line it up in the next step.",
+  "ppTipWall": "Stand in front of a plain, light wall",
+  "ppTipLight": "Use soft, even light with no shadows on the face",
+  "ppTipLook": "Look straight at the camera with a neutral face",
+  "ppOnDevice": "Stays on your phone",
+  "ppPrintReady": "Print-ready 300 DPI",
+  "ppPreparing": "Opening photo…",
+  "ppOpenFailed": "This photo couldn't be opened. Try another one.",
+  "ppAlignHint": "Drag and pinch so the top of the head is on the top line and the chin is between the two lower lines.",
+  "ppGuideTop": "Top of head",
+  "ppGuideChin": "Chin",
+  "ppEditorLabel": "Photo position. Drag to move, pinch to zoom.",
+  "ppNotCovered": "Part of the photo is empty. Zoom in or move the photo.",
+  "ppStraighten": "Straighten",
+  "ppAutoFit": "Auto-fit",
+  "ppAutoFitting": "Finding face…",
+  "ppNext": "Next",
+  "ppBgOriginal": "Original",
+  "ppBgWhite": "White",
+  "ppBgLightGrey": "Light grey",
+  "ppBgLightBlue": "Light blue",
+  "ppBgBlue": "Blue",
+  "ppBgRed": "Red",
+  "ppBgHint": "Most passports and visas need a plain white or light background.",
+  "ppBgFinding": "Finding the person in your photo…",
+  "ppBgDownloading": "Getting the background tool ready. This happens only once and needs internet…",
+  "ppBgNotReady": "The background tool isn't ready yet. Check your internet connection and try again in a minute.",
+  "ppBgNoPerson": "No person was found in this photo, so the background can't be changed.",
+  "ppBgFailed": "The background couldn't be changed. You can keep the original.",
+  "ppYourPhoto": "Your photo",
+  "ppHoldToCompare": "Hold to see the original",
+  "ppBrightness": "Brightness",
+  "ppContrast": "Contrast",
+  "ppRendering": "Making your photo…",
+  "ppRenderFailed": "Something went wrong while making your photo. Please try again.",
+  "ppPixels": "{width} × {height} px",
+  "@ppPixels": {
+    "placeholders": {
+      "width": {
+        "type": "int"
+      },
+      "height": {
+        "type": "int"
+      }
+    }
+  },
+  "ppDpi": "{dpi} DPI",
+  "@ppDpi": {
+    "placeholders": {
+      "dpi": {
+        "type": "int"
+      }
+    }
+  },
+  "ppSavePhoto": "Save photo",
+  "ppMakeSmaller": "Make smaller",
+  "ppMakeSmallerHint": "For websites that need a small file, for example under 50 KB.",
+  "ppPrintSheet": "Print sheet",
+  "ppPrintSheetBody": "Print many copies on one sheet at any photo shop.",
+  "ppPaper4x6": "4×6 in (10×15 cm)",
+  "ppPaperA4": "A4",
+  "ppCopiesFit": "{count, plural, =0{No photos fit on this paper} =1{1 photo fits} other{{count} photos fit}}",
+  "@ppCopiesFit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ppCopies": "Copies",
+  "ppFewerCopies": "Fewer copies",
+  "ppMoreCopies": "More copies",
+  "ppSavePdf": "Save PDF",
+  "ppSaveImage": "Save image",
+  "ppPrintTip": "Print at actual size (100%). Turn off \"Fit to page\".",
+  "ppSharedInstead": "Couldn't save, so the share menu was opened instead.",
+  "ppNewPhoto": "New photo",
+  "ctsPickTitle": "Make it small enough to upload",
+  "ctsPickBody": "Shrink a photo, signature or PDF to the exact size a form asks for, like 20 KB, 50 KB or 1 MB. Ready-made sizes for SSC, IBPS, UPSC, PPSC, Teletalk and CPNS.",
+  "ctsPickPhotos": "Choose photos",
+  "ctsPickPdf": "Choose a PDF or file",
+  "ctsBadgeOffline": "Works offline",
+  "ctsPrivacyNote": "Your files never leave your phone.",
+  "ctsOpening": "Opening…",
+  "ctsOpeningN": "Opening photo {current} of {total}…",
+  "@ctsOpeningN": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsChange": "Change",
+  "ctsPdfInfo": "{size} · {pages, plural, =1{1 page} other{{pages} pages}}",
+  "@ctsPdfInfo": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "pages": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsPhotosCount": "{count, plural, =1{1 photo} other{{count} photos}}",
+  "@ctsPhotosCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsPhotosTotal": "Total {size}",
+  "@ctsPhotosTotal": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsBatchLimit": "Only the first {count} photos were added.",
+  "@ctsBatchLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsSomeSkipped": "{count, plural, =1{1 file couldn't be opened} other{{count} files couldn't be opened}}",
+  "@ctsSomeSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsTargetTitle": "Target size",
+  "ctsTargetHint": "Pick the maximum size your form allows.",
+  "ctsCustom": "Custom",
+  "ctsCustomLabel": "Size",
+  "ctsCustomTooSmall": "Choose at least 2 KB.",
+  "ctsAlreadySmaller": "Your file is already smaller than this.",
+  "ctsChooseTarget": "Choose a target size",
+  "ctsCompressTo": "Compress to {size}",
+  "@ctsCompressTo": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsExactTitle": "Exact size in pixels",
+  "ctsExactHint": "Only if the form asks for it, e.g. 200 × 230",
+  "ctsWidth": "Width (px)",
+  "ctsHeight": "Height (px)",
+  "ctsKeepAspect": "Keep proportions",
+  "ctsFitCrop": "Crop to fill",
+  "ctsFitPad": "Add white border",
+  "ctsPresetPhoto": "Photo",
+  "ctsPresetSignature": "Signature",
+  "ctsPresetPassport": "Passport",
+  "ctsPresetSquare": "Square",
+  "ctsPresetThumb": "Thumb",
+  "ctsDimsInvalid": "Enter a width and height between 16 and 8000.",
+  "ctsTransparentNote": "Saved as JPG. See-through parts become white.",
+  "ctsPdfNote": "We first try to shrink the PDF without changing its text.",
+  "ctsPresetsButton": "Form presets",
+  "ctsPresetsHint": "SSC, IBPS, UPSC, PPSC, Teletalk, CPNS and more",
+  "ctsPresetsTitle": "Form presets",
+  "ctsPresetsSearch": "Search exam or form",
+  "ctsPresetsNotice": "Check the latest notice — rules change every exam cycle.",
+  "ctsPresetsEmpty": "No presets match your search.",
+  "ctsClearPreset": "Remove preset",
+  "ctsCountryPakistan": "Pakistan",
+  "ctsCountryIndia": "India",
+  "ctsCountryBangladesh": "Bangladesh",
+  "ctsCountryIndonesia": "Indonesia",
+  "ctsCountryGeneral": "Any form",
+  "ctsTypePhoto": "Photo",
+  "ctsTypeSignature": "Signature",
+  "ctsTypeThumb": "Left thumb impression",
+  "ctsTypePhotoSelfie": "Photo and selfie",
+  "ctsCleanSignature": "Clean up signature",
+  "ctsCleanSignatureHint": "Makes the paper pure white and the ink darker.",
+  "ctsWorkingPhoto": "Compressing…",
+  "ctsWorkingPhotoN": "Compressing photo {current} of {total}…",
+  "@ctsWorkingPhotoN": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsPdfOptimizing": "Shrinking without changing the text…",
+  "ctsPdfRendering": "Reading page {current} of {total}…",
+  "@ctsPdfRendering": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsPdfSearching": "Finding the best quality…",
+  "ctsPdfBuilding": "Building page {current} of {total}…",
+  "@ctsPdfBuilding": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsRasterTitle": "Turn pages into images?",
+  "ctsRasterBody": "This PDF can only get under {size} if its pages are saved as pictures. They will look the same, but you won't be able to select, copy or search the text.",
+  "@ctsRasterBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsRasterContinue": "Continue",
+  "ctsUnderBadge": "Under {size}",
+  "@ctsUnderBadge": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsWithinRange": "Within {range}",
+  "@ctsWithinRange": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsAlreadyUnder": "Already under {size}",
+  "@ctsAlreadyUnder": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsAlreadyUnderBody": "No change needed. You can upload it as it is.",
+  "ctsNotReached": "Couldn't reach {size}",
+  "@ctsNotReached": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsNotReachedBody": "The smallest we could make is {size}. Try a bigger target or a smaller pixel size.",
+  "@ctsNotReachedBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsBelowMin": "Smaller than {size}",
+  "@ctsBelowMin": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsBelowMinBody": "Some forms reject files this small. Try a clearer, more detailed photo.",
+  "ctsBatchSummary": "{ok} of {total} within {size}",
+  "@ctsBatchSummary": {
+    "placeholders": {
+      "ok": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "ctsSmaller": "{percent}% smaller",
+  "@ctsSmaller": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsBefore": "Before",
+  "ctsAfter": "After",
+  "ctsZoomHint": "Pinch to zoom and check the quality",
+  "ctsPdfPages": "{count, plural, =1{1 page} other{{count} pages}}",
+  "@ctsPdfPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsTextKept": "Text is still selectable",
+  "ctsTextImages": "Pages are now images (text can't be selected)",
+  "ctsSavePhoto": "Save to gallery",
+  "ctsSaveAll": "Save all ({count})",
+  "@ctsSaveAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsSavePdf": "Save to Downloads",
+  "ctsShareAll": "Share all",
+  "ctsSavedCount": "{count, plural, =1{Saved 1 photo to the gallery} other{Saved {count} photos to the gallery}}",
+  "@ctsSavedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsChangeTarget": "Change size",
+  "ctsNewFile": "New file",
+  "ctsPhotoN": "Photo {number}",
+  "@ctsPhotoN": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "ctsErrorOpen": "This file couldn't be opened. It may be damaged, or it isn't a photo (JPG, PNG, HEIC, WebP) or PDF.",
+  "ctsErrorLocked": "This PDF is protected with a password. Unlock it first, then try again.",
+  "ctsErrorEmpty": "This PDF has no pages.",
+  "ctsErrorFailed": "Something went wrong while compressing. Please try again.",
+  "ctsChooseAnother": "Choose another file",
+  "simCodesSetupIntro": "Choose your country and network. Codes open in your phone's dialer with one tap.",
+  "@simCodesSetupIntro": {
+    "description": "Intro text on the first-run setup screen"
+  },
+  "simCodesCountry": "Your country",
+  "@simCodesCountry": {
+    "description": "Setup section title"
+  },
+  "simCodesNetwork": "Your network",
+  "@simCodesNetwork": {
+    "description": "Setup section title: the mobile operator"
+  },
+  "simCodesNetworkHint": "Pick one, or two if you use dual SIM.",
+  "@simCodesNetworkHint": {
+    "description": "Setup hint under the network list"
+  },
+  "simCodesSimSlot": "SIM {n}",
+  "@simCodesSimSlot": {
+    "description": "Shown next to a picked network: SIM 1 or SIM 2",
+    "placeholders": {
+      "n": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "simCodesChangeNetwork": "Change network",
+  "@simCodesChangeNetwork": {
+    "description": "Button / tooltip that reopens the country and network setup"
+  },
+  "simCodesNoNetwork": "No network selected",
+  "@simCodesNoNetwork": {
+    "description": "Card title when the user picked no network"
+  },
+  "simCodesCountryPK": "Pakistan",
+  "@simCodesCountryPK": {
+    "description": "Country name"
+  },
+  "simCodesCountryIN": "India",
+  "@simCodesCountryIN": {
+    "description": "Country name"
+  },
+  "simCodesCountryBD": "Bangladesh",
+  "@simCodesCountryBD": {
+    "description": "Country name"
+  },
+  "simCodesCountryID": "Indonesia",
+  "@simCodesCountryID": {
+    "description": "Country name"
+  },
+  "simCodesBalance": "Balance",
+  "@simCodesBalance": {
+    "description": "Card title: prepaid credit balance"
+  },
+  "simCodesBalanceDesc": "Check your remaining credit",
+  "@simCodesBalanceDesc": {
+    "description": "Card subtitle"
+  },
+  "simCodesData": "Internet",
+  "@simCodesData": {
+    "description": "Card title: mobile data balance"
+  },
+  "simCodesDataDesc": "Check your remaining data",
+  "@simCodesDataDesc": {
+    "description": "Card subtitle"
+  },
+  "simCodesMyNumber": "My number",
+  "@simCodesMyNumber": {
+    "description": "Card title: find your own phone number"
+  },
+  "simCodesMyNumberDesc": "Show your own phone number",
+  "@simCodesMyNumberDesc": {
+    "description": "Card subtitle"
+  },
+  "simCodesPackages": "Packages",
+  "@simCodesPackages": {
+    "description": "Card title: active bundles and paid subscriptions (VAS)"
+  },
+  "simCodesPackagesDesc": "See active packages and subscriptions, and stop the ones you don't want",
+  "@simCodesPackagesDesc": {
+    "description": "Card subtitle"
+  },
+  "simCodesCare": "Customer care",
+  "@simCodesCare": {
+    "description": "Card title: operator helpline"
+  },
+  "simCodesCareDesc": "Call your network's helpline",
+  "@simCodesCareDesc": {
+    "description": "Card subtitle"
+  },
+  "simCodesAdvance": "Advance credit",
+  "@simCodesAdvance": {
+    "description": "Card title: emergency credit / loan from the operator"
+  },
+  "simCodesAdvanceDesc": "Borrow credit when you run out. A service fee is usually charged.",
+  "@simCodesAdvanceDesc": {
+    "description": "Card subtitle; warns about the fee"
+  },
+  "simCodesDnd": "Block promo calls",
+  "@simCodesDnd": {
+    "description": "Card title: Do Not Disturb registry"
+  },
+  "simCodesDndDesc": "Do Not Disturb: stop marketing calls and SMS",
+  "@simCodesDndDesc": {
+    "description": "Card subtitle"
+  },
+  "simCodesDial": "Dial",
+  "@simCodesDial": {
+    "description": "Button: opens the phone dialer with the code filled in (does not call)"
+  },
+  "simCodesText": "SMS",
+  "@simCodesText": {
+    "description": "Button: opens the messages app with the text filled in (does not send)"
+  },
+  "simCodesCopyCode": "Copy code",
+  "@simCodesCopyCode": {
+    "description": "Tooltip / menu item"
+  },
+  "simCodesOpensMenu": "Opens a menu",
+  "@simCodesOpensMenu": {
+    "description": "Small note: this code shows the network's menu, pick the option there"
+  },
+  "simCodesSmsTo": "Send “{text}” to {number}",
+  "@simCodesSmsTo": {
+    "description": "Instruction under an SMS code",
+    "placeholders": {
+      "text": {
+        "type": "String",
+        "example": "STOP"
+      },
+      "number": {
+        "type": "String",
+        "example": "121"
+      }
+    }
+  },
+  "simCodesSmsEmpty": "Send an empty SMS to {number}",
+  "@simCodesSmsEmpty": {
+    "description": "Instruction under an SMS code with no text",
+    "placeholders": {
+      "number": {
+        "type": "String",
+        "example": "7421"
+      }
+    }
+  },
+  "simCodesSearchHint": "Search all networks and codes",
+  "@simCodesSearchHint": {
+    "description": "Search field hint"
+  },
+  "simCodesNoResults": "No codes found",
+  "@simCodesNoResults": {
+    "description": "Search found nothing"
+  },
+  "simCodesMyCodes": "My codes",
+  "@simCodesMyCodes": {
+    "description": "Section title: codes the user saved"
+  },
+  "simCodesMyCodesHint": "Save codes you use often, like a bundle you buy every month.",
+  "@simCodesMyCodesHint": {
+    "description": "Shown when the user has no saved codes"
+  },
+  "simCodesAddCode": "Add my own code",
+  "@simCodesAddCode": {
+    "description": "Button and dialog title"
+  },
+  "simCodesName": "Name",
+  "@simCodesName": {
+    "description": "Input label: name of a saved code"
+  },
+  "simCodesNameEmpty": "Enter a name",
+  "@simCodesNameEmpty": {
+    "description": "Validation error"
+  },
+  "simCodesCode": "Code",
+  "@simCodesCode": {
+    "description": "Input label: the USSD code"
+  },
+  "simCodesCodeInvalid": "Use digits, * and # only",
+  "@simCodesCodeInvalid": {
+    "description": "Validation error. Keep * and # as they are."
+  },
+  "simCodesDeleted": "Code deleted",
+  "@simCodesDeleted": {
+    "description": "Snackbar after deleting a saved code"
+  },
+  "simCodesNote": "Codes are set by your network and can change. Last checked: December 2026.",
+  "@simCodesNote": {
+    "description": "Small print under the codes"
+  },
+  "simCodesPrivacy": "Your phone's dialer opens with the code filled in. Nothing is sent from this app.",
+  "@simCodesPrivacy": {
+    "description": "Small print"
+  },
+  "simCodesOpenFailed": "Couldn't open the phone app",
+  "@simCodesOpenFailed": {
+    "description": "Snackbar when the dialer or SMS app could not be opened"
+  },
+  "magnifierAllowTitle": "Allow the camera",
+  "magnifierAllowBody": "The magnifier shows the camera picture enlarged so you can read small print, like medicine labels and bills. Nothing is recorded or saved.",
+  "magnifierAllowButton": "Allow camera",
+  "magnifierDeniedBody": "Camera access is turned off for this app. Open Settings, tap Permissions and allow the camera.",
+  "magnifierCameraError": "The camera couldn’t start. Close other apps that use the camera and try again.",
+  "magnifierZoomIn": "Zoom in",
+  "magnifierZoomOut": "Zoom out",
+  "magnifierZoomLevel": "Zoom {percent}%",
+  "@magnifierZoomLevel": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "magnifierPictureZoom": "Enlarged {factor}×",
+  "@magnifierPictureZoom": {
+    "placeholders": {
+      "factor": {
+        "type": "String"
+      }
+    }
+  },
+  "magnifierLight": "Light",
+  "magnifierNoLight": "This camera has no light",
+  "magnifierFreeze": "Freeze",
+  "magnifierUnfreeze": "Live",
+  "magnifierColors": "Colors",
+  "magnifierFrozenHint": "Picture frozen. Pinch to enlarge, drag to move.",
+  "magnifierLiveHint": "Pinch or use the slider to zoom. Tap to focus.",
+  "magnifierFilterNormal": "Normal",
+  "magnifierFilterHighContrast": "High contrast",
+  "magnifierFilterInverted": "Inverted",
+  "magnifierFilterYellow": "Black on yellow",
+  "soundMeterAllowTitle": "Allow the microphone",
+  "soundMeterAllowBody": "Sound Meter listens through the microphone to measure how loud it is around you. Nothing is recorded or saved, and nothing leaves your phone.",
+  "soundMeterAllowButton": "Allow microphone",
+  "soundMeterDeniedBody": "Microphone access is turned off for this app. Open Settings, tap Permissions and allow the microphone.",
+  "soundMeterMicBusy": "Another app (for example a call) is using the microphone. Close it and try again.",
+  "soundMeterMicUnavailable": "The microphone couldn’t start on this phone.",
+  "soundMeterMicSilent": "No sound is reaching the meter. Another app may be using the microphone.",
+  "soundMeterListening": "Listening",
+  "soundMeterPaused": "Paused",
+  "soundMeterUnit": "dB",
+  "soundMeterDbValue": "{value} dB",
+  "@soundMeterDbValue": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "soundMeterLevelLabel": "Sound level {level} decibels, {band}",
+  "@soundMeterLevelLabel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "band": {
+        "type": "String"
+      }
+    }
+  },
+  "soundMeterBandFaint": "Very quiet",
+  "soundMeterBandQuiet": "Quiet",
+  "soundMeterBandModerate": "Moderate",
+  "soundMeterBandLoud": "Loud",
+  "soundMeterBandVeryLoud": "Very loud",
+  "soundMeterBandHarmful": "Harmful to hearing",
+  "soundMeterMin": "Min",
+  "soundMeterAvg": "Average",
+  "soundMeterMax": "Max",
+  "soundMeterPause": "Pause",
+  "soundMeterResume": "Resume",
+  "soundMeterGraphTitle": "Last 30 seconds",
+  "soundMeterScaleTitle": "Compare with everyday sounds",
+  "soundMeterRefWhisper": "Whisper",
+  "soundMeterRefConversation": "Conversation",
+  "soundMeterRefTraffic": "Busy traffic",
+  "soundMeterRefConcert": "Rock concert",
+  "soundMeterAboutDb": "~{db} dB",
+  "@soundMeterAboutDb": {
+    "placeholders": {
+      "db": {
+        "type": "int"
+      }
+    }
+  },
+  "soundMeterYouAreHere": "Closest to now",
+  "soundMeterHearingTip": "Hours of sound above 85 dB can damage hearing.",
+  "soundMeterCalibrate": "Calibrate",
+  "soundMeterCalibrateTitle": "Calibrate the meter",
+  "soundMeterCalibrateBody": "Have a real sound level meter? Put it next to the phone and move the slider until both show the same number.",
+  "soundMeterCalibrateOffset": "Adjustment: {offset} dB",
+  "@soundMeterCalibrateOffset": {
+    "placeholders": {
+      "offset": {
+        "type": "String"
+      }
+    }
+  },
+  "soundMeterCalibrateDefault": "Use default",
+  "soundMeterDisclaimer": "Phone microphones are not calibrated lab meters. Readings are estimates and can differ by several dB between phones."
 }

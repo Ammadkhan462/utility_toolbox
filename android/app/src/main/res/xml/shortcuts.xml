@@ -27,18 +27,6 @@
             android:targetClass="com.utilitytoolbox.smarttools.MainActivity" />
     </shortcut>
     <shortcut
-        android:shortcutId="image_to_pdf"
-        android:enabled="true"
-        android:icon="@drawable/ic_shortcut_image_pdf"
-        android:shortcutShortLabel="@string/shortcut_image_pdf_short"
-        android:shortcutLongLabel="@string/shortcut_image_pdf_long">
-        <intent
-            android:action="android.intent.action.VIEW"
-            android:data="utilitytoolbox://tool/image_to_pdf"
-            android:targetPackage="com.utilitytoolbox.smarttools"
-            android:targetClass="com.utilitytoolbox.smarttools.MainActivity" />
-    </shortcut>
-    <shortcut
         android:shortcutId="translation"
         android:enabled="true"
         android:icon="@drawable/ic_shortcut_translate"
@@ -47,6 +35,18 @@
         <intent
             android:action="android.intent.action.VIEW"
             android:data="utilitytoolbox://tool/translation"
+            android:targetPackage="com.utilitytoolbox.smarttools"
+            android:targetClass="com.utilitytoolbox.smarttools.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="pdf_reader"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_pdf_reader"
+        android:shortcutShortLabel="@string/shortcut_pdf_reader_short"
+        android:shortcutLongLabel="@string/shortcut_pdf_reader_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="utilitytoolbox://tool/pdf_reader"
             android:targetPackage="com.utilitytoolbox.smarttools"
             android:targetClass="com.utilitytoolbox.smarttools.MainActivity" />
     </shortcut>

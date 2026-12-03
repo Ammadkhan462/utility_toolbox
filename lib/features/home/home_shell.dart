@@ -35,7 +35,10 @@ class _HomeShellState extends State<HomeShell> {
               bottom: false,
               child: IndexedStack(
                 index: _index,
-                children: const [ToolsTab(), FilesTab()],
+                children: [
+                  ToolsTab(onOpenFiles: () => setState(() => _index = 1)),
+                  const FilesTab(),
+                ],
               ),
             ),
           ),

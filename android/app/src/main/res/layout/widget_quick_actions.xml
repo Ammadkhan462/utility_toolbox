@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  "Quick actions" home-screen widget (QuickActionsWidgetProvider).
+  Only RemoteViews-safe views: LinearLayout, ImageView, TextView.
+  Visibility of the header, labels and the QR/Translate buttons is set per
+  widget size in code. Also used as the Android 12+ picker preview
+  (previewLayout), so the defaults here are the 4x1 look.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/qa_widget_bg"
+    android:clipToOutline="true"
+    android:padding="6dp"
+    tools:targetApi="31">
+
+    <LinearLayout
+        android:id="@+id/qa_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="32dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="4dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@mipmap/ic_launcher"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:id="@+id/qa_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:text="@string/qa_widget_label"
+            android:textColor="@color/qa_widget_text_secondary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/qa_row"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <LinearLayout
+            android:id="@+id/qa_btn_doc"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:paddingStart="2dp"
+            android:paddingEnd="2dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/shortcut_scan_doc_long">
+
+            <ImageView
+                android:id="@+id/qa_icon_doc"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/qa_chip_bg"
+                android:padding="9dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_qa_scan_doc"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/qa_label_doc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:text="@string/shortcut_scan_doc_short"
+                android:textColor="@color/qa_widget_text"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/qa_btn_qr"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:paddingStart="2dp"
+            android:paddingEnd="2dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/shortcut_scan_qr_long">
+
+            <ImageView
+                android:id="@+id/qa_icon_qr"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/qa_chip_bg"
+                android:padding="9dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_qa_scan_qr"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/qa_label_qr"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:text="@string/shortcut_scan_qr_short"
+                android:textColor="@color/qa_widget_text"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/qa_btn_translate"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:paddingStart="2dp"
+            android:paddingEnd="2dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/shortcut_translate_long">
+
+            <ImageView
+                android:id="@+id/qa_icon_translate"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/qa_chip_bg"
+                android:padding="9dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_qa_translate"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/qa_label_translate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:text="@string/shortcut_translate_short"
+                android:textColor="@color/qa_widget_text"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/qa_btn_torch"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:paddingStart="2dp"
+            android:paddingEnd="2dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/qa_flashlight">
+
+            <ImageView
+                android:id="@+id/qa_icon_torch"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/qa_chip_bg"
+                android:padding="9dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_qa_flashlight"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/qa_label_torch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:text="@string/qa_flashlight"
+                android:textColor="@color/qa_widget_text"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -5,14 +5,18 @@ import 'package:go_router/go_router.dart';
 import 'package:utility_toolbox/core/routing/app_routes.dart';
 import 'package:utility_toolbox/core/tools/tool_providers.dart';
 import 'package:utility_toolbox/core/tools/tool_registry.dart';
+import 'package:utility_toolbox/features/home/widgets/recent_files_strip.dart';
 import 'package:utility_toolbox/features/home/widgets/tool_tiles.dart';
 import 'package:utility_toolbox/l10n/gen/app_localizations.dart';
 
-/// The Tools tab: search → quick actions → favorites → recent → every tool
-/// grouped by job. Static layout, no looping animations, so it paints once
-/// and stays cheap.
+/// The Tools tab: search → quick actions → recent files → favorites →
+/// recent tools → every tool grouped by job. Static layout, no looping
+/// animations, so it paints once and stays cheap.
 class ToolsTab extends ConsumerStatefulWidget {
-  const ToolsTab({super.key});
+  const ToolsTab({super.key, this.onOpenFiles});
+
+  /// Switches the home shell to the My Files tab ("See all" on Recent files).
+  final VoidCallback? onOpenFiles;
 
   @override
   ConsumerState<ToolsTab> createState() => _ToolsTabState();
@@ -77,15 +81,23 @@ class _ToolsTabState extends ConsumerState<ToolsTab> {
           _sectionTitle(context, l.quickActions),
           SliverPadding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
-            sliver: SliverGrid.count(
-              crossAxisCount: 2,
-              mainAxisSpacing: 10,
-              crossAxisSpacing: 10,
-              childAspectRatio: 1.9,
-              children: [
+            sliver: SliverGrid(
+              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                crossAxisCount: 2,
+                mainAxisSpacing: 10,
+                crossAxisSpacing: 10,
+                // Grows with the font size so titles never get clipped.
+                mainAxisExtent: QuickActionCard.heightFor(
+                  MediaQuery.textScalerOf(context),
+                ),
+              ),
+              delegate: SliverChildListDelegate([
                 for (final t in ToolRegistry.quickActions) QuickActionCard(tool: t),
-              ],
+              ]),
             ),
+          ),
+          SliverToBoxAdapter(
+            child: RecentFilesSection(onSeeAll: widget.onOpenFiles),
           ),
           if (favorites.isNotEmpty) ...[
             _sectionTitle(context, l.favorites, icon: Icons.star_rounded),
